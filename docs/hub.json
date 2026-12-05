@@ -1,18 +1,66 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-05T13:38:54+08:00",
- "updated": "2026-12-05 13:37",
+ "generated_at": "2026-12-05T17:40:01+08:00",
+ "updated": "2026-12-05 17:40",
  "window_days": 30,
  "counts": {
-  "news": 271,
-  "venues": 42,
-  "competitor": 206,
-  "luxury": 30,
-  "moves": 7,
-  "new_venues": 4,
-  "new_venues_7d": 2
+  "news": 319,
+  "venues": 45,
+  "competitor": 244,
+  "luxury": 25,
+  "moves": 20,
+  "new_venues": 9,
+  "new_venues_7d": 4
  },
  "competitor": [
+  {
+   "date": "2026-12-05",
+   "title": "2026臺北咖啡節圓山花博開逛至12/6！逾60家咖啡名店、世界冠軍特調與門票攻略",
+   "source": "ELLE",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE43VkUzUy1hYUJJNHBXYTgtSkVqeEhvQVFKTU1ld0k0R1pCZXRqX3JUQzFTeFZwbzh1VXdFU2E1aWoxM040QmhnaWpVMTBLb0x5aFRRbGlCZm4yV1loR1FqT0otSXBUd2tIbzRXNHkwb1plVFVfd25GNllnb3M1cm8?oc=5",
+   "venue": "圓山花博公園",
+   "tier": "其他",
+   "district": "中山區",
+   "event": "2026臺北咖啡節圓山花博開逛至12/6",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "青年社區參與行動展松菸登場百團隊和鳴地方風土| 生活",
+   "source": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qUGtTUGlIcV8yNzI5THRDcS1MTU5iemktV0NlYnhGSGplc29qLXVyWmNBa3YxZGh4M3VKa2NzQ2pIS1BoTjhZWTg5dUN3ZlcyMXA4OTZOc0VwUFV3STlN?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "青年社區參與行動展松菸登場百團隊和鳴地方風土",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "日本工藝市集首次來台！松菸「静岡手創り市」快閃2天，85組台日職人一次逛|生活",
+   "source": "WalkerLand 窩客島",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ULV96QTg2em5veWxLbWl3WnZYTDl2NFRKT0VLYzk3aTZDbUZBWllTdVRVQVRVRWlKRUJlWlRhbW1YVDkyYlpOR3dtZUQzamcxTHBjaDRLLXd1VUpxenc?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "静岡手創り市",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-05",
+   "title": "G-EIGHT 2026 台北花博爭艷館開幕！計 9 國 172 組參展、超 260 款遊戲公開展出",
+   "source": "壹哥的科技生活",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sWDItTEZQUDVkNHlmZVNfOV9ZMVZiX3NCb0F0S2tFTC11RElrNnYxclRUcklOYXRQZGo0WFdMVWRTdnpMY0ZWY0NqUQ?oc=5",
+   "venue": "花博公園爭艷館",
+   "tier": "其他",
+   "district": "中山區",
+   "event": "G-EIGHT 2026 台北花博爭艷館開幕",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
   {
    "date": "2026-12-04",
    "title": "「最愛站C位」JYP 朴軫永要來了！ 明年2月TICC火辣開唱",
@@ -36,18 +84,6 @@
    "event": "產發署攜手工研院推動智慧醫材市場准入2026計畫成果發表",
    "organizer": "產發署",
    "event_type": "展覽・市集、記者會・發表會"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "週末台北市集7大攻略！華山日本紙博、松菸静岡手創市集來台，信義歐洲聖誕市集逛不完|生活",
-   "source": "WalkerLand 窩客島",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYWnNGaXNiaTRTMno1OE5jWWhENExGQ0F2LS1NbDZ4eHI4ZUdJRDI4c0psNmZVMGdQLUNZckR5QkpRS3Z4V3h0NHBhY0VTNHlzckx0VVBuRVNUNGlMVlE?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "週末台北市集7大攻略",
-   "organizer": "",
-   "event_type": "展覽・市集"
   },
   {
    "date": "2026-12-04",
@@ -75,18 +111,6 @@
   },
   {
    "date": "2026-12-04",
-   "title": "日本限定市集〈静岡手創り市〉首度來台！ 陶器、金工物件本週齊聚於松菸",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBjNTJZaUhjNjlTbHJGanktZTFxQXlzNk5ydmRmZC1HWUFCblJSNjlPT1hfRzU1SmsxbWp3YW1xSUlVWXBqTmxzTnJtWkNyS1JweGc?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "静岡手創り市",
-   "organizer": "",
-   "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-04",
    "title": "Diana Cheng Jewelry 鄭富糧珠寶 25 年設計功力 12/11–14 圓山花博爭艷館登場",
    "source": "https://www.yesmedia.com.tw/",
    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOaFZRc2hrX3NETG5lZFV4bTJzdXNwNzJSeEhXT1hVeGREZkZGeHZzRW9ZR1Y0QWMzeFZfNG91UzAxU0FPems5cjh5QXlURkNMVDVCZHhPRVdVNm5qdWc4UlBTSlFfREpPVG8tQ3FuMDFfV3hKalhnVmRjeS1oZE9TeGEwc2lOYlZDYVQ3YlhrSExIY29NLW5GTmhOejltdk44OFhlMVBNU2hPT3VIN3ZFWVZIOUpWSGl0OTBZcWlwSjVZLXF2Y0JrOU9NZ1kxb3hKRTNtN09kU0s1S1ktRjhWMW9XVkMzOE1mdzRzNWJuNXV3ZFpOT2g4d3U1WVgwdThMRWJHbUZjbkd0aUJfNzFjbzdWUzlqYjRNS3d6Mm5HZHpfS0pURlV0NzlPbUphUVhLalJuWFFBRks3RFZU?oc=5",
@@ -99,38 +123,14 @@
   },
   {
    "date": "2026-12-04",
-   "title": "打造智慧醫療產業聚落！中科攜手園區6家新銳企業前進南港展覽館加速創新研發商品化與國際鏈結",
-   "source": "新媒體經紀人",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EamttZWlCUTBZZlhXZnBtdi13em5CMzdRZXdBbjc3MzJjcGxndXg1Z1NSMjBkZUR3THdQM3ZfNlVzXzc5U256MUh4SUJXbjZmaGJXaE5IUjV4ZVFv?oc=5",
-   "venue": "南港展覽館",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "打造智慧醫療產業聚落",
-   "organizer": "中科",
-   "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "華山1914文化創意產業園區 Stray Kids臺北限定快閃店12月4日起登場",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNLWNMazZnb09xU04xdnZkaGhpLVQ2b1k5VWctT3cyZTNydHdsQ3BTaHJBU29nNy1talJETEpzVkdyUnRFT1RjRVBON3RTVU5EU1hseE5DMWVYV0pfdTAzeV9CUjV0dEVyUU9UUkJBMlFtRkFqc0pEWmJHVm1aMGdxUkRPLTB3cXJOUHhseGZnQ1NKSXJZSlhITFBiZTFZYXNZeWE2OGNWUmxkWmZPSmFPd3gteFpiVFlnZERZbXRLaGs3MWpPMDM1ZmNoWnlkTU1fNHpwVTR0aUxjWlFEb3ZVQmZmcmlVM0dMQUF5TkpQRG9mR2VZUk5odmdFWkVfam5kMU90bE9nc2JpdFNnd0d3?oc=5",
-   "venue": "華山1914文化創意產業園區",
-   "tier": "其他",
-   "district": "中正區",
-   "event": "華山1914文化創意產業園區 Stray Kids臺北限",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "魔王級新人PALLAS帕拉斯變身「聖誕王子」！陽光高顏值獲LV路易威登邀請前往台北晶華酒店品味頂級聖誕饗宴造價破500萬、三層樓高LV聖誕樹前帥氣合體！（行動裝置）",
-   "source": "Hitoradio.com",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1waHRRdWU1VjY3cF9XQy1vbnpEZVJZWjNOWUpVVUozSGMtcy1oSm1HTUc4Q3pRb3Z6UngzdkowaDN1UkliT3RPRWp4UkZuLXdWaWNFb3RzZ29WVkd6QzdiZWdPTWFKMEh1OUJoOW9JTlFLWFE?oc=5",
-   "venue": "台北晶華酒店",
+   "title": "免費吃牛肉麵！圓山大飯店7公尺聖誕樹亮相 節慶活動一次看",
+   "source": "壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OaElyNGxkb291MGRxcHZ5bDRNdjZrSjN4VFFJamxhNnBid01FaV9oSFVsNzJtaUl1RXlnN0ZjbjYzM1JIVXA4SWZ6VWFwRjBGVENNZWpydVc2VTJtWnV2ZWpNMzZHY3ZlWmZwX25RMU5odDI2N2lzYmRHSEdyZw?oc=5",
+   "venue": "圓山大飯店",
    "tier": "其他",
    "district": "中山區",
-   "event": "聖誕王子",
-   "organizer": "Louis Vuitton",
+   "event": "免費吃牛肉麵",
+   "organizer": "",
    "event_type": "活動"
   }
  ],
@@ -203,9 +203,9 @@
   },
   {
    "date": "2026-11-10",
-   "title": "愛馬仕「繪聚匠心」松菸回顧！Drawn to Craft 讓想像隨筆躍然於紙| 美人計",
-   "source": "Niusnews 妞新聞",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Dc0xxWUE4d3JEMWFxamY1U09kcGstU2RkTEliREQzUzF2Rkt0Zjg4bjRIRVppUEMwamNLdEhBSzhJbmxWZG1USDYtTQ?oc=5",
+   "title": "2070 精湛 - 愛馬仕「繪聚匠心」松菸回顧！Drawn to Craft 讓想像隨筆躍然於紙- 股市爆料同學會",
+   "source": "CMoney",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yQ0Fldl9nOUhFSXF2dmhva29na0wzOWp1MWpHVzMwaV9tR1IxYXUwbFQ0Q251bkVVVngybzBYSHZkQS0wM2lJVWlTX05KaUEySEFkOVdhdU4?oc=5",
    "brand": "Hermès",
    "event": "繪聚匠心",
    "venue": "松山文創園區",
@@ -248,6 +248,14 @@
  ],
  "moves": [
   {
+   "date": "2026-12-05",
+   "title": "臺灣閱讀節在中正紀念堂園區開幕：雙視繪本怎麼讀，兩本手語版也能線上看",
+   "source": "moonvoke.com",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13T1VhOHFjSG1CVGpjeDdsNXY0TERIdllHNnh6RTQ5dnhsTTZIMVQ5U0ZYdmFMMVlZU3FKenE0WFFNN2J5NjFCTzRWQ21ROUVrOEIxLVhhSmJJRTZtdlE?oc=5",
+   "venue": "中正紀念堂",
+   "kind": "新開幕・啟用"
+  },
+  {
    "date": "2026-12-04",
    "title": "「東南亞戲院」最後一個月 3系列活動送別",
    "source": "UDN",
@@ -272,31 +280,34 @@
    "kind": "新開幕・啟用"
   },
   {
-   "date": "2026-11-19",
-   "title": "2027全台新開幕酒店盤點！台灣首間「溫德姆花園酒店」、安達仕酒店插旗台北&台中",
-   "source": "Harper's BAZAAR",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXNhRDFBNHBqU2RrVkEwZHRNRzBmWG9ZT1pCbEFBdm5HMHhTNGZOQVl3dkQtQmdVZWJDNHBfdlM1LVIwS1FsZ0RjaEZMSzBEUklDVTN4b3g0ckpjVENwZ2dXbUczcDQzNE5nOTA2ZDdTbVRyM3hWRkMzQnBMY25CR1d1MDR5b1JwX2k4b1FFMXljUQ?oc=5",
-   "venue": "溫德姆花園酒店",
+   "date": "2026-12-02",
+   "title": "2027 臺北市傳統藝術季開幕音樂會3/24 國家音樂廳指揮蘇文慶黃瑩詞《臺北禮讚》首演｜喚月部落格",
+   "source": "moonvoke.com",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVc0ZqVmZpRmxrR3k0Y1BaWU9OdWFmSlYyUUpRSnF3TTRqb0hoMWxiZWw2N3pfUVJNNmhWaTRZMjN2Y241bEw2REFkSFpwbEtpWVJXWlNzOXU1MlNuN3hheTJUTWhCQ3c?oc=5",
+   "venue": "國家兩廳院",
    "kind": "新開幕・啟用"
   },
   {
-   "date": "2026-11-19",
-   "title": "台北當代藝術館閉館整修前壓軸特展！《美術館之後》四大展區亮點與參觀全攻略",
-   "source": "moonvoke.com",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLTJsT3ZsaW5jODJNMkZiUUJDYVRqNWJpeXNiazBhc0d6QXYtdTVGZ0E4ZEVDYW5mRXcxLWladzZERk1iWDFCd1YwZmFQeGpaYVAxRnBSNFhzWk55eThDWVB6eWtOaDhHOEtiTExCelFTdzRQdkVwVWJnczdRcVNydm9yX0g?oc=5",
-   "venue": "台北當代藝術館",
-   "kind": "熄燈・停業、整修・改建"
-  },
-  {
-   "date": "2026-11-10",
-   "title": "驅動數位轉型新智慧！澎湖縣政府攜手公務人力發展學院舉辦AI公務人才「數據驅動決策應用」培訓",
-   "source": "澎湖e傳媒",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTWdPUUhTekhydnRRdWJuOEd3a0RsNXVzYUNMZ1A3YXNQc0l4eTRKWXhrMEg0eERVdTNlZlVzanFVWktacVJraDl2N3lhR3lienhQSWt1NEpaZnVtMHFKZzJ2a3Mza2RHNHpqMXlKODBSSWtXMXBLOWZPcDdHc19MejZBSW8xT1QxYVdOTG9HQ05maXg1SmpvYXljMkUxSFR2MEZuTzZJQUF3ZG5FOUM4NVRzaGRpRW11OTI0OVBoZDZyMEJHLTBkX0RRZnh1Zkd6VWtxbnhSUjUzSVNvemU4QUNGNm5OSmt3WEF5Q3A4dFRkTF9vWVpvV1BWbDRkVi1aQ1c0ZVE5aVN0VExlSElOYmd4aVF5eUpKMDEyOHZOQUpoUGJnbDI0ZVlYam94c0NmNWRhR0kwbk0tQjQzdkt1cDNn?oc=5",
-   "venue": "公務人力發展學院",
-   "kind": "整修・改建"
+   "date": "2026-11-26",
+   "title": "臺北大巨蛋全園區12/11正式開幕！2026拾光祭活動亮點、美食市集登場，甜約翰樂團開唱",
+   "source": "ELLE",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWdDJNQ1c4a0Q2WnBEcHVfZjd2c3MtMUNyRTFWRkhHQmdtRDJMUTZsTjlhQmI1bC1KNUJZQThBWnFvYlJldm9kVS1OeXRqQVE0a0t1YVlPenBGN3hiQnd2RktmckN5YWZoYmhWNmUxZ3VFUVRpUEYtbTJlZ2c?oc=5",
+   "venue": "台北大巨蛋",
+   "kind": "新開幕・啟用"
   }
  ],
  "new_venues": [
+  {
+   "date": "2026-12-05",
+   "title": "臺灣閱讀節在中正紀念堂園區開幕：雙視繪本怎麼讀，兩本手語版也能線上看",
+   "source": "moonvoke.com",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13T1VhOHFjSG1CVGpjeDdsNXY0TERIdllHNnh6RTQ5dnhsTTZIMVQ5U0ZYdmFMMVlZU3FKenE0WFFNN2J5NjFCTzRWQ21ROUVrOEIxLVhhSmJJRTZtdlE?oc=5",
+   "venue": "中正紀念堂",
+   "district": "中正區",
+   "venue_type": "古蹟／公有場地",
+   "reason": "新開幕・啟用",
+   "fresh": true
+  },
   {
    "date": "2026-12-03",
    "title": "樹林西園及鶯歌同慶活動中心啟用提供老人共餐及社區照顧關懷據點- 政府消息新聞",
@@ -320,6 +331,28 @@
    "fresh": true
   },
   {
+   "date": "2026-12-02",
+   "title": "2027 臺北市傳統藝術季開幕音樂會3/24 國家音樂廳指揮蘇文慶黃瑩詞《臺北禮讚》首演｜喚月部落格",
+   "source": "moonvoke.com",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVc0ZqVmZpRmxrR3k0Y1BaWU9OdWFmSlYyUUpRSnF3TTRqb0hoMWxiZWw2N3pfUVJNNmhWaTRZMjN2Y241bEw2REFkSFpwbEtpWVJXWlNzOXU1MlNuN3hheTJUTWhCQ3c?oc=5",
+   "venue": "國家兩廳院",
+   "district": "中正區",
+   "venue_type": "劇場／表演廳",
+   "reason": "新開幕・啟用",
+   "fresh": true
+  },
+  {
+   "date": "2026-11-26",
+   "title": "臺北大巨蛋全園區12/11正式開幕！2026拾光祭活動亮點、美食市集登場，甜約翰樂團開唱",
+   "source": "ELLE",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWdDJNQ1c4a0Q2WnBEcHVfZjd2c3MtMUNyRTFWRkhHQmdtRDJMUTZsTjlhQmI1bC1KNUJZQThBWnFvYlJldm9kVS1OeXRqQVE0a0t1YVlPenBGN3hiQnd2RktmckN5YWZoYmhWNmUxZ3VFUVRpUEYtbTJlZ2c?oc=5",
+   "venue": "台北大巨蛋",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "reason": "新開幕・啟用",
+   "fresh": false
+  },
+  {
    "date": "2026-11-19",
    "title": "2027全台新開幕酒店盤點！台灣首間「溫德姆花園酒店」、安達仕酒店插旗台北&台中",
    "source": "Harper's BAZAAR",
@@ -327,6 +360,17 @@
    "venue": "溫德姆花園酒店",
    "district": "台北市",
    "venue_type": "飯店宴會廳",
+   "reason": "新開幕・啟用",
+   "fresh": false
+  },
+  {
+   "date": "2026-11-13",
+   "title": "日妞狂掃！英國品牌Traditional Weatherwear「誠品生活松菸店」開幕，，5大百搭神級外套必買| 美人計",
+   "source": "Niusnews 妞新聞",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRLXJ2N1dhdWpFY1pzUlNNbTFTNGJFcDNtTHlIeFRBd3hUVnBqVmRMOXpxV0FPMnNLQ3pSOFlXTTFRa21wSGQxeThYbw?oc=5",
+   "venue": "松山文創園區",
+   "district": "信義區",
+   "venue_type": "文創園區",
    "reason": "新開幕・啟用",
    "fresh": false
   },
@@ -345,27 +389,27 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 65
+   "count": 94
   },
   {
    "venue": "台北101",
-   "count": 26
-  },
-  {
-   "venue": "台北國際會議中心",
    "count": 25
   },
   {
+   "venue": "台北國際會議中心",
+   "count": 21
+  },
+  {
    "venue": "南港展覽館",
-   "count": 22
+   "count": 21
+  },
+  {
+   "venue": "台北大巨蛋",
+   "count": 19
   },
   {
    "venue": "台北流行音樂中心",
    "count": 17
-  },
-  {
-   "venue": "臺北表演藝術中心",
-   "count": 15
   }
  ]
 }
