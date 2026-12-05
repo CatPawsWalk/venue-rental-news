@@ -1,18 +1,30 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-05T19:20:53+08:00",
- "updated": "2026-12-05 17:44",
+ "generated_at": "2026-12-05T19:24:49+08:00",
+ "updated": "2026-12-05 19:24",
  "window_days": 30,
  "counts": {
-  "news": 319,
+  "news": 322,
   "venues": 43,
-  "competitor": 245,
+  "competitor": 247,
   "luxury": 25,
-  "moves": 18,
+  "moves": 19,
   "new_venues": 3,
   "new_venues_7d": 0
  },
  "competitor": [
+  {
+   "date": "2026-12-05",
+   "title": "Perfumer H墨水覆寫淡香精限量回歸 台北松菸店獨家販售",
+   "source": "商傳媒",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN1RmSU5Qbl9pT0tJb1dicldkZDFXYkItd2R2LXJ1WXVLb0dncEh6VUt1SUNMRndzYjBzM0RuQzJFUm8wSFJvOElJdHhGTnlZUm5TSHF0eU9jZmh1OWlTWnJOUnVZN1VuYS00aEx2ZXRDRWNIYjR4S3YwaXl3UHpoQ1FrYkVzNXd2UFZaUGNObVNQcXpyUlMyTnQ5MVU?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "Perfumer H墨水覆寫淡香精限量回歸 台北松菸店獨",
+   "organizer": "",
+   "event_type": "活動"
+  },
   {
    "date": "2026-12-05",
    "title": "2026臺北咖啡節圓山花博開逛至12/6！逾60家咖啡名店、世界冠軍特調與門票攻略",
@@ -36,18 +48,6 @@
    "event": "青年社區參與行動展松菸登場百團隊和鳴地方風土",
    "organizer": "",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "日本工藝市集首次來台！松菸「静岡手創り市」快閃2天，85組台日職人一次逛|生活",
-   "source": "WalkerLand 窩客島",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ULV96QTg2em5veWxLbWl3WnZYTDl2NFRKT0VLYzk3aTZDbUZBWllTdVRVQVRVRWlKRUJlWlRhbW1YVDkyYlpOR3dtZUQzamcxTHBjaDRLLXd1VUpxenc?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "静岡手創り市",
-   "organizer": "",
-   "event_type": "展覽・市集"
   },
   {
    "date": "2026-12-05",
@@ -334,7 +334,7 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 95
+   "count": 97
   },
   {
    "venue": "台北101",
