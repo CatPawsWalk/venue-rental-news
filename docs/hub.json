@@ -1,12 +1,12 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-05T17:41:53+08:00",
- "updated": "2026-12-05 17:40",
+ "generated_at": "2026-12-05T17:44:09+08:00",
+ "updated": "2026-12-05 17:44",
  "window_days": 30,
  "counts": {
-  "news": 319,
+  "news": 321,
   "venues": 45,
-  "competitor": 244,
+  "competitor": 245,
   "luxury": 25,
   "moves": 20,
   "new_venues": 5,
@@ -356,11 +356,11 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 94
+   "count": 95
   },
   {
    "venue": "台北101",
-   "count": 25
+   "count": 26
   },
   {
    "venue": "台北國際會議中心",

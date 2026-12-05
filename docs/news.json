@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 17:40",
+ "updated": "2026-12-05 17:44",
  "news": [
   {
    "ts": 1796461352000,
@@ -2195,6 +2195,45 @@
    "note": "",
    "dup_of": null,
    "new_venue": ""
+  },
+  {
+   "ts": 1796198400000,
+   "time": "2026-12-02 16:00",
+   "title": "連5天喝TWG Tea買一送一！台北101旗艦店升級，睽違4年「茶香冰淇淋」回歸要吃|美食",
+   "source": "WalkerLand 窩客島",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBna3k3eDJxb0ItMUgyVk9zRUxBdTdfTWozRnA0RGtsT29FY3pfT2J2c05ZX09mNUh6UHdVSHg2MDdvQjYwN3J6aGcweW9WaFFMRl9PT3IyRHF5clowWHc?oc=5",
+   "query": "精品 台北 展覽",
+   "group": "luxury",
+   "id": 1143,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "茶香冰淇淋",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "台北101"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "百貨／商場",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null
   },
   {
    "ts": 1796197952000,
@@ -5495,7 +5534,7 @@
     "12月"
    ],
    "note": "",
-   "dup_of": null,
+   "dup_of": 1142,
    "new_venue": ""
   },
   {
@@ -5535,7 +5574,7 @@
    "capacity": [],
    "dates": [],
    "note": "",
-   "dup_of": 935,
+   "dup_of": null,
    "new_venue": ""
   },
   {
@@ -5749,6 +5788,46 @@
    "note": "",
    "dup_of": null,
    "new_venue": ""
+  },
+  {
+   "ts": 1795574794000,
+   "time": "2026-11-25 10:46",
+   "title": "台北松菸24小時書店｜《咆哮在風起的時代》新書分享會",
+   "source": "迷誠品",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03Wi15d0ZySVNrWVhNQ1dCeUdYZ2xSTVgtOTZlS0tqdlF1R19kYTR3ajk3Q19hMFlYcFdpd19Gc3l3ZThPSUlKVUd5LUZKVVJmdktLSTVZZW52UEZXQlhz?oc=5",
+   "query": "(\"大安福華會館\" OR \"福華文教會館\" OR \"華南銀行國際會議中心\" OR \"松山文創園區\" OR \"松菸\" OR \"松山菸廠\")",
+   "group": "competitor",
+   "id": 1142,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "咆哮在風起的時代",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null
   },
   {
    "ts": 1795529793000,
@@ -46105,13 +46184,13 @@
   }
  ],
  "last_run": {
-  "time": "2026-12-05 17:40",
+  "time": "2026-12-05 17:44",
   "mode": "daily",
   "queries": 59,
   "failed_queries": 0,
-  "fetched": 1507,
-  "added": 82,
-  "excluded": 1138,
+  "fetched": 1512,
+  "added": 2,
+  "excluded": 1145,
   "too_old": 0,
   "removed_by_rules": 0,
   "promoted_from_excluded": 0

@@ -1452,6 +1452,16 @@
    "time": "2026-12-03 18:02",
    "title": "SOGO台北店耶誕美景 不只「超萌三麗鷗滑雪村」 還有亞洲最大「LOEWE耶誕樹」",
    "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PazRfZHFVZXNCeHZnT3U2WUxMVzJ6YXZibjVXT1l4bTNZZnRWN1NnZlpWbnlvcGZkOXpMWjJyRHlyeGZ3Tk1IalkySWJGdUN4emNvV21YaVg2bThP?oc=5",
+   "query": "(Fendi OR Loewe OR CELINE OR Bottega OR Burberry OR Balenciaga OR Valentino OR Delvaux OR Longchamp) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
+   "group": "luxury",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1796292134000,
+   "time": "2026-12-03 18:02",
+   "title": "SOGO台北店耶誕美景 不只「超萌三麗鷗滑雪村」 還有亞洲最大「LOEWE耶誕樹」",
+   "source": "UDN",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZnI2OGUxaFNReDRJSmt0b3FYUE91c2lVNjB2LTFNM2JkSVVjQnJ6VFd5MW9PVlVNYzRmb2RfcVNRRlJZOFpabHplb01OeHZWN2pQbXZab2ZYVUI1TnNqdHllNjh4UTY3VlEtV1VWdXUwMmNsNmZkakZPdUhKdTJJVjRR?oc=5",
    "query": "(Fendi OR Loewe OR CELINE OR Bottega OR Burberry OR Balenciaga OR Valentino OR Delvaux OR Longchamp) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
    "group": "luxury",
@@ -2743,6 +2753,16 @@
   {
    "ts": 1796101371000,
    "time": "2026-12-01 13:02",
+   "title": "台中再添頂級餐飲新地標！雲品國際推三大品牌 天粵、森邸、望岳12月底開幕",
+   "source": "yayanews.com.tw",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE00ellhMFotOFJabGlfLUNfTHBkdDV5cFV5N2hTZHM1QThKd3hwNjlaemdybjdRd2UxQ2xFV1pNSWZST0dM?oc=5",
+   "query": "台北 宴會廳",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1796101371000,
+   "time": "2026-12-01 13:02",
    "title": "台中再添頂級餐飲新地標！雲品國際推三大品牌天粵、森邸、望岳12月底開幕- 旅遊新聞",
    "source": "PChome Online 新聞",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUXdVX2ZiQ3BVc2hlOE9KNHppQ3VkbEY2c2RPUWd6TGxwUG1oTEdhcUE4U0M2dUlkaVVOWWE5dFk4ZXJDQlZ1Q3FPUEhVXzR3YVVodG5SSVVoQWh2blhUeE50RzBYR1NhOTIxb3J1dllMdnI0M0UwcUs2aEw5WUVyLUtBcXBoZFoz?oc=5",
@@ -2886,26 +2906,7 @@
    "query": "(\"瓶蓋工廠台北製造所\" OR \"瓶蓋工廠\" OR \"花漾展演空間\" OR \"花漾Hana\" OR \"統創NUZONE\" OR \"NUZONE\")",
    "group": "competitor",
    "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1796082540000,
-   "time": "2026-12-01 07:49",
-   "title": "明年租金補貼變嚴了！新增「這項限制」 分租套房恐遭駁回",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEUUVaZG8xMXpELUp5UXZVdUI4ZHVoRTJLYmZMX3ZOU1BnLWdJcVBCaFpXbnh6UkNsbnZDVHRvSmVtd3RMQ1FIUzJSMktWckJH?oc=5",
-   "query": "台北 新場地 租借",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1796082480000,
-   "time": "2026-12-01 07:48",
-   "title": "台北W飯店2027新春餐飲全攻略外帶、內用頂級海陸美饌一次滿足- 樂活",
-   "source": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMWGZCQTU3OG9QRUhZRDNpY2NvWVJHbFN5YXdxMXVFS0Z2aTJONy1nckpJeEo0c0hLM2pUdUh2ZGF5amIwdFpsckZDLU96dmZPSlRBNFpUM1R3bWktbklr?oc=5",
-   "query": "台北 宴會廳",
-   "reason": "飯店新聞但與場地租用無關"
   }
  ],
- "updated": "2026-12-05 17:41"
+ "updated": "2026-12-05 17:44"
 }
