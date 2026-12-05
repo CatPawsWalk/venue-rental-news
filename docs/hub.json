@@ -1,16 +1,16 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-05T17:44:09+08:00",
+ "generated_at": "2026-12-05T19:20:53+08:00",
  "updated": "2026-12-05 17:44",
  "window_days": 30,
  "counts": {
-  "news": 321,
-  "venues": 45,
+  "news": 319,
+  "venues": 43,
   "competitor": 245,
   "luxury": 25,
-  "moves": 20,
-  "new_venues": 5,
-  "new_venues_7d": 2
+  "moves": 18,
+  "new_venues": 3,
+  "new_venues_7d": 0
  },
  "competitor": [
   {
@@ -264,22 +264,6 @@
    "kind": "熄燈・停業"
   },
   {
-   "date": "2026-12-03",
-   "title": "樹林西園及鶯歌同慶活動中心啟用提供老人共餐及社區照顧關懷據點- 政府消息新聞",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbnRPODU4V2QwNTE3SkVnQXRKUDNMSWliYTR0TGltbXNESVZiWk9fV2kweTJkOFlLbXRzdnM1Ry13TU1kLVNDckcweGxDbkxrTnRhZF9DMTlWWEJjNDdwOTBZTUlQMjktYWNZbHJZUS1wcXAxRmJnUk9pU2N3Zm1mdXJxOE42STRLbVZ4WQ?oc=5",
-   "venue": "鶯歌同慶活動中心",
-   "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-12-03",
-   "title": "新北地方建設雙喜臨門！樹林西園、鶯歌同慶市民活動中心正式啟用- 生活新聞",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZDBQQXFndUhjbjBQa1NoNjJ6eDMzcnFlQUh5R2JYZzdpa0NRS3pYUkZPTHEwMGtDT1lONlZtMWR0QVFYVHRWcWwtbWI5Ykx1TGFxRjI4eTZRYkNWRU9ObnpMUUROWmVlallnLTI2UWhUQ3daY0hRS2RpWXZIeUI5cmR0MnlSY0M2cjVVb0NwOA?oc=5",
-   "venue": "鶯歌同慶市民活動中心",
-   "kind": "新開幕・啟用"
-  },
-  {
    "date": "2026-12-02",
    "title": "2027 臺北市傳統藝術季開幕音樂會3/24 國家音樂廳指揮蘇文慶黃瑩詞《臺北禮讚》首演｜喚月部落格",
    "source": "moonvoke.com",
@@ -294,31 +278,25 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWdDJNQ1c4a0Q2WnBEcHVfZjd2c3MtMUNyRTFWRkhHQmdtRDJMUTZsTjlhQmI1bC1KNUJZQThBWnFvYlJldm9kVS1OeXRqQVE0a0t1YVlPenBGN3hiQnd2RktmckN5YWZoYmhWNmUxZ3VFUVRpUEYtbTJlZ2c?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "「島語大巨蛋」11/26開幕，近300道料理、510坪大空間搶先看！",
+   "source": "Cosmopolitan",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUhHWGZTNTkzMk9CVEU4MllXblNJVkkyZmNiT2hzMkNQSUVUVE1MVmxJaVNQWFpDbUEwTXpRcmc3Q1J4X1BQMU9DN1FONDRSLTZfTUlaU2k2XzN0cWc0OFlneW1oMGtneFc3eFNwVE5DVFhPNWlRejlocWNVWV9fWm5sYldKVEFIRWZJWjVReUZJQQ?oc=5",
+   "venue": "台北大巨蛋",
+   "kind": "新開幕・啟用"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "南港 LaLaport KidZania 開幕！門票價格、停車折抵 7 小時、親子一日遊攻略",
+   "source": "果仁家",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBY00wNmtZdDRUeERxS2daZzFTV2RyQ1dacUM4ZENGbkdpSm12WjBYeklINjl5NTk1Y2J5OUd6YVl3QWh0NkhRM1FTOFg3QkFXalg0?oc=5",
+   "venue": "三井LaLaport台北南港",
+   "kind": "新開幕・啟用"
   }
  ],
  "new_venues": [
-  {
-   "date": "2026-12-03",
-   "title": "樹林西園及鶯歌同慶活動中心啟用提供老人共餐及社區照顧關懷據點- 政府消息新聞",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbnRPODU4V2QwNTE3SkVnQXRKUDNMSWliYTR0TGltbXNESVZiWk9fV2kweTJkOFlLbXRzdnM1Ry13TU1kLVNDckcweGxDbkxrTnRhZF9DMTlWWEJjNDdwOTBZTUlQMjktYWNZbHJZUS1wcXAxRmJnUk9pU2N3Zm1mdXJxOE42STRLbVZ4WQ?oc=5",
-   "venue": "鶯歌同慶活動中心",
-   "district": "鶯歌區",
-   "venue_type": "公有場地",
-   "reason": "第一次出現的場地（名單外，請確認）",
-   "fresh": true
-  },
-  {
-   "date": "2026-12-03",
-   "title": "新北地方建設雙喜臨門！樹林西園、鶯歌同慶市民活動中心正式啟用- 生活新聞",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZDBQQXFndUhjbjBQa1NoNjJ6eDMzcnFlQUh5R2JYZzdpa0NRS3pYUkZPTHEwMGtDT1lONlZtMWR0QVFYVHRWcWwtbWI5Ykx1TGFxRjI4eTZRYkNWRU9ObnpMUUROWmVlallnLTI2UWhUQ3daY0hRS2RpWXZIeUI5cmR0MnlSY0M2cjVVb0NwOA?oc=5",
-   "venue": "鶯歌同慶市民活動中心",
-   "district": "鶯歌區",
-   "venue_type": "公有場地",
-   "reason": "新開幕・啟用",
-   "fresh": true
-  },
   {
    "date": "2026-11-19",
    "title": "2027全台新開幕酒店盤點！台灣首間「溫德姆花園酒店」、安達仕酒店插旗台北&台中",
@@ -378,5 +356,57 @@
    "venue": "台北流行音樂中心",
    "count": 17
   }
- ]
+ ],
+ "similar": {
+  "window_days": 180,
+  "summary": "近 180 天台北市類似場地：新開幕 1 個、即將開幕 1 個；新北市另有 1 個",
+  "min_capacity": 100,
+  "items": [
+   {
+    "date": "2026-10-08",
+    "venue": "臺北洲際酒店",
+    "kind": "新開幕",
+    "city": "台北市",
+    "district": "信義區",
+    "venue_type": "飯店宴會廳",
+    "capacity": null,
+    "led": null,
+    "checked": false,
+    "note": "",
+    "title": "臺北洲際酒店今正式開幕 住房率目標80％",
+    "source": "自由財經",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SaUhidHdFd3VLUGl0eWtZMzhKY1ZFMm05SGZ0MXhKMXRrSjhLVVNmODY3UnhKaWpCWWRGcVFMbjJDLWlhYWhTRlE4M2VTMnljRkVKR2hoRGs3Z012eHJv0gFkQVVfeXFMTlNXVEUxaDI3TzFoNGZTeDJBbmI4UHBSMW1DQ0VXVkliRXV5akVyckJaaTB5UEk3M1ZVZGV0UjZXZVNrRFM3WTZ4VlJ1b0VpTTg3aUpfVWpFNEdFQnZ1cUEzTUpiMA?oc=5"
+   },
+   {
+    "date": "2026-11-19",
+    "venue": "溫德姆花園酒店",
+    "kind": "即將開幕",
+    "city": "台北市",
+    "district": "",
+    "venue_type": "飯店宴會廳",
+    "capacity": null,
+    "led": null,
+    "checked": false,
+    "note": "",
+    "title": "2027全台新開幕酒店盤點！台灣首間「溫德姆花園酒店」、安達仕酒店插旗台北&台中",
+    "source": "Harper's BAZAAR",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXNhRDFBNHBqU2RrVkEwZHRNRzBmWG9ZT1pCbEFBdm5HMHhTNGZOQVl3dkQtQmdVZWJDNHBfdlM1LVIwS1FsZ0RjaEZMSzBEUklDVTN4b3g0ckpjVENwZ2dXbUczcDQzNE5nOTA2ZDdTbVRyM3hWRkMzQnBMY25CR1d1MDR5b1JwX2k4b1FFMXljUQ?oc=5"
+   },
+   {
+    "date": "2026-07-16",
+    "venue": "板橋馥華艾美酒店",
+    "kind": "新開幕",
+    "city": "新北市",
+    "district": "板橋區",
+    "venue_type": "飯店宴會廳",
+    "capacity": null,
+    "led": null,
+    "checked": false,
+    "note": "",
+    "title": "旅宿新選｜「台北板橋馥華艾美酒店」7/15開幕！紐約漢德建築、BLINK操刀美學、集結14位藝術家，9大亮點解構當代旅宿設計",
+    "source": "Vogue Taiwan",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNa2liOC1nazZTZjduSm1QenVsLTYyZE5zRlFqUHNPbXl0bGZqcU84WWJ2QmRNZGRoUTZmV3B4aVN3TEk2ZW1oQ1FvSjlMalVFWVYxWGh0c0dneXUyaUgxMXR0M2Mtb1RTRm12bFd3dVRGQ3BYdWdBYWZRWXp3R0dHQ1RlQkVSVDRsUW1KTC1sVUZOd1BXREVDU0pLa25IMW1hZGpWX0lJVDc?oc=5"
+   }
+  ]
+ }
 }

@@ -1627,46 +1627,6 @@
    "new_venue": ""
   },
   {
-   "ts": 1796282481000,
-   "time": "2026-12-03 15:21",
-   "title": "樹林西園及鶯歌同慶活動中心啟用提供老人共餐及社區照顧關懷據點- 政府消息新聞",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbnRPODU4V2QwNTE3SkVnQXRKUDNMSWliYTR0TGltbXNESVZiWk9fV2kweTJkOFlLbXRzdnM1Ry13TU1kLVNDckcweGxDbkxrTnRhZF9DMTlWWEJjNDdwOTBZTUlQMjktYWNZbHJZUS1wcXAxRmJnUk9pU2N3Zm1mdXJxOE42STRLbVZ4WQ?oc=5",
-   "query": "新北 場館 啟用 租借",
-   "group": "newvenue",
-   "id": 1058,
-   "sections": [
-    "venue",
-    "newvenue"
-   ],
-   "competitor": "",
-   "competitor_tier": "",
-   "brands": [],
-   "lux_types": [],
-   "event_name": "樹林西園及鶯歌同慶活動中心啟用提供老人共餐及社區照顧關懷",
-   "event_from": "標題前段",
-   "organizer": "",
-   "venues": [
-    "鶯歌同慶活動中心"
-   ],
-   "venue_how": [
-    "規則"
-   ],
-   "city": "新北市",
-   "district": "鶯歌區",
-   "venue_type": "公有場地",
-   "uses": [],
-   "events": [
-    "新開幕・啟用"
-   ],
-   "price": [],
-   "capacity": [],
-   "dates": [],
-   "note": "新開幕・啟用；場地名由規則判斷，請確認",
-   "new_venue": "第一次出現的場地（名單外，請確認）",
-   "dup_of": null
-  },
-  {
    "ts": 1796282288000,
    "time": "2026-12-03 15:18",
    "title": "TWG Tea台北101旗艦店重新開幕！外帶杯太美好時髦一定要試試，還有90多款外帶茶買一送一只有五天！",
@@ -1748,46 +1708,6 @@
    "note": "",
    "dup_of": null,
    "new_venue": ""
-  },
-  {
-   "ts": 1796279543000,
-   "time": "2026-12-03 14:32",
-   "title": "新北地方建設雙喜臨門！樹林西園、鶯歌同慶市民活動中心正式啟用- 生活新聞",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZDBQQXFndUhjbjBQa1NoNjJ6eDMzcnFlQUh5R2JYZzdpa0NRS3pYUkZPTHEwMGtDT1lONlZtMWR0QVFYVHRWcWwtbWI5Ykx1TGFxRjI4eTZRYkNWRU9ObnpMUUROWmVlallnLTI2UWhUQ3daY0hRS2RpWXZIeUI5cmR0MnlSY0M2cjVVb0NwOA?oc=5",
-   "query": "新北 場館 啟用 租借",
-   "group": "newvenue",
-   "id": 1057,
-   "sections": [
-    "venue",
-    "newvenue"
-   ],
-   "competitor": "",
-   "competitor_tier": "",
-   "brands": [],
-   "lux_types": [],
-   "event_name": "新北地方建設雙喜臨門",
-   "event_from": "標題前段",
-   "organizer": "",
-   "venues": [
-    "鶯歌同慶市民活動中心"
-   ],
-   "venue_how": [
-    "規則"
-   ],
-   "city": "新北市",
-   "district": "鶯歌區",
-   "venue_type": "公有場地",
-   "uses": [],
-   "events": [
-    "新開幕・啟用"
-   ],
-   "price": [],
-   "capacity": [],
-   "dates": [],
-   "note": "新開幕・啟用；場地名由規則判斷，請確認",
-   "new_venue": "新開幕・啟用",
-   "dup_of": null
   },
   {
    "ts": 1796278576000,
@@ -46196,7 +46116,7 @@
   "promoted_from_excluded": 0
  },
  "last_reclassify": {
-  "time": "2026-12-05 17:41",
+  "time": "2026-12-05 19:20",
   "mode": "reclassify",
   "queries": 59,
   "failed_queries": 0,
@@ -46204,7 +46124,7 @@
   "added": 0,
   "excluded": 0,
   "too_old": 0,
-  "removed_by_rules": 0,
+  "removed_by_rules": 2,
   "promoted_from_excluded": 0
  }
 }

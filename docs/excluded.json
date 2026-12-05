@@ -1596,6 +1596,16 @@
    "reason": "沒有場地名稱"
   },
   {
+   "ts": 1796282481000,
+   "time": "2026-12-03 15:21",
+   "title": "樹林西園及鶯歌同慶活動中心啟用提供老人共餐及社區照顧關懷據點- 政府消息新聞",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbnRPODU4V2QwNTE3SkVnQXRKUDNMSWliYTR0TGltbXNESVZiWk9fV2kweTJkOFlLbXRzdnM1Ry13TU1kLVNDckcweGxDbkxrTnRhZF9DMTlWWEJjNDdwOTBZTUlQMjktYWNZbHJZUS1wcXAxRmJnUk9pU2N3Zm1mdXJxOE42STRLbVZ4WQ?oc=5",
+   "query": "新北 場館 啟用 租借",
+   "group": "newvenue",
+   "reason": "規則調整後不符"
+  },
+  {
    "ts": 1796280917000,
    "time": "2026-12-03 14:55",
    "title": "最強臺北咖啡節來了！30家日本神店7家百大咖啡館 衝刺1.8萬人入場 | 太報",
@@ -1644,6 +1654,16 @@
    "query": "(\"台北萬豪酒店\" OR \"台北喜來登大飯店\" OR \"台北福華大飯店\" OR \"台北美福大飯店\" OR \"台北文華東方酒店\" OR \"台北六福萬怡酒店\")",
    "group": "competitor",
    "reason": "飯店新聞但與場地租用無關"
+  },
+  {
+   "ts": 1796279543000,
+   "time": "2026-12-03 14:32",
+   "title": "新北地方建設雙喜臨門！樹林西園、鶯歌同慶市民活動中心正式啟用- 生活新聞",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZDBQQXFndUhjbjBQa1NoNjJ6eDMzcnFlQUh5R2JYZzdpa0NRS3pYUkZPTHEwMGtDT1lONlZtMWR0QVFYVHRWcWwtbWI5Ykx1TGFxRjI4eTZRYkNWRU9ObnpMUUROWmVlallnLTI2UWhUQ3daY0hRS2RpWXZIeUI5cmR0MnlSY0M2cjVVb0NwOA?oc=5",
+   "query": "新北 場館 啟用 租借",
+   "group": "newvenue",
+   "reason": "規則調整後不符"
   },
   {
    "ts": 1796279480000,
@@ -2886,27 +2906,7 @@
    "query": "(台北福華大飯店 OR 台北美福大飯店 OR 台北文華東方酒店 OR 台北六福萬怡酒店 OR 台北國賓大飯店)",
    "group": "competitor",
    "reason": "飯店新聞但與場地租用無關"
-  },
-  {
-   "ts": 1796087280000,
-   "time": "2026-12-01 09:08",
-   "title": "台中北屯新地標！雲品國際三品牌12月底開幕 粵菜、宴會、鐵板燒一次滿足",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQNlRFUUdYY3NDbnI1TkVIX2dZR3NQeFZCWVQyS2V2RnpDMTlOTkk4SVpjVEZ3V3VUdTNvZTEtS3NpZ3o0V0JheHFzTGhQdXB1RTlOSlJjNkY3UG5XYkJKOU10NWdnazJHems5dVZNaXVla1kzeVBmZ3UxMUR4RXUzYmZ3al9waTJ0cEhJWHprYnpSYmJHY3ZNMzNYVDJ0VUVwN0FOVW1DdWJNUU9wUGR3bS1WU3RDVWJlekFxdVJQRGtHMnpxdE0tOVR4UDN4dnFTRHFMZ2hEa0tVRG5wS1lrTVpDckZ5TVp2TTkyWVp0Y3p3NDBaWFJHQnVBUVlVakdGTDdTODU5RHFjVlQ5WXdYN0EzMm9LMjl4THAzS1Joa3BnQ1Z0T0F2aTlpMmI4X2xFemNoT2tmTzFhRFBveXYyVE43OEpHdF8xZlp1ck9QemEydXJDTmFOUzA3TllkUlE5ZVJraG1SSDFaY2RfWlRv?oc=5",
-   "query": "新北 新開幕 宴會廳",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1796086800000,
-   "time": "2026-12-01 09:00",
-   "title": "2027年2月韓星陣容太狂！IU、BIGBANG、EXO來台　粉絲窩應援票選開跑",
-   "source": "ETtoday星光雲| ETtoday新聞雲",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Cc1NkdUFjQ3djeEtseWlwV3NmaTE3VVowZm5YWjRZVFpjQTJkelFFSmlicVZrS2xFV2MtN3A3My1lUWJNbjdzSmtaNldNUdIBTEFVX3lxTE5BYTRNaG9wNGZwX0FsbVRtaWlxam5HRGFZRHprWElucjdHdW5FbEQ1T181V2lQRHF4SWJPSWU5c3I3MkdlZjlkRWJmd3M?oc=5",
-   "query": "(\"瓶蓋工廠台北製造所\" OR \"瓶蓋工廠\" OR \"花漾展演空間\" OR \"花漾Hana\" OR \"統創NUZONE\" OR \"NUZONE\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
   }
  ],
- "updated": "2026-12-05 17:44"
+ "updated": "2026-12-05 19:20"
 }

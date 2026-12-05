@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import venues as V  # noqa: E402
+import similar  # noqa: E402
 
 QUERIES = [
     "台北 場地租借", "台北 場地出租", "新北 場地租借", "新北 場地出租",
@@ -319,6 +320,8 @@ def extract_organizer(title, brands):
 
 
 # 社會新聞：有場地名稱但跟場地經營無關
+# 使用者 2026-12-05 要求預先排除：社區、長照類的公有場地新聞（不是我們這類的出租場地）
+SKIP_WORDS = ["老人共餐", "老人共山", "共餐", "社區照顧", "關懷據點", "市民活動中心"]
 NOISE_WORDS = ["偷", "竊", "詐騙", "搶劫", "車禍", "墜樓", "身亡", "陳屍", "毒品", "販毒", "性侵", "猥褻", "持刀", "鬥毆", "砍人"]
 
 
@@ -363,6 +366,8 @@ def analyze(title):
     # 只有飯店的新聞，標題要跟宴會／會議／場地有關才收（排除年菜、住房、餐廳優惠）
     if len(norm(title)) < 10 or any(norm(title) == norm(n) for name, aliases, *_ in V.VENUES for n in [name] + aliases):
         return None, "標題太短或只有場地名稱"
+    if any(w in title for w in SKIP_WORDS):
+        return None, "社區、長照類新聞（預先排除）"
     if any(w in title for w in NOISE_WORDS):
         return None, "社會新聞（竊盜、事故等）"
     brands = match_brands(title)
@@ -507,6 +512,7 @@ def build_hub(data, now):
         "new_venues": [dict(base(n), venue=n["venues"][0], district=place(n), venue_type=n["venue_type"],
                             reason=n["new_venue"], fresh=n["ts"] >= fresh_since) for n in newv[:8]],
         "top_venues": [{"venue": k, "count": v} for k, v in sorted(venue_count.items(), key=lambda kv: -kv[1])[:6]],
+        "similar": similar.build(items, now),   # 跟我們類似的場地：新開幕、即將開幕、翻新（條件在 similar.json）
     }
 
 
