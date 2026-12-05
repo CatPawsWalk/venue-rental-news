@@ -1,6 +1,6 @@
 # 大台北場地出租新聞（venue-rental-news）
 
-2026-12-05 建立，架構仿照 `handoff/hotel-news`。GitHub：`CatPawsWalk/venue-rental-news`（**公開** repo，使用者 2026-12-05 決定），網頁用 GitHub Pages：https://catpawswalk.github.io/venue-rental-news/ 。**每日排程（workflow）先停用，等使用者同意再開。** 公開網址、頁面資訊與 repo 檔案都不要出現公司名稱或內部專案代號。
+2026-12-05 建立，架構仿照 `handoff/hotel-news`。GitHub：`CatPawsWalk/venue-rental-news`（**公開** repo，使用者 2026-12-05 決定），網頁用 GitHub Pages：https://catpawswalk.github.io/venue-rental-news/ 。**每日排程 2026-12-05 經使用者同意開啟**（先手動跑了兩次測試，都成功）。 公開網址、頁面資訊與 repo 檔案都不要出現公司名稱或內部專案代號。
 
 ## 這是什麼
 每天自動搜尋台北市、新北市跟場地出租有關的新聞，整理成列表加分析，給同事看場地市場動態（誰在辦什麼、哪裡新開／熄燈、招租、租金）。
@@ -32,7 +32,7 @@
 - `docs/excluded.json`：最近 300 則被排除的新聞與原因。
 - `docs/hub.json`（schema `venue-news-hub/1`，**欄位不要隨便改，hub 依這個格式讀**）：`schema`、`generated_at`、`updated`、`window_days`(30)、`counts{news, venues, competitor, luxury, moves, new_venues, new_venues_7d}`（近 30 天、合併相似報導後）、`competitor[]`（最新 10 則，同一家最多 2 則：`date, venue, tier, district, event, organizer, event_type, title, source, link`）、`luxury[]`（最新 10 則：`date, brand, event, venue, district, event_type, title, source, link`）、`moves[]`（6 則：`date, venue, kind, title, source, link`）、`new_venues[]`（近 30 天每個場地一則，最多 8：`date, venue, district, venue_type, reason, fresh`（近 7 天為 true）`, title, source, link`）、`top_venues[]`（`venue, count`）。清單裡同一件事只留一則（同場地 3 天內標題相近；精品另以同品牌同場地 7 天內合併）。只有公開新聞，沒有個資。
 - `docs/index.html`：純前端，讀 news.json、excluded.json。最上面是新場地提醒框；上方分頁切換「全部／競業動態／精品業活動／新場地提醒」（網址加 `#comp`、`#lux`、`#new` 直接開）；競業分頁欄位：日期、競業場地（主要／其他）、活動名稱、主辦／客戶、活動類型、地區、新聞；精品分頁：日期、品牌、活動、場地、地區、活動類型、新聞。其餘：摘要數字卡、依場地／類型／行政區／用途的長條排行（點一下篩選）、場地動態清單、本期新出現的場地、可排序的新聞表格、合併相似報導、被排除新聞清單、欄位說明。有 `noindex`。
-- `.github/workflows/update-news.yml`：cron `0 0 * * *`（台北 08:00）＋手動觸發；有變動就由 `news-bot` 提交 `docs/news.json`、`docs/excluded.json`、`docs/hub.json`；失敗時開／補充「場地新聞自動更新失敗」Issue；這次新抓到新場地提醒時，開「新場地租賃提醒 YYYY-MM-DD（N 則）」Issue（內容由腳本寫到 `NEW_VENUE_REPORT` 指定的檔案，數量從 step output `new_venues` 讀）。**這兩個 Issue 步驟都還沒在 GitHub 上實際跑過。**需要 `contents: write`、`issues: write`。
+- `.github/workflows/update-news.yml`：cron `0 0 * * *`（台北 08:00）＋手動觸發；有變動就由 `news-bot` 提交 `docs/news.json`、`docs/excluded.json`、`docs/hub.json`；失敗時開／補充「場地新聞自動更新失敗」Issue；這次新抓到新場地提醒時，開「新場地租賃提醒 YYYY-MM-DD（N 則）」Issue（內容由腳本寫到 `NEW_VENUE_REPORT` 指定的檔案，數量從 step output `new_venues` 讀）。2026-12-05 測試：新場地 Issue 有開成功（#1，12 則有 11 則誤報，修正規則後已關閉）；第二次執行沒有新提醒，正確略過。失敗 Issue 步驟還沒實際觸發過。需要 `contents: write`、`issues: write`。
 
 ## 啟動
 本機測試：`python scripts/fetch_news.py`，再 `python -m http.server -d docs` 開 `http://localhost:8000/`。
@@ -46,14 +46,14 @@
 - 價格欄可能是票價或年菜價，不一定是場租。
 - 演唱會、展覽在某場地舉辦的新聞佔多數（訊息類型「活動舉辦」），代表該場地有被租用，但不是出租本身的新聞。
 - Google 新聞 RSS 沒有正式 SLA，格式改變時腳本會壞（會讓 workflow 失敗並開 Issue）。
-- 新場地提醒只看標題，會有誤報（例如「2027 全台新開幕酒店盤點」會讓已知飯店被提醒）與重複（同一個活動中心兩種寫法：鶯歌同慶活動中心／鶯歌同慶市民活動中心）；也抓不到只在內文提到的新場地。「名單外第一次出現」是跟目前資料比，第一次建資料時會一次出現很多。
+- 新場地提醒排除場地「裡面」的餐廳、店家、專櫃開幕和活動開幕式（`ALERT_NOT_OPENING`），每次 Issue 同一場地只列一則。仍只看標題，會有誤報（例如「2027 全台新開幕酒店盤點」會讓已知飯店被提醒）與重複（同一個活動中心兩種寫法：鶯歌同慶活動中心／鶯歌同慶市民活動中心）；也抓不到只在內文提到的新場地。「名單外第一次出現」是跟目前資料比，第一次建資料時會一次出現很多。
 - 競業新聞以松菸（183 則）、TICC、北藝中心、洲際的活動新聞為多；富邦、IEAT、集思南港／北科大、矽谷、崇友、大安福華、華南銀行、台北漢來在近一年的新聞標題都沒出現（0 則）。
 - 名單內的場地不檢查地區，所以跨國品牌（德事商務中心）的香港新聞也會被收進來。
 - 精品新聞有些只是名人到精品店、捐外套等，不一定是場地活動；多個場地同時出現時，「場地」取名單順序第一個（例如「大巨蛋旁的洲際酒店開幕」可能記成大巨蛋）。
 - 第一次本機執行（2026-12-05）有一組關鍵字被 Google 回 429，之後加了重試，但重試在 GitHub Actions 上還沒實際跑過。
 
 ## 待辦清單
-1. 使用者決定：何時開每日排程；確認 competitors.json 每項的「check」欄（集思據點、大安福華會館是否等於福華國際文教會館、花漾、台北漢來、崇友、富邦、IEAT 的正式名稱與地點），以及 Regus 要不要加。
+1. 使用者確認 competitors.json 每項的「check」欄（集思據點、大安福華會館是否等於福華國際文教會館、花漾、台北漢來、崇友、富邦、IEAT 的正式名稱與地點），以及 Regus 要不要加。
    - 儀表板區塊：使用者同意後，由儀表板那邊的對話套用修改檔、設環境變數 `VENUE_NEWS_URL=https://catpawswalk.github.io/venue-rental-news/hub.json`（可再設 `VENUE_NEWS_PAGE`），再部署。
 2. 使用者看過結果後，補場地名單（例如自家與同業場地）、調整要不要保留「活動舉辦」類新聞。
 3. 第二階段（尚未做）：放寬到沒有場地名稱但跟出租有關的新聞、或抓內文。
