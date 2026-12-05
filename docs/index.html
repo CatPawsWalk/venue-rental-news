@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>大台北場地出租新聞</title>
+<style>
+  :root { --bg:#f6f5f2; --card:#fff; --ink:#222; --mute:#6b6b6b; --line:#e4e1da; --accent:#b4532a; --soft:#f3e6df; --warn:#8a5a00; --warnbg:#fff4d6; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Noto Sans TC","Microsoft JhengHei",sans-serif; background:var(--bg); color:var(--ink); }
+  .wrap { max-width:1240px; margin:0 auto; padding:20px 16px 48px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  h2 { font-size:16px; margin:0 0 10px; }
+  .sub { color:var(--mute); font-size:13px; margin-bottom:14px; line-height:1.6; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px; margin-bottom:12px; position:sticky; top:0; z-index:2; }
+  .bar input[type=search], .bar select { padding:7px 9px; border:1px solid var(--line); border-radius:6px; font-size:14px; background:#fff; }
+  .bar input[type=search] { flex:1; min-width:180px; }
+  .bar label { font-size:14px; display:flex; align-items:center; gap:5px; color:var(--mute); }
+  button { padding:7px 12px; border:1px solid var(--accent); background:#fff; color:var(--accent); border-radius:6px; font-size:14px; cursor:pointer; }
+  .tabs { display:flex; gap:6px; margin-bottom:10px; flex-wrap:wrap; }
+  .tabs button { background:#fff; color:var(--ink); border-color:var(--line); font-weight:600; }
+  .tabs button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .tabs .tip { font-size:13px; color:var(--mute); align-self:center; margin-left:6px; }
+  .tag.tier-主要 { background:#fde2d4; color:#8f3a12; }
+  .alertbox { border:2px solid #d97706; background:#fff7e6; border-radius:10px; padding:12px 14px; margin-bottom:12px; }
+  .alertbox h2 { color:#92400e; margin:0 0 6px; font-size:16px; }
+  .alertbox ul { margin:0; padding-left:18px; font-size:14px; line-height:1.7; }
+  .alertbox .why { font-size:12px; color:#92400e; margin-left:6px; }
+  .alertbox.quiet { border:1px solid var(--line); background:var(--card); }
+  .alertbox.quiet h2 { color:var(--mute); font-size:14px; }
+  .alertbox button { margin-top:8px; }
+  .tag.nv { background:#fff1d6; color:#92400e; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; margin-bottom:12px; }
+  .tile { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; cursor:default; }
+  .tile.click { cursor:pointer; }
+  .tile.click:hover { border-color:var(--accent); }
+  .tile .n { font-size:26px; font-weight:600; }
+  .tile .l { font-size:13px; color:var(--mute); margin-top:2px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:10px; margin-bottom:12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px; }
+  .card .hint { font-size:12px; color:var(--mute); font-weight:normal; margin-left:6px; }
+  .rank { list-style:none; margin:0; padding:0; }
+  .rank li { display:grid; grid-template-columns:minmax(0,9em) 1fr 2.6em; gap:8px; align-items:center; font-size:13px; padding:3px 4px; border-radius:6px; cursor:pointer; }
+  .rank li:hover, .rank li.on { background:var(--soft); }
+  .rank .name { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .rank .track { height:10px; }
+  .rank .fill { height:10px; background:var(--accent); border-radius:0 4px 4px 0; min-width:2px; }
+  .rank .v { text-align:right; color:var(--mute); font-variant-numeric:tabular-nums; }
+  .moves { list-style:none; margin:0; padding:0; max-height:260px; overflow:auto; }
+  .moves li { font-size:13px; padding:6px 0; border-bottom:1px solid var(--line); line-height:1.5; }
+  .moves li:last-child { border-bottom:0; }
+  .moves .d { color:var(--mute); margin-right:6px; }
+  .tag { display:inline-block; font-size:12px; padding:1px 7px; border-radius:10px; background:#efede8; color:#444; margin:1px 3px 1px 0; white-space:nowrap; }
+  .tag.ev { background:var(--soft); color:var(--accent); }
+  .tag.rule { background:var(--warnbg); color:var(--warn); }
+  .tablewrap { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:10px; }
+  table { width:100%; border-collapse:collapse; min-width:1100px; }
+  th, td { padding:9px 10px; text-align:left; font-size:14px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:#faf9f6; font-size:13px; color:var(--mute); white-space:nowrap; cursor:pointer; user-select:none; }
+  th.sorted::after { content:attr(data-arrow); margin-left:4px; color:var(--accent); }
+  td.date { white-space:nowrap; color:var(--mute); width:92px; }
+  td.venue { width:170px; font-weight:600; }
+  td.venue .more { font-weight:normal; color:var(--mute); font-size:12px; display:block; }
+  td a { color:var(--ink); text-decoration:none; }
+  td a:hover { color:var(--accent); text-decoration:underline; }
+  td .src { display:block; font-size:12px; color:var(--mute); margin-top:2px; }
+  td.nw { white-space:nowrap; }
+  td.evn { min-width:170px; }
+  td.title { min-width:340px; }
+  td.note { font-size:13px; color:var(--mute); width:170px; }
+  .dupbtn { font-size:12px; color:var(--accent); cursor:pointer; text-decoration:underline; }
+  .duprow td { background:#fbfaf7; font-size:13px; }
+  .empty { text-align:center; color:var(--mute); padding:36px 12px; }
+  .status { font-size:13px; color:var(--mute); margin:0 2px 8px; min-height:18px; }
+  details { margin-top:16px; background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; }
+  summary { cursor:pointer; font-size:14px; color:var(--mute); }
+  details table { min-width:0; }
+  .method { font-size:13px; color:var(--mute); line-height:1.7; }
+  .method b { color:var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>大台北場地出租新聞</h1>
+  <div class="sub" id="sub">資料來源：Google 新聞（台北市、新北市場地相關關鍵字）・每天早上 8 點自動更新・目前只收錄「標題有出現場地名稱」的新聞</div>
+
+  <div class="tabs" id="tabs">
+    <button data-view="all" class="on">全部場地新聞</button>
+    <button data-view="comp">競業動態</button>
+    <button data-view="lux">精品業活動</button>
+    <button data-view="new">🆕 新場地提醒</button>
+    <span class="tip" id="viewtip"></span>
+  </div>
+  <div class="bar">
+    <input type="search" id="q" placeholder="搜尋標題、場地、媒體…">
+    <select id="f_city"><option value="">全部縣市</option></select>
+    <select id="f_district"><option value="">全部行政區</option></select>
+    <select id="f_type"><option value="">全部場地類型</option></select>
+    <select id="f_use"><option value="">全部用途</option></select>
+    <select id="f_event"><option value="">全部訊息類型</option></select>
+    <select id="f_range">
+      <option value="0">全部時間</option>
+      <option value="7">近 7 天</option>
+      <option value="30">近 30 天</option>
+      <option value="90">近 90 天</option>
+    </select>
+    <label><input type="checkbox" id="f_merge" checked> 合併相似報導</label>
+    <label><input type="checkbox" id="f_rule"> 只看待確認</label>
+    <button id="clear">清除篩選</button>
+  </div>
+  <div class="status" id="status"></div>
+
+  <div id="alertbox"></div>
+  <div class="tiles" id="tiles"></div>
+
+  <div class="grid">
+    <div class="card"><h2><span id="h_r1">依場地</span><span class="hint">點一下可篩選</span></h2><ul class="rank" id="r_venue"></ul></div>
+    <div class="card"><h2 id="h_r2">依場地類型</h2><ul class="rank" id="r_type"></ul></div>
+    <div class="card"><h2>依行政區</h2><ul class="rank" id="r_district"></ul></div>
+    <div class="card"><h2 id="h_r4">依出租用途</h2><ul class="rank" id="r_use"></ul></div>
+  </div>
+  <div class="grid">
+    <div class="card"><h2>場地動態<span class="hint">新開幕、熄燈、改建、招租、租金等</span></h2><ul class="moves" id="moves"></ul></div>
+    <div class="card"><h2>本期新出現的場地<span class="hint">在所選期間第一次被報導</span></h2><ul class="moves" id="newvenues"></ul></div>
+  </div>
+
+  <div class="tablewrap">
+    <table>
+      <thead id="thead"></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+
+  <details id="excl">
+    <summary>被排除的新聞（沒有出現場地名稱，或場地無法確認在大台北）— 供檢查是否漏抓</summary>
+    <div class="status" id="exclStatus"></div>
+    <table><tbody id="exclRows"></tbody></table>
+  </details>
+
+  <details>
+    <summary>欄位說明與判斷方式</summary>
+    <div class="method">
+      <p><b>收錄條件（第一階段）</b>：新聞標題要出現具體場地名稱才收錄。判斷全部在程式裡用名單和規則比對，不使用 AI 或外部分析服務。</p>
+      <p><b>場地</b>：先比對內建的大台北場地名單（例如台北國際會議中心、南港展覽館、華山1914、各大飯店宴會廳）；名單沒有的，用「名稱＋場地字尾」規則判斷（例如「○○展演空間」「○○宴會廳」），而且標題要提到台北／新北或行政區。規則判斷的會標示<span class="tag rule">待確認</span>。</p>
+      <p><b>地區、類型</b>：名單內的場地用名單資料；規則判斷的從標題地名推測，推不出來就只顯示縣市或空白。</p>
+      <p><b>用途、訊息類型、規模・價格、備註</b>：只從標題字詞擷取（例如「尾牙」→尾牙春酒、「熄燈」→熄燈・停業、「10桌」→規模）。標題沒寫就不會有，數字也可能是活動票價而非場租，僅供參考。</p>
+      <p><b>合併相似報導</b>：同一場地、3 天內、標題相似的多家媒體報導，只顯示最早一則，其餘收在「另有 N 則」。</p>
+    </div>
+  </details>
+</div>
+
+<script>
+  var all = [], dupMap = {}, sortKey = 'ts', sortDir = -1, openDup = {}, view = 'all';
+  var VIEW_TIP = {
+    all: '標題有出現大台北場地名稱的新聞',
+    comp: '標題提到競業場地（會議中心、文創園區、飯店宴會廳等）的新聞：他們最近承辦了哪些活動',
+    lux: '標題同時有精品品牌與場地名稱：精品業最近在哪些場地辦活動',
+    new: '可能是新的出租場地：新開幕・啟用、興建中、標題提到開放租借，或名單外第一次出現的場地（只看標題判斷，請人工確認）'
+  };
+  var COLS = {
+    all: [['ts', '日期'], ['venue', '場地'], ['district', '地區'], ['venue_type', '類型'], ['uses', '用途'], ['events', '訊息類型'], ['title', '新聞標題／媒體'], ['facts', '規模・價格'], ['note', '備註']],
+    comp: [['ts', '日期'], ['competitor', '競業場地'], ['event_name', '活動名稱'], ['organizer', '主辦／客戶'], ['uses', '活動類型'], ['district', '地區'], ['title', '新聞標題／媒體'], ['note', '備註']],
+    new: [['ts', '日期'], ['venue', '場地'], ['district', '地區'], ['venue_type', '類型'], ['new_venue', '為什麼提醒'], ['title', '新聞標題／媒體'], ['note', '備註']],
+    lux: [['ts', '日期'], ['brands', '品牌'], ['event_name', '活動'], ['venue', '場地'], ['district', '地區'], ['lux_types', '活動類型'], ['title', '新聞標題／媒體'], ['note', '備註']]
+  };
+  var $ = function (id) { return document.getElementById(id); };
+  var FILTERS = ['f_city', 'f_district', 'f_type', 'f_use', 'f_event'];
+  var MOVE_EVENTS = ['新開幕・啟用', '熄燈・停業', '整修・改建', '興建中', '招租・標租・委外', '租金・價格', '租借・申請'];
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function safeUrl(u) { return /^https?:\/\//i.test(u || '') ? u : '#'; }
+  function place(n) { return n.district || n.city || ''; }
+
+  function load() {
+    fetch('news.json?t=' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+      all = d.news || [];
+      dupMap = {};
+      all.forEach(function (n) { if (n.dup_of) (dupMap[n.dup_of] = dupMap[n.dup_of] || []).push(n); });
+      var lr = d.last_run || {};
+      $('sub').innerHTML = esc($('sub').textContent) + '<br>最後更新：' + esc(d.updated || '—') +
+        (lr.fetched != null ? '　本次抓到 ' + lr.fetched + ' 則、新增 ' + lr.added + ' 則、排除 ' + lr.excluded + ' 則' : '');
+      fillSelect('f_city', all.map(function (n) { return n.city; }));
+      fillSelect('f_district', all.map(function (n) { return n.district; }));
+      fillSelect('f_type', all.map(function (n) { return n.venue_type; }));
+      fillSelect('f_use', [].concat.apply([], all.map(function (n) { return n.uses; })));
+      fillSelect('f_event', [].concat.apply([], all.map(function (n) { return n.events; })));
+      render();
+    }).catch(function (e) { $('status').textContent = '讀取資料失敗：' + e; });
+  }
+
+  function fillSelect(id, values) {
+    var sel = $(id), counts = {};
+    values.forEach(function (v) { if (v) counts[v] = (counts[v] || 0) + 1; });
+    Object.keys(counts).sort(function (a, b) { return counts[b] - counts[a]; }).forEach(function (v) {
+      var o = document.createElement('option'); o.value = v; o.textContent = v + '（' + counts[v] + '）'; sel.appendChild(o);
+    });
+  }
+
+  // 套用篩選（不含「合併相似報導」）
+  function filtered() {
+    var q = $('q').value.trim().toLowerCase();
+    var days = +$('f_range').value, since = days ? Date.now() - days * 86400000 : 0;
+    var c = $('f_city').value, di = $('f_district').value, t = $('f_type').value, u = $('f_use').value, ev = $('f_event').value;
+    var onlyRule = $('f_rule').checked;
+    return all.filter(function (n) {
+      if (since && n.ts < since) return false;
+      if (c && n.city !== c) return false;
+      if (di && n.district !== di) return false;
+      if (t && n.venue_type !== t) return false;
+      if (u && n.uses.indexOf(u) < 0) return false;
+      if (ev && n.events.indexOf(ev) < 0) return false;
+      if (onlyRule && n.venue_how.indexOf('規則') < 0) return false;
+      if (view === 'comp' && (n.sections || []).indexOf('competitor') < 0) return false;
+      if (view === 'lux' && (n.sections || []).indexOf('luxury') < 0) return false;
+      if (view === 'new' && !n.new_venue) return false;
+      if (q) {
+        var hay = (n.title + ' ' + n.source + ' ' + n.venues.join(' ') + ' ' + place(n) + ' ' + n.note + ' ' + (n.brands || []).join(' ') + ' ' + (n.organizer || '') + ' ' + (n.lux_types || []).join(' ') + ' ' + n.uses.join(' ')).toLowerCase();
+        if (hay.indexOf(q) < 0) return false;
+      }
+      return true;
+    });
+  }
+
+  function render() {
+    var list = filtered();
+    var merge = $('f_merge').checked;
+    var shown = merge ? list.filter(function (n) { return !n.dup_of; }) : list;
+    // 合併時，被合併的報導如果主報導不在篩選結果裡，仍要顯示
+    if (merge) {
+      var ids = {}; shown.forEach(function (n) { ids[n.id] = 1; });
+      list.forEach(function (n) { if (n.dup_of && !ids[n.dup_of] && !list.some(function (m) { return m.id === n.dup_of; })) shown.push(n); });
+    }
+    renderAlert();
+    renderTiles(list, shown);
+    $('h_r1').textContent = view === 'comp' ? '依競業場地' : view === 'lux' ? '依品牌' : '依場地';
+    $('h_r2').textContent = view === 'lux' ? '精品活動場地' : '依場地類型';
+    $('h_r4').textContent = view === 'lux' ? '依精品活動類型' : view === 'comp' ? '依活動類型' : '依出租用途';
+    renderRank('r_venue', count(shown, function (n) { return view === 'comp' ? [n.competitor] : view === 'lux' ? n.brands : [n.venues[0]]; }), 12, 'q');
+    if (view === 'lux') renderRank('r_type', count(shown, function (n) { return [n.venues[0]]; }), 12, 'q');
+    else renderRank('r_type', count(shown, function (n) { return [n.venue_type]; }), 12, 'f_type');
+    renderRank('r_district', count(shown, function (n) { return [place(n) || '未知']; }), 12, 'f_district');
+    if (view === 'lux') renderRank('r_use', count(shown, function (n) { return n.lux_types.length ? n.lux_types : ['未標示']; }), 12, 'q');
+    else renderRank('r_use', count(shown, function (n) { return n.uses.length ? n.uses : ['未標示']; }), 12, 'f_use');
+    $('viewtip').textContent = VIEW_TIP[view];
+    renderMoves(shown);
+    renderNewVenues(list);
+    renderTable(shown);
+    $('status').textContent = '顯示 ' + shown.length + ' 則' + (merge && shown.length !== list.length ? '（共 ' + list.length + ' 篇報導，已合併相似報導）' : '') + '　資料內共 ' + all.length + ' 篇報導';
+  }
+
+  // 新場地提醒：不受篩選影響，永遠看全部資料。近 7 天有就用醒目的橘框，否則只列近 30 天的摘要
+  function renderAlert() {
+    var now = Date.now(), seen = {}, rows = all.filter(function (n) { return n.new_venue && !n.dup_of && n.ts >= now - 30 * 86400000; })
+      .sort(function (a, b) { return b.ts - a.ts; })
+      .filter(function (n) { var k = n.venues[0]; if (seen[k]) return false; seen[k] = 1; return true; });
+    var fresh = rows.filter(function (n) { return n.ts >= now - 7 * 86400000; });
+    if (!rows.length) { $('alertbox').innerHTML = ''; return; }
+    var list = (fresh.length ? fresh : rows).slice(0, 8).map(function (n) {
+      return '<li>' + n.time.slice(0, 10) + ' <b>' + esc(n.venues[0]) + '</b>（' + esc(place(n) || '地區未知') + '・' + esc(n.venue_type) + '）<span class="why">' + esc(n.new_venue) + '</span><br>' +
+        '<a href="' + esc(safeUrl(n.link)) + '" target="_blank" rel="noopener">' + esc(n.title) + '</a></li>';
+    }).join('');
+    $('alertbox').className = 'alertbox' + (fresh.length ? '' : ' quiet');
+    $('alertbox').innerHTML = '<h2>' + (fresh.length ? '🆕 近 7 天有 ' + fresh.length + ' 個可能的新場地租賃' : '近 7 天沒有新場地；近 30 天有 ' + rows.length + ' 個') + '</h2><ul>' + list + '</ul>' +
+      '<button data-goto="new">看全部新場地提醒</button>';
+  }
+
+  function count(list, keys) {
+    var c = {};
+    list.forEach(function (n) { keys(n).forEach(function (k) { if (k) c[k] = (c[k] || 0) + 1; }); });
+    return Object.keys(c).map(function (k) { return [k, c[k]]; }).sort(function (a, b) { return b[1] - a[1]; });
+  }
+
+  function renderTiles(list, shown) {
+    var venues = {}, ev = {}, rule = 0, d30 = Date.now() - 30 * 86400000, recent = 0;
+    shown.forEach(function (n) {
+      n.venues.forEach(function (v) { venues[v] = 1; });
+      n.events.forEach(function (e) { ev[e] = (ev[e] || 0) + 1; });
+      if (n.venue_how.indexOf('規則') >= 0) rule++;
+      if (n.ts >= d30) recent++;
+    });
+    var tiles = [
+      [shown.length, '則新聞（合併後）', ''],
+      [Object.keys(venues).length, '個場地被報導', ''],
+      [recent, '則近 30 天', ''],
+      [ev['新開幕・啟用'] || 0, '則新開幕・啟用', '新開幕・啟用'],
+      [ev['熄燈・停業'] || 0, '則熄燈・停業', '熄燈・停業'],
+      [(ev['招租・標租・委外'] || 0) + (ev['租金・價格'] || 0), '則招租・租金', '招租・標租・委外'],
+      [rule, '則場地名待確認', 'rule']
+    ];
+    $('tiles').innerHTML = tiles.map(function (t) {
+      return '<div class="tile' + (t[2] ? ' click' : '') + '" data-f="' + esc(t[2]) + '"><div class="n">' + t[0] + '</div><div class="l">' + esc(t[1]) + '</div></div>';
+    }).join('');
+  }
+
+  function renderRank(id, rows, max, filterId) {
+    var top = rows.slice(0, max), m = top.length ? top[0][1] : 1;
+    var cur = filterId === 'q' ? $('q').value : $(filterId).value;
+    $(id).innerHTML = top.length ? top.map(function (r) {
+      return '<li data-f="' + filterId + '" data-v="' + esc(r[0]) + '" class="' + (cur === r[0] ? 'on' : '') + '" title="' + esc(r[0]) + '：' + r[1] + ' 則">' +
+        '<span class="name">' + esc(r[0]) + '</span><span class="track"><div class="fill" style="width:' + (r[1] / m * 100) + '%"></div></span><span class="v">' + r[1] + '</span></li>';
+    }).join('') + (rows.length > max ? '<li style="cursor:default;color:var(--mute)"><span class="name">其他 ' + (rows.length - max) + ' 項</span></li>' : '')
+      : '<li style="cursor:default;color:var(--mute)">沒有資料</li>';
+  }
+
+  function renderMoves(list) {
+    var rows = list.filter(function (n) { return n.events.some(function (e) { return MOVE_EVENTS.indexOf(e) >= 0; }); })
+      .sort(function (a, b) { return b.ts - a.ts; });
+    $('moves').innerHTML = rows.length ? rows.map(function (n) {
+      return '<li><span class="d">' + n.time.slice(0, 10) + '</span><b>' + esc(n.venues[0]) + '</b> ' +
+        n.events.filter(function (e) { return MOVE_EVENTS.indexOf(e) >= 0; }).map(function (e) { return '<span class="tag ev">' + esc(e) + '</span>'; }).join('') +
+        '<br><a href="' + esc(safeUrl(n.link)) + '" target="_blank" rel="noopener">' + esc(n.title) + '</a></li>';
+    }).join('') : '<li class="d">所選範圍內沒有場地動態新聞</li>';
+  }
+
+  function renderNewVenues(list) {
+    // 在目前篩選範圍內，第一次出現（全部資料中最早一則落在範圍內）的場地
+    var first = {};
+    all.slice().sort(function (a, b) { return a.ts - b.ts; }).forEach(function (n) { n.venues.forEach(function (v) { if (!first[v]) first[v] = n; }); });
+    var inList = {}; list.forEach(function (n) { inList[n.id] = 1; });
+    var rows = Object.keys(first).filter(function (v) { return inList[first[v].id]; })
+      .map(function (v) { return [v, first[v]]; }).sort(function (a, b) { return b[1].ts - a[1].ts; });
+    $('newvenues').innerHTML = rows.length ? rows.map(function (r) {
+      var n = r[1];
+      return '<li><span class="d">' + n.time.slice(0, 10) + '</span><b>' + esc(r[0]) + '</b> <span class="tag">' + esc(place(n) || '地區未知') + '</span>' +
+        (n.venue_how[n.venues.indexOf(r[0])] === '規則' ? '<span class="tag rule">待確認</span>' : '') +
+        '<br><a href="' + esc(safeUrl(n.link)) + '" target="_blank" rel="noopener">' + esc(n.title) + '</a></li>';
+    }).join('') : '<li class="d">沒有</li>';
+  }
+
+  function sortVal(n, k) {
+    if (k === 'venue') return n.venues[0];
+    if (k === 'district') return place(n);
+    if (k === 'uses' || k === 'events') return n[k].join(',');
+    if (k === 'facts') return n.capacity.concat(n.price).join(',');
+    if (k === 'brands' || k === 'lux_types') return (n[k] || []).join(',');
+    return n[k];
+  }
+
+  function rowHtml(n, isDup) {
+    var dups = dupMap[n.id] || [];
+    var merge = $('f_merge').checked;
+    var venues = n.venues.map(function (v, i) {
+      return (i ? '<span class="more">' : '') + esc(v) + (n.venue_how[i] === '規則' ? ' <span class="tag rule">待確認</span>' : '') + (i ? '</span>' : '');
+    }).join('');
+    var facts = n.capacity.map(function (x) { return '<span class="tag">' + esc(x) + '</span>'; }).join('') +
+      n.price.map(function (x) { return '<span class="tag">' + esc(x) + '</span>'; }).join('');
+    var note = esc(n.note);
+    if (merge && !isDup && dups.length) note += (note ? '<br>' : '') + '<span class="dupbtn" data-id="' + n.id + '">另有 ' + dups.length + ' 則相似報導' + (openDup[n.id] ? '（收合）' : '') + '</span>';
+    var tags = function (arr, cls) { return (arr || []).map(function (x) { return '<span class="tag' + (cls ? ' ' + cls : '') + '">' + esc(x) + '</span>'; }).join(''); };
+    var cell = {
+      ts: '<td class="date">' + n.time.slice(0, 10) + '</td>',
+      venue: '<td class="venue">' + venues + '</td>',
+      district: '<td class="nw">' + esc(place(n)) + '</td>',
+      venue_type: '<td class="nw">' + esc(n.venue_type) + '</td>',
+      uses: '<td>' + tags(n.uses) + '</td>',
+      events: '<td>' + n.events.map(function (x) { return '<span class="tag' + (x === '活動舉辦' ? '' : ' ev') + '">' + esc(x) + '</span>'; }).join('') + '</td>',
+      title: '<td class="title"><a href="' + esc(safeUrl(n.link)) + '" target="_blank" rel="noopener">' + esc(n.title) + '</a><span class="src">' + esc(n.source) + '</span></td>',
+      facts: '<td>' + facts + '</td>',
+      note: '<td class="note">' + note + '</td>',
+      competitor: '<td class="venue">' + esc(n.competitor) + ' <span class="tag tier-' + esc(n.competitor_tier) + '">' + esc(n.competitor_tier) + '</span></td>',
+      event_name: '<td class="evn">' + esc(n.event_name) + (n.event_from === '標題前段' ? '<span class="src">取自標題</span>' : '') + '</td>',
+      organizer: '<td>' + (esc(n.organizer) || '<span class="src">標題未提及</span>') + '</td>',
+      brands: '<td class="venue">' + esc((n.brands || []).join('、')) + '</td>',
+      lux_types: '<td>' + tags(n.lux_types) + '</td>',
+      new_venue: '<td><span class="tag nv">' + esc(n.new_venue || '') + '</span></td>'
+    };
+    return '<tr class="' + (isDup ? 'duprow' : '') + '">' + COLS[view].map(function (c) { return cell[c[0]]; }).join('') + '</tr>';
+  }
+
+  function renderTable(list) {
+    var rows = list.slice().sort(function (a, b) {
+      var x = sortVal(a, sortKey), y = sortVal(b, sortKey);
+      if (x === y) return b.ts - a.ts;
+      return (x > y ? 1 : -1) * sortDir;
+    });
+    var html = rows.map(function (n) {
+      var h = rowHtml(n, false);
+      if (openDup[n.id] && $('f_merge').checked) h += (dupMap[n.id] || []).map(function (d) { return rowHtml(d, true); }).join('');
+      return h;
+    }).join('');
+    $('thead').innerHTML = '<tr>' + COLS[view].map(function (c) {
+      return '<th data-k="' + c[0] + '"' + (c[0] === sortKey ? ' class="sorted" data-arrow="' + (sortDir < 0 ? '↓' : '↑') + '"' : '') + '>' + c[1] + '</th>';
+    }).join('') + '</tr>';
+    $('rows').innerHTML = html || '<tr><td colspan="' + COLS[view].length + '" class="empty">沒有符合條件的新聞</td></tr>';
+  }
+
+  function loadExcluded() {
+    fetch('excluded.json?t=' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+      var rows = d.news || [];
+      $('exclStatus').textContent = '最近 ' + rows.length + ' 則（每次更新最多保留 300 則）';
+      $('exclRows').innerHTML = rows.map(function (e) {
+        return '<tr><td class="date">' + e.time.slice(0, 10) + '</td><td><a href="' + esc(safeUrl(e.link)) + '" target="_blank" rel="noopener">' + esc(e.title) + '</a><span class="src">' + esc(e.source) + '・搜尋：' + esc(e.query) + '</span></td><td class="note">' + esc(e.reason) + '</td></tr>';
+      }).join('');
+    }).catch(function () { $('exclStatus').textContent = '沒有排除紀錄'; });
+  }
+
+  document.addEventListener('click', function (e) {
+    var li = e.target.closest('.rank li[data-f]');
+    if (li) {
+      var f = li.getAttribute('data-f'), v = li.getAttribute('data-v');
+      if (f === 'q') $('q').value = $('q').value === v ? '' : v;
+      else if (v === '未知' || v === '未標示') return;
+      else $(f).value = $(f).value === v ? '' : v;
+      render(); return;
+    }
+    var tile = e.target.closest('.tile.click');
+    if (tile) {
+      var tf = tile.getAttribute('data-f');
+      if (tf === 'rule') $('f_rule').checked = !$('f_rule').checked;
+      else $('f_event').value = $('f_event').value === tf ? '' : tf;
+      render(); return;
+    }
+    var db = e.target.closest('.dupbtn');
+    if (db) { var id = db.getAttribute('data-id'); openDup[id] = !openDup[id]; render(); return; }
+    var go = e.target.closest('button[data-goto]');
+    var tb = go ? document.querySelector('#tabs button[data-view="' + go.getAttribute('data-goto') + '"]') : e.target.closest('#tabs button[data-view]');
+    if (tb) {
+      view = tb.getAttribute('data-view');
+      document.querySelectorAll('#tabs button').forEach(function (b) { b.classList.toggle('on', b === tb); });
+      if (!COLS[view].some(function (c) { return c[0] === sortKey; })) { sortKey = 'ts'; sortDir = -1; }
+      render(); return;
+    }
+    var th = e.target.closest('th[data-k]');
+    if (th) {
+      var k = th.getAttribute('data-k');
+      sortDir = sortKey === k ? -sortDir : (k === 'ts' ? -1 : 1); sortKey = k;
+      render();
+    }
+  });
+  ['q'].concat(FILTERS, ['f_range', 'f_merge', 'f_rule']).forEach(function (id) { $(id).addEventListener('input', render); });
+  $('clear').addEventListener('click', function () {
+    $('q').value = ''; FILTERS.forEach(function (id) { $(id).value = ''; }); $('f_range').value = '0'; $('f_rule').checked = false; render();
+  });
+  $('excl').addEventListener('toggle', function () { if (this.open && !$('exclRows').innerHTML) loadExcluded(); });
+  var hv = { '#comp': 'comp', '#lux': 'lux', '#new': 'new' }[location.hash];
+  if (hv) { view = hv; document.querySelectorAll('#tabs button').forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-view') === hv); }); }
+  load();
+</script>
+</body>
+</html>

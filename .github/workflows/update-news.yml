@@ -1,0 +1,53 @@
+name: update-news
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # UTC 00:00 = 台北 08:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - id: fetch
+        run: python scripts/fetch_news.py
+        env:
+          NEW_VENUE_REPORT: ${{ runner.temp }}/new_venues.md
+      - name: Commit if changed
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add docs/news.json docs/excluded.json docs/hub.json
+          git diff --cached --quiet || git commit -m "update news"
+          git push
+      # 這次有抓到「可能是新的出租場地」的新聞，就開一個提醒 Issue（GitHub 會寄信通知 repo 的關注者）。
+      - name: Open a new-venue alert issue
+        if: steps.fetch.outputs.new_venues != '' && steps.fetch.outputs.new_venues != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh issue create --title "新場地租賃提醒 $(TZ=Asia/Taipei date +%F)（${{ steps.fetch.outputs.new_venues }} 則）" --body-file "$RUNNER_TEMP/new_venues.md"
+      # 任何一步失敗時開（或補充）一個 Issue；已有未關閉的同名 Issue 就只留言。排查完後手動關閉。
+      - name: Open an issue if the update failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          title="場地新聞自動更新失敗"
+          run_url="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          existing=$(gh issue list --state open --search "$title in:title" --json number,title --jq "map(select(.title == \"$title\")) | .[0].number // empty")
+          if [ -z "$existing" ]; then
+            gh issue create --title "$title" --body "每日場地新聞更新失敗，網站上的資料可能已停止更新。請查看執行紀錄：$run_url"
+          else
+            gh issue comment "$existing" --body "再次失敗：$run_url"
+          fi
