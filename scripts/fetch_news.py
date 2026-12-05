@@ -328,13 +328,18 @@ OPEN_RENT_WORDS = ["開放租借", "開放場租", "開放外借", "新場地", 
 FIRST_SEEN_WORDS = ["租", "借", "開幕", "啟用", "開放", "場地", "落成", "新"]
 
 
+# 新場地提醒專用：場地「裡面」的餐廳、店家、專櫃開幕，或活動的開幕式、開幕音樂會，都不是新場地
+# （2026-12-05 第一次在 GitHub 上跑，12 則提醒有 11 則是這類）
+ALERT_NOT_OPENING = re.compile(r"餐廳|餐|吃到飽|料理|主廚|美食|甜點|咖啡|酒吧|櫃|(?<![酒飯])店|品牌|開幕式|開幕典禮|開幕音樂會|開幕演出|開幕戰|開幕賽|首演|節|季|祭|週|嘉年華|市集")
+
+
 def new_venue_reason(title, venues, events):
     """從標題判斷是不是「新的出租場地」。回傳原因，不是就回傳空字串。"""
     rentable = [v for v in venues if v["type"] not in NOT_RENTAL_TYPES]
     if not rentable:
         return ""
     if "新開幕・啟用" in events:
-        return "新開幕・啟用"
+        return "" if ALERT_NOT_OPENING.search(strip_venue_words(title)) else "新開幕・啟用"
     if "興建中" in events:
         return "興建中（即將有新場地）"
     if any(w in title for w in OPEN_RENT_WORDS):
@@ -515,14 +520,21 @@ def mark_first_seen(news):
     for n in news:
         if n.get("new_venue"):
             continue
-        if any(first.get(v) == n["id"] for v, how in zip(n["venues"], n["venue_how"]) if how == "規則") \
-                and any(w in n["title"] for w in FIRST_SEEN_WORDS) and n["venue_type"] not in NOT_RENTAL_TYPES:
+        # 主要場地（第一個）本身就是第一次出現的名單外場地才算；吃喝介紹類的新聞不算
+        if n["venue_how"][0] == "規則" and first.get(n["venues"][0]) == n["id"] \
+                and any(w in n["title"] for w in FIRST_SEEN_WORDS) and n["venue_type"] not in NOT_RENTAL_TYPES \
+                and not re.search(r"吃到飽|吃什麼|餐飲|美食|料理|餐廳", n["title"]):
             n["new_venue"] = "第一次出現的場地（名單外，請確認）"
             n["sections"] = n.get("sections", ["venue"]) + ["newvenue"]
 
 
 def report_alerts(alerts):
     """本次新增的新場地新聞：寫成 Markdown（GitHub Actions 用來開提醒 Issue），並輸出數量。"""
+    seen, uniq = set(), []
+    for n in sorted(alerts, key=lambda n: n["ts"], reverse=True):   # 同一個場地只列最新一則
+        if n["venues"][0] not in seen:
+            seen.add(n["venues"][0]); uniq.append(n)
+    alerts = uniq
     path = os.environ.get("NEW_VENUE_REPORT")
     if path and alerts:
         lines = ["這次每日更新發現 %d 則可能是**新的場地租賃**的新聞（只看標題判斷，請人工確認）：" % len(alerts), ""]

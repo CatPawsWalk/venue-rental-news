@@ -135,8 +135,7 @@
    "group": "newvenue",
    "id": 1138,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -162,7 +161,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -1664,7 +1663,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用；場地名由規則判斷，請確認",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "第一次出現的場地（名單外，請確認）",
    "dup_of": null
   },
   {
@@ -2326,8 +2325,7 @@
    "group": "newvenue",
    "id": 1128,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -2357,7 +2355,7 @@
     "3/24"
    ],
    "note": "新開幕・啟用；日期：3/24",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -5128,8 +5126,7 @@
    "group": "newvenue",
    "id": 1115,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -5160,7 +5157,7 @@
     "12/11"
    ],
    "note": "新開幕・啟用；日期：12/11",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -5173,8 +5170,7 @@
    "group": "newvenue",
    "id": 1116,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -5204,7 +5200,7 @@
     "11/26"
    ],
    "note": "新開幕・啟用；日期：11/26",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -6234,8 +6230,7 @@
    "group": "newvenue",
    "id": 1107,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -6261,7 +6256,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -6483,8 +6478,7 @@
    "group": "newvenue",
    "id": 1106,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -6512,7 +6506,7 @@
     "11/26"
    ],
    "note": "新開幕・啟用；日期：11/26",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -7978,8 +7972,7 @@
    "group": "newvenue",
    "id": 1103,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -8008,7 +8001,7 @@
     "11/26"
    ],
    "note": "新開幕・啟用；日期：11/21、11/26",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -11713,8 +11706,7 @@
    "group": "newvenue",
    "id": 1083,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -11740,7 +11732,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -11754,8 +11746,7 @@
    "id": 1084,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "松山文創園區",
    "competitor_tier": "主要",
@@ -11781,7 +11772,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -15529,8 +15520,7 @@
    "id": 1071,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -15556,7 +15546,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -16859,8 +16849,7 @@
    "id": 1068,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -16890,7 +16879,7 @@
     "11/12"
    ],
    "note": "新開幕・啟用；日期：11/12",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -21468,8 +21457,7 @@
    "id": 551,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -21496,7 +21484,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791961200000,
@@ -21509,8 +21497,7 @@
    "id": 552,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -21537,7 +21524,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791961200000,
@@ -22049,8 +22036,7 @@
    "id": 880,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -22077,7 +22063,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791788400000,
@@ -22501,8 +22487,7 @@
    "group": "newvenue",
    "id": 1021,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -22532,7 +22517,7 @@
     "11月"
    ],
    "note": "新開幕・啟用；日期：11月；場地名由規則判斷，請確認",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -22751,8 +22736,7 @@
    "id": 520,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -22781,7 +22765,7 @@
    ],
    "note": "新開幕・啟用；日期：10/8",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791442800000,
@@ -22835,8 +22819,7 @@
    "id": 522,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -22863,7 +22846,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791442800000,
@@ -22960,8 +22943,7 @@
    "id": 525,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -22988,7 +22970,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791442800000,
@@ -23292,8 +23274,7 @@
    "id": 533,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -23322,7 +23303,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791442800000,
@@ -23335,8 +23316,7 @@
    "id": 534,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -23365,7 +23345,7 @@
    ],
    "note": "新開幕・啟用；日期：10/8",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791442800000,
@@ -23545,8 +23525,7 @@
    "id": 539,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -23573,7 +23552,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791442800000,
@@ -23586,8 +23565,7 @@
    "id": 540,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -23614,7 +23592,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791442800000,
@@ -23840,8 +23818,7 @@
    "id": 870,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -23872,7 +23849,7 @@
    "dates": [],
    "note": "新開幕・啟用；場地名由規則判斷，請確認",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791442800000,
@@ -23885,8 +23862,7 @@
    "id": 871,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -23913,7 +23889,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": 520,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791442800000,
@@ -23967,8 +23943,7 @@
    "id": 873,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -23997,7 +23972,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791442800000,
@@ -24472,8 +24447,7 @@
    "id": 516,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -24500,7 +24474,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": 508,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791356400000,
@@ -24722,8 +24696,7 @@
    "id": 508,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -24750,7 +24723,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791270000000,
@@ -24763,8 +24736,7 @@
    "id": 509,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -24791,7 +24763,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": 506,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791270000000,
@@ -24804,8 +24776,7 @@
    "id": 510,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -24834,7 +24805,7 @@
    ],
    "note": "新開幕・啟用；日期：10/5",
    "dup_of": 508,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791270000000,
@@ -24847,8 +24818,7 @@
    "id": 861,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -24877,7 +24847,7 @@
    ],
    "note": "新開幕・啟用；日期：10/5",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791183600000,
@@ -24970,8 +24940,7 @@
    "id": 506,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -24998,7 +24967,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1791183600000,
@@ -27872,8 +27841,7 @@
    "id": 476,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -27902,7 +27870,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1789455600000,
@@ -33038,8 +33006,7 @@
    "group": "newvenue",
    "id": 999,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -33065,7 +33032,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用；場地名由規則判斷，請確認",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -33400,8 +33367,7 @@
    "group": "newvenue",
    "id": 989,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -33427,7 +33393,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用；場地名由規則判斷，請確認",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -33561,8 +33527,7 @@
    "group": "newvenue",
    "id": 993,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -33588,7 +33553,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用；場地名由規則判斷，請確認",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -35143,8 +35108,7 @@
    "note": "新開幕・啟用；場地名由規則判斷，請確認",
    "dup_of": null,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -35153,7 +35117,7 @@
    "event_name": "臺北板橋馥華艾美酒店盛大開幕",
    "event_from": "標題前段",
    "organizer": "",
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1784530800000,
@@ -35205,8 +35169,7 @@
    "group": "newvenue",
    "id": 985,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -35232,7 +35195,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用；場地名由規則判斷，請確認",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -35740,8 +35703,7 @@
    "group": "newvenue",
    "id": 984,
    "sections": [
-    "venue",
-    "newvenue"
+    "venue"
    ],
    "competitor": "",
    "competitor_tier": "",
@@ -35767,7 +35729,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用；場地名由規則判斷，請確認",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -39609,8 +39571,7 @@
    "dup_of": 46,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "松山文創園區",
    "competitor_tier": "主要",
@@ -39619,7 +39580,7 @@
    "event_name": "TSUTAYA BOOKSTORE 松菸店",
    "event_from": "引號",
    "organizer": "",
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1779095020000,
@@ -39815,8 +39776,7 @@
    "dup_of": null,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "松山文創園區",
    "competitor_tier": "主要",
@@ -39825,7 +39785,7 @@
    "event_name": "TSUTAYA BOOKSTORE松菸店",
    "event_from": "引號",
    "organizer": "",
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1779087600000,
@@ -39902,8 +39862,7 @@
    "dup_of": 40,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "松山文創園區",
    "competitor_tier": "主要",
@@ -39912,7 +39871,7 @@
    "event_name": "TSUTAYA BOOKSTORE 松菸店",
    "event_from": "引號",
    "organizer": "",
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1778914800000,
@@ -41844,8 +41803,7 @@
    "id": 967,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "臺北洲際酒店",
    "competitor_tier": "主要",
@@ -41873,7 +41831,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用；場地名由規則判斷，請確認",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "",
    "dup_of": null
   },
   {
@@ -43049,8 +43007,7 @@
    "id": 320,
    "sections": [
     "venue",
-    "competitor",
-    "newvenue"
+    "competitor"
    ],
    "competitor": "松山文創園區",
    "competitor_tier": "主要",
@@ -43077,7 +43034,7 @@
    "dates": [],
    "note": "新開幕・啟用",
    "dup_of": null,
-   "new_venue": "新開幕・啟用"
+   "new_venue": ""
   },
   {
    "ts": 1774594800000,
@@ -43408,7 +43365,7 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用；場地名由規則判斷，請確認",
-   "new_venue": "新開幕・啟用",
+   "new_venue": "第一次出現的場地（名單外，請確認）",
    "dup_of": null
   },
   {
@@ -46160,7 +46117,7 @@
   "promoted_from_excluded": 0
  },
  "last_reclassify": {
-  "time": "2026-12-05 13:38",
+  "time": "2026-12-05 17:41",
   "mode": "reclassify",
   "queries": 59,
   "failed_queries": 0,

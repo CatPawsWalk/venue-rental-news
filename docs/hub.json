@@ -1,6 +1,6 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-05T17:40:01+08:00",
+ "generated_at": "2026-12-05T17:41:53+08:00",
  "updated": "2026-12-05 17:40",
  "window_days": 30,
  "counts": {
@@ -9,8 +9,8 @@
   "competitor": 244,
   "luxury": 25,
   "moves": 20,
-  "new_venues": 9,
-  "new_venues_7d": 4
+  "new_venues": 5,
+  "new_venues_7d": 2
  },
  "competitor": [
   {
@@ -298,17 +298,6 @@
  ],
  "new_venues": [
   {
-   "date": "2026-12-05",
-   "title": "臺灣閱讀節在中正紀念堂園區開幕：雙視繪本怎麼讀，兩本手語版也能線上看",
-   "source": "moonvoke.com",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13T1VhOHFjSG1CVGpjeDdsNXY0TERIdllHNnh6RTQ5dnhsTTZIMVQ5U0ZYdmFMMVlZU3FKenE0WFFNN2J5NjFCTzRWQ21ROUVrOEIxLVhhSmJJRTZtdlE?oc=5",
-   "venue": "中正紀念堂",
-   "district": "中正區",
-   "venue_type": "古蹟／公有場地",
-   "reason": "新開幕・啟用",
-   "fresh": true
-  },
-  {
    "date": "2026-12-03",
    "title": "樹林西園及鶯歌同慶活動中心啟用提供老人共餐及社區照顧關懷據點- 政府消息新聞",
    "source": "PChome Online 新聞",
@@ -316,7 +305,7 @@
    "venue": "鶯歌同慶活動中心",
    "district": "鶯歌區",
    "venue_type": "公有場地",
-   "reason": "新開幕・啟用",
+   "reason": "第一次出現的場地（名單外，請確認）",
    "fresh": true
   },
   {
@@ -331,28 +320,6 @@
    "fresh": true
   },
   {
-   "date": "2026-12-02",
-   "title": "2027 臺北市傳統藝術季開幕音樂會3/24 國家音樂廳指揮蘇文慶黃瑩詞《臺北禮讚》首演｜喚月部落格",
-   "source": "moonvoke.com",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVc0ZqVmZpRmxrR3k0Y1BaWU9OdWFmSlYyUUpRSnF3TTRqb0hoMWxiZWw2N3pfUVJNNmhWaTRZMjN2Y241bEw2REFkSFpwbEtpWVJXWlNzOXU1MlNuN3hheTJUTWhCQ3c?oc=5",
-   "venue": "國家兩廳院",
-   "district": "中正區",
-   "venue_type": "劇場／表演廳",
-   "reason": "新開幕・啟用",
-   "fresh": true
-  },
-  {
-   "date": "2026-11-26",
-   "title": "臺北大巨蛋全園區12/11正式開幕！2026拾光祭活動亮點、美食市集登場，甜約翰樂團開唱",
-   "source": "ELLE",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWdDJNQ1c4a0Q2WnBEcHVfZjd2c3MtMUNyRTFWRkhHQmdtRDJMUTZsTjlhQmI1bC1KNUJZQThBWnFvYlJldm9kVS1OeXRqQVE0a0t1YVlPenBGN3hiQnd2RktmckN5YWZoYmhWNmUxZ3VFUVRpUEYtbTJlZ2c?oc=5",
-   "venue": "台北大巨蛋",
-   "district": "信義區",
-   "venue_type": "體育／大型場館",
-   "reason": "新開幕・啟用",
-   "fresh": false
-  },
-  {
    "date": "2026-11-19",
    "title": "2027全台新開幕酒店盤點！台灣首間「溫德姆花園酒店」、安達仕酒店插旗台北&台中",
    "source": "Harper's BAZAAR",
@@ -360,17 +327,6 @@
    "venue": "溫德姆花園酒店",
    "district": "台北市",
    "venue_type": "飯店宴會廳",
-   "reason": "新開幕・啟用",
-   "fresh": false
-  },
-  {
-   "date": "2026-11-13",
-   "title": "日妞狂掃！英國品牌Traditional Weatherwear「誠品生活松菸店」開幕，，5大百搭神級外套必買| 美人計",
-   "source": "Niusnews 妞新聞",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRLXJ2N1dhdWpFY1pzUlNNbTFTNGJFcDNtTHlIeFRBd3hUVnBqVmRMOXpxV0FPMnNLQ3pSOFlXTTFRa21wSGQxeThYbw?oc=5",
-   "venue": "松山文創園區",
-   "district": "信義區",
-   "venue_type": "文創園區",
    "reason": "新開幕・啟用",
    "fresh": false
   },
@@ -383,6 +339,17 @@
    "district": "新北市",
    "venue_type": "展覽館",
    "reason": "第一次出現的場地（名單外，請確認）",
+   "fresh": false
+  },
+  {
+   "date": "2026-11-06",
+   "title": "Akira Back首度登台！「Akira Back Taipei」11/11臺北洲際開幕，窗外就是大巨蛋，鮪魚披薩必點",
+   "source": "Niusnews 妞新聞",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE51cWd4Tk5QZWQ4bnJ3aEFhdzlpUFkwWHYyUGE5bHZfT2FzYnJGb184cGJ6UDVXRVk5N0tuWExLV0Q2VVMtT0x5dkh6Yw?oc=5",
+   "venue": "臺北洲際酒店",
+   "district": "信義區",
+   "venue_type": "飯店宴會廳",
+   "reason": "新開幕・啟用",
    "fresh": false
   }
  ],
