@@ -1,29 +1,53 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-05T19:24:49+08:00",
- "updated": "2026-12-05 19:24",
+ "generated_at": "2026-12-06T12:30:47+08:00",
+ "updated": "2026-12-06 12:30",
  "window_days": 30,
  "counts": {
-  "news": 322,
+  "news": 332,
   "venues": 43,
-  "competitor": 247,
-  "luxury": 25,
-  "moves": 19,
-  "new_venues": 3,
+  "competitor": 255,
+  "luxury": 26,
+  "moves": 20,
+  "new_venues": 4,
   "new_venues_7d": 0
  },
  "competitor": [
   {
-   "date": "2026-12-05",
-   "title": "Perfumer H墨水覆寫淡香精限量回歸 台北松菸店獨家販售",
-   "source": "商傳媒",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN1RmSU5Qbl9pT0tJb1dicldkZDFXYkItd2R2LXJ1WXVLb0dncEh6VUt1SUNMRndzYjBzM0RuQzJFUm8wSFJvOElJdHhGTnlZUm5TSHF0eU9jZmh1OWlTWnJOUnVZN1VuYS00aEx2ZXRDRWNIYjR4S3YwaXl3UHpoQ1FrYkVzNXd2UFZaUGNObVNQcXpyUlMyTnQ5MVU?oc=5",
+   "date": "2026-12-06",
+   "title": "LOCAPPELLA成果展松菸登場 137組青年團隊展現在地行動",
+   "source": "報新聞 Mega News",
+   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNMEtGVXBnRXRDcVZnWmo4V1JuNXk2eFdIUzY3cHBtVW1MSGdNMHNMOTFXbG90X3dNUEdVQ0V1M2dydVNmLWN5QW9nd2JUYkVRRGJmVlJGbHBVRVd1UFBhTTFjQ2ZFTWRGcFdMRHRCYm9DUjJGc3NYMUdfVTlWLUtXV3p4WlR6YUtOWi1PQkpYM0RTY1h1eDZNVTM0dHJ0MnY4M2lQTnhVRVo4LTl0bnZhemtsZlU5bU94dzlGdlpQcGhPd09uS2EtYzlwSmlPWXIxU1ZmZmJpdVJiS2ZnWWp5bXpsNHFPeEpmLXg4ZEh4TEhyNkl1OFgtVENNcXlwclhvSlZXeHNaNFh3YUVvbjJOQ2U0SGxmRUpYTWw2amMzOG1BUXBPYlpmYlJSa1VNTE9NNnN2S3dKTHpGTUxDZDVTTGpjVGhfMm9TdHduaVJXNHhRcVg4?oc=5",
    "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "Perfumer H墨水覆寫淡香精限量回歸 台北松菸店獨",
+   "event": "LOCAPPELLA成果展松菸登場 137組青年團隊展現",
    "organizer": "",
    "event_type": "活動"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "耶誕打卡景點｜晶華全台唯一LV耶誕樹 台北漢來7米高英倫聖誕樹",
+   "source": "知新聞",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02QlJBbldZdjhka1UwVmwxNEc5dXJ5c0o5SVlFT3BVT3dFcDJJTlpYbnBPZUltemloRDhBYkZNNWhHX2RBeWlJMjRpeVpvaC0tYlhiWW5SeUF4dWQwVHRtN29lU09yeGRHaHVsNEdacw?oc=5",
+   "venue": "台北漢來大飯店",
+   "tier": "主要",
+   "district": "台北市",
+   "event": "耶誕打卡景點",
+   "organizer": "Louis Vuitton",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "台北松菸冬季藝文展覽接力登場！園區免費入場12／12還有聖誕桌花手作體驗- 生活新聞",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWdIdHlRNTc2MXVTZnhMUUlienNZdVhVM3poanhMRFVSR3VzeHFYa25SaHNIb1czdFVZV3lIUTdvTjd3M3Fpckd3LUg5TkZsQXhaQXpwZHAwem93bzg1MzI2U1E1c1dPTGZjMDdHaFJ1MmZLYTkxcmV1TkZGQUdWMFpWU2tRajZH?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "台北松菸冬季藝文展覽接力登場",
+   "organizer": "",
+   "event_type": "展覽・市集"
   },
   {
    "date": "2026-12-05",
@@ -39,15 +63,15 @@
   },
   {
    "date": "2026-12-05",
-   "title": "青年社區參與行動展松菸登場百團隊和鳴地方風土| 生活",
-   "source": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qUGtTUGlIcV8yNzI5THRDcS1MTU5iemktV0NlYnhGSGplc29qLXVyWmNBa3YxZGh4M3VKa2NzQ2pIS1BoTjhZWTg5dUN3ZlcyMXA4OTZOc0VwUFV3STlN?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "青年社區參與行動展松菸登場百團隊和鳴地方風土",
+   "title": "快訊｜溫蒂漫步首登北流專場 3/27開唱 12/6中午KKTIX開賣",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83MXRDeFY3Nkk2cjJoR3RKRl9oRjVEY1VzamV5cnplMkc3ZFptaWY0OTVnNWxRSnJQSVR5alRXRHBMeEN4VTN6VXNfUDVqV2tfQUE?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "溫蒂漫步首登北流專場 3/27開唱 12/6中午KKTI",
    "organizer": "",
-   "event_type": "活動"
+   "event_type": "演出・演唱會"
   },
   {
    "date": "2026-12-05",
@@ -99,18 +123,6 @@
   },
   {
    "date": "2026-12-04",
-   "title": "北流《唱 我們的歌 2.0》明開展 13展區、逾1500件珍品重現台灣百年音樂史",
-   "source": "自由娛樂",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RMlc3YW8zMkh1bUpQZ2tFMmVBVUZmMElaclZIV1UtWkl0UlltQUxtV0N6cml6T3Q5VFVQRk9pSnAzVFFoSThLZ1JRYUhleE54VkZlTXd2M1RCS0tN0gFiQVVfeXFMTzJoRG1YVTUzT3lvckc4VWxKZVJ2d3ZvaW5Bb0xjc1N4aEJDTU9SN0xrUFJXNlFFMGtkWGVqTnhVVnRKazNMVHY5MEhUWjJYdWZqMl9lNEg5eURVdWctRmdVcEE?oc=5",
-   "venue": "台北流行音樂中心",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "唱 我們的歌 2.0",
-   "organizer": "",
-   "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-04",
    "title": "Diana Cheng Jewelry 鄭富糧珠寶 25 年設計功力 12/11–14 圓山花博爭艷館登場",
    "source": "https://www.yesmedia.com.tw/",
    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOaFZRc2hrX3NETG5lZFV4bTJzdXNwNzJSeEhXT1hVeGREZkZGeHZzRW9ZR1Y0QWMzeFZfNG91UzAxU0FPems5cjh5QXlURkNMVDVCZHhPRVdVNm5qdWc4UlBTSlFfREpPVG8tQ3FuMDFfV3hKalhnVmRjeS1oZE9TeGEwc2lOYlZDYVQ3YlhrSExIY29NLW5GTmhOejltdk44OFhlMVBNU2hPT3VIN3ZFWVZIOUpWSGl0OTBZcWlwSjVZLXF2Y0JrOU9NZ1kxb3hKRTNtN09kU0s1S1ktRjhWMW9XVkMzOE1mdzRzNWJuNXV3ZFpOT2g4d3U1WVgwdThMRWJHbUZjbkd0aUJfNzFjbzdWUzlqYjRNS3d6Mm5HZHpfS0pURlV0NzlPbUphUVhLalJuWFFBRks3RFZU?oc=5",
@@ -120,26 +132,25 @@
    "event": "Diana Cheng Jewelry 鄭富糧珠寶 25",
    "organizer": "",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "免費吃牛肉麵！圓山大飯店7公尺聖誕樹亮相 節慶活動一次看",
-   "source": "壹蘋新聞網",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OaElyNGxkb291MGRxcHZ5bDRNdjZrSjN4VFFJamxhNnBid01FaV9oSFVsNzJtaUl1RXlnN0ZjbjYzM1JIVXA4SWZ6VWFwRjBGVENNZWpydVc2VTJtWnV2ZWpNMzZHY3ZlWmZwX25RMU5odDI2N2lzYmRHSEdyZw?oc=5",
-   "venue": "圓山大飯店",
-   "tier": "其他",
-   "district": "中山區",
-   "event": "免費吃牛肉麵",
-   "organizer": "",
-   "event_type": "活動"
   }
  ],
  "luxury": [
   {
+   "date": "2026-12-06",
+   "title": "耶誕打卡景點｜晶華全台唯一LV耶誕樹 台北漢來7米高英倫聖誕樹",
+   "source": "知新聞",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02QlJBbldZdjhka1UwVmwxNEc5dXJ5c0o5SVlFT3BVT3dFcDJJTlpYbnBPZUltemloRDhBYkZNNWhHX2RBeWlJMjRpeVpvaC0tYlhiWW5SeUF4dWQwVHRtN29lU09yeGRHaHVsNEdacw?oc=5",
+   "brand": "Louis Vuitton",
+   "event": "耶誕打卡景點",
+   "venue": "台北漢來大飯店",
+   "district": "台北市",
+   "event_type": "聖誕裝置・打卡"
+  },
+  {
    "date": "2026-12-03",
-   "title": "魔王級新人PALLAS帕拉斯變身「聖誕王子」！陽光高顏值獲LV路易威登邀請前往台北晶華酒店品味頂級聖誕饗宴造價破500萬、三層樓高LV聖誕樹前帥氣合體！（行動裝置）",
+   "title": "魔王級新人PALLAS帕拉斯變身「聖誕王子」！陽光高顏值獲LV路易威登邀請前往台北晶華酒店品味頂級聖誕饗宴造價破500萬、三層樓高LV聖誕樹前帥氣合體！",
    "source": "Hitoradio.com",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1waHRRdWU1VjY3cF9XQy1vbnpEZVJZWjNOWUpVVUozSGMtcy1oSm1HTUc4Q3pRb3Z6UngzdkowaDN1UkliT3RPRWp4UkZuLXdWaWNFb3RzZ29WVkd6QzdiZWdPTWFKMEh1OUJoOW9JTlFLWFE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqR3JQeVV5bjJ4c3lzTnBzNndEdXN1R3dzT0ZfeU9Xc2ZnTjFqNlp3NzRTUGJpbUgzU1hJNWxCZEo5bTU1eV9od2RyNVVyZkJVaHNudUZjcXE0UQ?oc=5",
    "brand": "Louis Vuitton",
    "event": "聖誕王子",
    "venue": "台北晶華酒店",
@@ -233,17 +244,6 @@
    "venue": "寶麗廣塲",
    "district": "信義區",
    "event_type": "快閃店、聖誕裝置・打卡"
-  },
-  {
-   "date": "2026-11-05",
-   "title": "賈永婕捐Dior外套 台北101公益助偏鄉學童",
-   "source": "PeoPo 公民新聞",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iRy11M3hsUkJrOWptbVMtUjFjNUI0X2RoOUpHNlhUTWZYQkNteG1YVzQ0cURUemhhRnJNV1pnQkx2NTBFb1ZJNg?oc=5",
-   "brand": "Dior",
-   "event": "賈永婕捐Dior外套 台北101公益助偏鄉學童",
-   "venue": "台北101",
-   "district": "信義區",
-   "event_type": "活動"
   }
  ],
  "moves": [
@@ -298,6 +298,17 @@
  ],
  "new_venues": [
   {
+   "date": "2026-11-23",
+   "title": "島語插旗台北大巨蛋！開幕時間、訂位、價格一次看，肥美秋蟹、干貝海膽手捲開吃",
+   "source": "ELLE",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02eW1nSWpiWWkweFVvYkU0UnU4T3RjNE05V1Y2djgxN25xUDROSzFiV0lYZ183dlVVRkRybmRQV2Z5cjlsdmtTWGJVRjY2T2JjSzh2clpIbGhHLXVJSmVELThrYlRTMHBZV2UtcXByVDU0aHRlRWJxZDVLdksxRVk?oc=5",
+   "venue": "台北大巨蛋",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "reason": "新開幕・啟用",
+   "fresh": false
+  },
+  {
    "date": "2026-11-19",
    "title": "2027全台新開幕酒店盤點！台灣首間「溫德姆花園酒店」、安達仕酒店插旗台北&台中",
    "source": "Harper's BAZAAR",
@@ -334,7 +345,7 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 97
+   "count": 100
   },
   {
    "venue": "台北101",
@@ -342,7 +353,7 @@
   },
   {
    "venue": "台北國際會議中心",
-   "count": 21
+   "count": 22
   },
   {
    "venue": "南港展覽館",
@@ -350,11 +361,11 @@
   },
   {
    "venue": "台北大巨蛋",
-   "count": 19
+   "count": 21
   },
   {
    "venue": "台北流行音樂中心",
-   "count": 17
+   "count": 19
   }
  ],
  "similar": {
