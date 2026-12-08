@@ -1,18 +1,66 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-07T12:52:26+08:00",
- "updated": "2026-12-07 12:52",
+ "generated_at": "2026-12-08T16:48:22+08:00",
+ "updated": "2026-12-08 16:48",
  "window_days": 30,
  "counts": {
-  "news": 324,
-  "venues": 44,
-  "competitor": 250,
+  "news": 317,
+  "venues": 42,
+  "competitor": 238,
   "luxury": 17,
-  "moves": 20,
+  "moves": 19,
   "new_venues": 3,
   "new_venues_7d": 0
  },
  "competitor": [
+  {
+   "date": "2026-12-08",
+   "title": "台北晶華聖誕月登場！LV巨型聖誕樹必拍、聖誕開心果霜淇淋回歸",
+   "source": "卡優新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TTkluanpfTnFUNUZ0dDZIbXFyNGMzNTJVd2tPV1RrMVpMMjA2MW9UOXBJTTJrQjd6OHFaYXR6UzA4VTZlRUVLRzJDR183cWdpNFpCeENfZVJ3ajZZ?oc=5",
+   "venue": "台北晶華酒店",
+   "tier": "其他",
+   "district": "中山區",
+   "event": "台北晶華聖誕月登場",
+   "organizer": "Louis Vuitton",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "戴上頭顯，你就是第7位參賽者 沉浸式VR劇場《莊子兵法》12/24松菸開演",
+   "source": "PAR 表演藝術",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMMGxCUmtxUURSWjhrMTlQWmF0OWpyRjRDMFBKWkVyVndPaE5fckkzWG11YVFSNzJMMWNscy1BUi12OWY1UWpwdDczOTRORnZGZXFpVk40NzNCa3A5RUQtNg?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "莊子兵法",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "台北蚤之市史上最大規模！松菸聖誕市集12/11免費入場：四大倉庫全開、300家出攤、百萬件古物",
+   "source": "Bella.tw儂儂",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXl4YjBWbDJnQVdqQVBwWGlmaUhMV0pLeW1Ua3lVWUF6WVZxcE1tTzRpUzZJejNYMm1feXl3OE9nWURmd0QtSlBvZXdjOGswcV95dERXY0cyNXVWN1pEd0NPWHdVVTg2Rm1ocmxhRWI2eUdFc0dUdGRtc0dvVnZRcG5jTGVBVGNBbjQxM2JtR2FXTkM2TjNz?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "台北蚤之市史上最大規模",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "學校以外，藝術還在：香奈兒攜手臺北表演藝術中心舉辦「Dance Talk」",
+   "source": "Vogue Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zUFB4SHkyMUZBQlQ0MDNBcTk3WHNHeXBoNHFjUEJza0hnczFqZTQyOXVORnA1VzQ2Yko2YTEyQUpGdTJZc1NBTlZfWlFOcFBDUHFRcGVUdDZvbGQxRV9wNFdBZmV2Zw?oc=5",
+   "venue": "臺北表演藝術中心",
+   "tier": "主要",
+   "district": "士林區",
+   "event": "Dance Talk",
+   "organizer": "Chanel",
+   "event_type": "活動"
+  },
   {
    "date": "2026-12-06",
    "title": "南港展覽館騎電動平衡車7旬翁不聽勸驚動警方到場｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
@@ -51,18 +99,6 @@
   },
   {
    "date": "2026-12-06",
-   "title": "LOCAPPELLA成果展松菸登場 137組青年團隊展現在地行動",
-   "source": "報新聞 Mega News",
-   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNMEtGVXBnRXRDcVZnWmo4V1JuNXk2eFdIUzY3cHBtVW1MSGdNMHNMOTFXbG90X3dNUEdVQ0V1M2dydVNmLWN5QW9nd2JUYkVRRGJmVlJGbHBVRVd1UFBhTTFjQ2ZFTWRGcFdMRHRCYm9DUjJGc3NYMUdfVTlWLUtXV3p4WlR6YUtOWi1PQkpYM0RTY1h1eDZNVTM0dHJ0MnY4M2lQTnhVRVo4LTl0bnZhemtsZlU5bU94dzlGdlpQcGhPd09uS2EtYzlwSmlPWXIxU1ZmZmJpdVJiS2ZnWWp5bXpsNHFPeEpmLXg4ZEh4TEhyNkl1OFgtVENNcXlwclhvSlZXeHNaNFh3YUVvbjJOQ2U0SGxmRUpYTWw2amMzOG1BUXBPYlpmYlJSa1VNTE9NNnN2S3dKTHpGTUxDZDVTTGpjVGhfMm9TdHduaVJXNHhRcVg4?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "LOCAPPELLA成果展松菸登場 137組青年團隊展現",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-06",
    "title": "耶誕打卡景點｜晶華全台唯一LV耶誕樹 台北漢來7米高英倫聖誕樹",
    "source": "知新聞",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02QlJBbldZdjhka1UwVmwxNEc5dXJ5c0o5SVlFT3BVT3dFcDJJTlpYbnBPZUltemloRDhBYkZNNWhHX2RBeWlJMjRpeVpvaC0tYlhiWW5SeUF4dWQwVHRtN29lU09yeGRHaHVsNEdacw?oc=5",
@@ -72,18 +108,6 @@
    "event": "耶誕打卡景點",
    "organizer": "Louis Vuitton",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "台北松菸冬季藝文展覽接力登場！園區免費入場12／12還有聖誕桌花手作體驗- 生活新聞",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONWdIdHlRNTc2MXVTZnhMUUlienNZdVhVM3poanhMRFVSR3VzeHFYa25SaHNIb1czdFVZV3lIUTdvTjd3M3Fpckd3LUg5TkZsQXhaQXpwZHAwem93bzg1MzI2U1E1c1dPTGZjMDdHaFJ1MmZLYTkxcmV1TkZGQUdWMFpWU2tRajZH?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "台北松菸冬季藝文展覽接力登場",
-   "organizer": "",
-   "event_type": "展覽・市集"
   },
   {
    "date": "2026-12-06",
@@ -108,33 +132,31 @@
    "event": "溫蒂漫步首登北流專場 3/27開唱 12/6中午KKTI",
    "organizer": "",
    "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "最後一天！2026台北咖啡節今天12/6圓山花博登場，逾60家名店、世界冠軍特調必喝",
-   "source": "ELLE",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUExfZkZocDgyc190WGhBVE1uTVJSU3Y2bHktdVY2VE9ZejJ3Ym41V2F4Q3NGZ0t0Z2g1TFdTUV85eGl0T1ZHQlk1U05zZlJINlF6Q3h5M2o5U1JUbWZBQ2d0MnlXOVl4NFFvajhOOWRBQkswMlcwUjVkRzJXZE5oNmgtcTF0Zw?oc=5",
-   "venue": "圓山花博公園",
-   "tier": "其他",
-   "district": "中山區",
-   "event": "最後一天",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "G-EIGHT 2026 台北花博爭艷館開幕！計 9 國 172 組參展、超 260 款遊戲公開展出",
-   "source": "壹哥的科技生活",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5sWDItTEZQUDVkNHlmZVNfOV9ZMVZiX3NCb0F0S2tFTC11RElrNnYxclRUcklOYXRQZGo0WFdMVWRTdnpMY0ZWY0NqUQ?oc=5",
-   "venue": "花博公園爭艷館",
-   "tier": "其他",
-   "district": "中山區",
-   "event": "G-EIGHT 2026 台北花博爭艷館開幕",
-   "organizer": "",
-   "event_type": "展覽・市集"
   }
  ],
  "luxury": [
+  {
+   "date": "2026-12-08",
+   "title": "台北晶華聖誕月登場！LV巨型聖誕樹必拍、聖誕開心果霜淇淋回歸",
+   "source": "卡優新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TTkluanpfTnFUNUZ0dDZIbXFyNGMzNTJVd2tPV1RrMVpMMjA2MW9UOXBJTTJrQjd6OHFaYXR6UzA4VTZlRUVLRzJDR183cWdpNFpCeENfZVJ3ajZZ?oc=5",
+   "brand": "Louis Vuitton",
+   "event": "台北晶華聖誕月登場",
+   "venue": "台北晶華酒店",
+   "district": "中山區",
+   "event_type": "聖誕裝置・打卡"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "學校以外，藝術還在：香奈兒攜手臺北表演藝術中心舉辦「Dance Talk」",
+   "source": "Vogue Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zUFB4SHkyMUZBQlQ0MDNBcTk3WHNHeXBoNHFjUEJza0hnczFqZTQyOXVORnA1VzQ2Yko2YTEyQUpGdTJZc1NBTlZfWlFOcFBDUHFRcGVUdDZvbGQxRV9wNFdBZmV2Zw?oc=5",
+   "brand": "Chanel",
+   "event": "Dance Talk",
+   "venue": "臺北表演藝術中心",
+   "district": "士林區",
+   "event_type": "活動"
+  },
   {
    "date": "2026-12-06",
    "title": "亞洲最大！LOEWE《聖誕夜驚魂》聖誕樹　Cafuné大巨蛋獨賣禮盒",
@@ -158,17 +180,6 @@
    "event_type": "聖誕裝置・打卡"
   },
   {
-   "date": "2026-12-03",
-   "title": "魔王級新人PALLAS帕拉斯變身「聖誕王子」！陽光高顏值獲LV路易威登邀請前往台北晶華酒店品味頂級聖誕饗宴造價破500萬、三層樓高LV聖誕樹前帥氣合體！",
-   "source": "Hitoradio.com",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqR3JQeVV5bjJ4c3lzTnBzNndEdXN1R3dzT0ZfeU9Xc2ZnTjFqNlp3NzRTUGJpbUgzU1hJNWxCZEo5bTU1eV9od2RyNVVyZkJVaHNudUZjcXE0UQ?oc=5",
-   "brand": "Louis Vuitton",
-   "event": "聖誕王子",
-   "venue": "台北晶華酒店",
-   "district": "中山區",
-   "event_type": "聖誕裝置・打卡"
-  },
-  {
    "date": "2026-11-30",
    "title": "LOEWE點亮《聖誕夜驚魂》聖誕樹！山本耀司進駐大巨蛋、PRADA春夏這服裝超前衛",
    "source": "udn 女子漾",
@@ -180,12 +191,12 @@
    "event_type": "聖誕裝置・打卡、開幕・新店"
   },
   {
-   "date": "2026-11-25",
-   "title": "台北晶華攜手 LV 點亮三層樓高聖誕樹！「Le Café V」主廚須賀洋介招牌料理台灣吃得到",
-   "source": "上報Up Media",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tU2NPY2NaUVczdlR4a1QtbE9veW9iZmY0SkpsRmViSXJybV9ldWNoU0RiSFA5UU1kcWc5TjZWVHVTVWc3TFNseGhoQVBucVRQSlFldl9HXzg1LVU?oc=5",
+   "date": "2026-11-29",
+   "title": "台北晶華酒店為何選擇與Louis Vuitton合作打造聖誕樹？",
+   "source": "Bella.tw儂儂",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlhjX2JRanBTcm9rLUpJM0xpbXFmaUhDVmFVRV91b0lPNlhmYVVCWHlFUmRrNmw5Y3A4elNLX0F6aldPRzhIeGtxNENZRFo2cUNJZVBlS2Z1ME1qeDM3b1Z0bVJ0cFRaNF9VMU5McnhVNllKV3NDR2Q4ekk1REJ2S2NDeUVWbENEeDRWNUdJQkJaaWxkZFVOQTF1T3FGYm03ZlF2N1pvME0?oc=5",
    "brand": "Louis Vuitton",
-   "event": "Le Café V",
+   "event": "台北晶華酒店為何選擇與Louis Vuitton合作打造",
    "venue": "台北晶華酒店",
    "district": "中山區",
    "event_type": "聖誕裝置・打卡"
@@ -233,20 +244,25 @@
    "venue": "松山文創園區",
    "district": "信義區",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-11-06",
-   "title": "顛覆想像的珠寶盛宴！台北101捕獲200隻卡地亞小美洲豹，Boucheron超狂「封存海浪聲」神作首登台",
-   "source": "udn 女子漾",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBZZEpZTVBVTmo2Yl9Bdm8xRTJXMWdTQU41c2dlS19SeXgzRF8tVHpDVFVhZFByY1BiUTh1Sl81aElPN0syY1BwZWNvNndwNkdmbzNnSHo0NDh5X2hkaEV6SENB0gFiQVVfeXFMUFlkSllNUFVOajZiX0F2bzFFMlcxZ1NBTjVzZ2VLX1J5eDNEXy1UekNUVWFkUHJjUGJROHVKXzVoSU83SzJjUHBlY282d3A2R2ZvM2dIejQ0OHlfaGRoRXpIQ0E?oc=5",
-   "brand": "Cartier、Boucheron",
-   "event": "封存海浪聲",
-   "venue": "台北101",
-   "district": "信義區",
-   "event_type": "活動"
   }
  ],
  "moves": [
+  {
+   "date": "2026-12-07",
+   "title": "《祕密的偶像公主》第二季RING 篇登場！「偶像公主樂園」正式開幕，台北 101 限定卡片12 月 12 日起限量送",
+   "source": "SouNova 少女星",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb08xTW5PMzdnYVZFNmdUUmRkU1NTWDMwTXBpbEl3a2V4RmhKdlhWT3NKeHlSa3kyRnV2VHZOOVo4NDJMaTZYY1FTYVNBSXRqcXhhU2ZybGMyT19DTU51dDlYX0JjWllhOThneDhiam1mN25VeFI1N3ZwTzV4eXZRcnlFNHpCVDlBR1hLR3hfaw?oc=5",
+   "venue": "台北101",
+   "kind": "新開幕・啟用"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "霍格華茲冬日盛宴限定店高雄夢時代開幕 台北大巨蛋場 12 月 11 日接力",
+   "source": "Ludens Media",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORFBFSFE0aFg0cE0ta0VHek0zQ2Zrem5ZcW82cTVVYVlUTktVaUVkMmtvakk2UG5JVnhEMlpqR2dhbktWaE51ZVNIMXdQRmxraGVlTF9jQkllN0t0Vnc5X1R5OHRReGJpcGk0U0dQdHFoc2cwakd5Sk1mWF9SSjhKaDZRTHkxRVhTMnRF?oc=5",
+   "venue": "台北大巨蛋",
+   "kind": "新開幕・啟用"
+  },
   {
    "date": "2026-12-05",
    "title": "臺灣閱讀節在中正紀念堂園區開幕：雙視繪本怎麼讀，兩本手語版也能線上看",
@@ -276,22 +292,6 @@
    "title": "路易莎集團Selfroom，11/26插旗台北大巨蛋，打造新浪潮健身指標",
    "source": "經商新聞",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xemF4TS1nSENrVkI3V3k2VDN3b2haT0xONW5nempvTGNOZVJvNDFyc19qUFVudjYyelQxdEZVR3QxaktDRlk4bTh4U0w5dw?oc=5",
-   "venue": "台北大巨蛋",
-   "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "臺北大巨蛋全園區12/11正式開幕！2026拾光祭活動亮點、美食市集登場，甜約翰樂團開唱",
-   "source": "ELLE",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWdDJNQ1c4a0Q2WnBEcHVfZjd2c3MtMUNyRTFWRkhHQmdtRDJMUTZsTjlhQmI1bC1KNUJZQThBWnFvYlJldm9kVS1OeXRqQVE0a0t1YVlPenBGN3hiQnd2RktmckN5YWZoYmhWNmUxZ3VFUVRpUEYtbTJlZ2c?oc=5",
-   "venue": "台北大巨蛋",
-   "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-11-26",
-   "title": "「島語大巨蛋」11/26開幕，近300道料理、510坪大空間搶先看！",
-   "source": "Cosmopolitan",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWUhHWGZTNTkzMk9CVEU4MllXblNJVkkyZmNiT2hzMkNQSUVUVE1MVmxJaVNQWFpDbUEwTXpRcmc3Q1J4X1BQMU9DN1FONDRSLTZfTUlaU2k2XzN0cWc0OFlneW1oMGtneFc3eFNwVE5DVFhPNWlRejlocWNVWV9fWm5sYldKVEFIRWZJWjVReUZJQQ?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
   }
@@ -334,27 +334,27 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 93
-  },
-  {
-   "venue": "南港展覽館",
-   "count": 25
+   "count": 89
   },
   {
    "venue": "台北大巨蛋",
-   "count": 24
+   "count": 30
   },
   {
    "venue": "台北國際會議中心",
    "count": 24
   },
   {
-   "venue": "台北流行音樂中心",
-   "count": 20
+   "venue": "南港展覽館",
+   "count": 23
   },
   {
    "venue": "台北101",
-   "count": 19
+   "count": 20
+  },
+  {
+   "venue": "臺北表演藝術中心",
+   "count": 18
   }
  ],
  "similar": {
