@@ -1,18 +1,102 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-08T16:48:22+08:00",
- "updated": "2026-12-08 16:48",
+ "generated_at": "2026-12-09T16:11:50+08:00",
+ "updated": "2026-12-09 16:11",
  "window_days": 30,
  "counts": {
-  "news": 317,
-  "venues": 42,
-  "competitor": 238,
-  "luxury": 17,
-  "moves": 19,
-  "new_venues": 3,
-  "new_venues_7d": 0
+  "news": 339,
+  "venues": 44,
+  "competitor": 247,
+  "luxury": 20,
+  "moves": 22,
+  "new_venues": 4,
+  "new_venues_7d": 1
  },
  "competitor": [
+  {
+   "date": "2026-12-09",
+   "title": "台北蚤之市12/11至13松菸登場！4倉庫、300品牌與黑膠古董車免費逛",
+   "source": "輕旅行",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBFem10bTNOZkQ5TjRmM19DY1o3Q1dHQW5RUEI0aGpVRFFLWnNxRWNGelI0Nmd6UUFVeWluUGdFTGNJbjg0cDN1T0ZTMkQ3dw?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "台北蚤之市12/11至13松菸登場",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "為什麼美波的首場台灣演唱會從Zepp New Taipei升級至北流？",
+   "source": "Bella.tw儂儂",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmh4eWVKbm1jaUxhdGwyX08zSmFzcnNncFRHRE9mLVQtQVJnTmpXbnZJcVJaQUlSOFNLQW5YMjFmYUw1ZDVZblh3bFhjek9nM2dmTFVpd0lzRmJ6Q1B2Ml9hWHpwLUFNXzJRa2MtcWNOTEhXeVR1Ty1Jd0o4UGZRa180Y3puMjgyZTFid3hvanRkMEJ5dkpMa1Zqa0tqdG50b0YzYU9oYk0?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "為什麼美波的首場台灣演唱會從Zepp New Taipe",
+   "organizer": "",
+   "event_type": "演出・演唱會"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "戴上XR頭盔，走進台北的音樂記憶！北流《XR 台北潮流音樂地圖》重現5大場景，近距離欣賞山姆、馬念先演出",
+   "source": "La Vie | 設計美學",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FLTVCdUVKZlVNRW5ZclVXd1I5RmZYLTh5RlU2anlGQlVld24tVC1GeVowNFNGSXRTMGc5Vk5XNUdfQmVVOHB5clIyRElGZVdlc1k2VA?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "XR 台北潮流音樂地圖",
+   "organizer": "",
+   "event_type": "演出・演唱會"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "【藝術文化】第9屆台北插畫藝術節「畫的不好又怎樣？」 12/11松菸見",
+   "source": "自由藝文網",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hR3pfN1VRRGpQeXdWem0wSVFLbTUtbmZkODRyazdLZmQzSmRWcGh0eFFmYkY1OG8wU0t2SWNISnhJZkd1M0xzYXVsOUNUTU5TLVlSSkVmWdIBXEFVX3lxTE1raUltaFdJQTV1LTRxNVNoUGpXOTlSNGRZb2wtSUZ4TXVCYTVaMzVRZUVFMzRSbWc2TG9adGJTY1hEVktZYkRja2pabFk4bXR6SHBldHRUWHlRZ0NI?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "藝術文化",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "【車勢星聞】「超心動♡宣傳部」首度亞巡即成絕響！明年2月28日台北TICC開唱",
+   "source": "CARTURE 車勢文化",
+   "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQQ09FUG9RZTg3d0ZKLTE2TWdKN2g0T1NsNi00LXV4RUY4STRMTU5RWmlKMGUzOXZHcjUwa3lyc0VPazljcUNwSkp1NjcyQ2R4dW1sMjFKMEt4UGxWLVJvYTJHcWgtU3VmeVpVTVd0SFNtTk1RLW5kU2w5cER4cGhKOG8yZ2ZaVF9tYUtFNWtBTldHVDlRVTBFWTJxTkNqQW9BZld2ZUlvOTRUV2NMT0pqeTRBU1VYSnVBV1Y2WmlWMzZUbWp3QllmMEliaGdNZlpIZ1B1M2ZITFljWld6aWVrSTRkbl9LNlFRNmlyZUxkNDlhLTZ5aUVuWjRJM0dGZWxYQkJQWTZ3MmFnUUUxdC13NDlvX2FvU2szeF9uVElxcjNGaVZCbERZekg5REk2bE5JVDBHdkVjM25TWkVJcFg5enB2THN4WmVfMkN1NEJFazdCdlByQVFXOHBrajJPOUI4RlVtYTVTNmhWU09JM25vSUFiWWxZY2tucW1CZ3F5LWlxSWVhZXlSd2lNRTZCMTNIR003S29KeWQ5VWwzYnNDVHhXeFNjY244NUh1UmNZclZqRGlFWXllSlVzV19HaHV3dkV3QWcwMnhPWEFTZXpOU19GU3hfS29LQktrRmlFck9fd3QwZ1E?oc=5",
+   "venue": "台北國際會議中心",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "車勢星聞",
+   "organizer": "",
+   "event_type": "演出・演唱會"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "年度盛會千萬別錯過！ 「2026台灣美容美髮美材化妝品國際專業展」將於12月17日（四）至12月20日（日），在台北世貿一館盛大登場！",
+   "source": "高雄市淡江大學校友會",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PbFFjZlZQYkZWem5VdE5WM3B1WVk2dTVGdjlITGFvelZZRWVRSTlSYlhkSU5rR1pjck5pQVphbFYxSHZEWDBLamdLMlJMUFpSRzdwRTB3MXV5Qzg4TTlRZDJjWTZsZw?oc=5",
+   "venue": "台北世貿一館",
+   "tier": "其他",
+   "district": "信義區",
+   "event": "2026台灣美容美髮美材化妝品國際專業展",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "從 Legacy 到 Zepp New Taipei！顏紹東領軍《亂世巨星》VOL.2（行動裝置）",
+   "source": "Hitoradio.com",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42V2pIcjFTU29FaDdqU2xISEp4RWxDR05RRUxSR0JpYlh5NEVFNENLS0k4bm5mYm9QbVFqN3VQM05OeVVrOFFvemFvZWRkeXV2OTdXbHlHS01meExjWm5CWDBCLW9ETWlCQ1h6WTZmcWFrU2c?oc=5",
+   "venue": "Zepp New Taipei",
+   "tier": "其他",
+   "district": "新莊區",
+   "event": "亂世巨星",
+   "organizer": "",
+   "event_type": "活動"
+  },
   {
    "date": "2026-12-08",
    "title": "台北晶華聖誕月登場！LV巨型聖誕樹必拍、聖誕開心果霜淇淋回歸",
@@ -27,27 +111,15 @@
   },
   {
    "date": "2026-12-08",
-   "title": "戴上頭顯，你就是第7位參賽者 沉浸式VR劇場《莊子兵法》12/24松菸開演",
-   "source": "PAR 表演藝術",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMMGxCUmtxUURSWjhrMTlQWmF0OWpyRjRDMFBKWkVyVndPaE5fckkzWG11YVFSNzJMMWNscy1BUi12OWY1UWpwdDczOTRORnZGZXFpVk40NzNCa3A5RUQtNg?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "莊子兵法",
+   "title": "Live Nation Taiwan 理想國. Disturbed · Stupify (Neal Avron Mix). 從 Stupify 開始練，五月現場每首都要會！\n#拓元售票系統熱賣中\n\n騷動樂團 Disturbed\n重現殿堂級神作《The Sickness》\n5月22日 開轟登台\n台北南港展覽館 狂暴開唱\n \nBlast it out at Disturbed - The Sickness & the Greatest Hits tour on May 22 at Taipei Nangang Exhibition Center, Hall 1.\n—\nDisturbed - The Sickness & the Greatest Hits\n● 時間 TIME：2027/5/22（六）\n● 地點 VENUE：台北南港展覽館\n\n更多訊息 More Info www.livenation.com.tw \n\n#LiveNationTaiwan",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMihgVBVV95cUxNcExyb010QnptSDBfdFZEWnNtSmJTRjVXd3AzSjVjNFljZUV4WmhYU0NZU2xRVlJBUGtubUZnSzV1UHoxc05rcE45YTNEUjlhQ3Z4bkNOSG5TeVhfYURYRXZrMVJkLUpKYWdYUDdPelpTdjZ3TnBUM183RHZVNkFqaTk5RWlHNXJoeUQ0YXk2OE5YTnFRLWxVLTFvUE9wdE1mRTBieXB6bF9LUS00c09WRW9qWmthTFZTYVQ2WHRRVkxfY2dnV2Z2WlMzcGVKejdGc1NzZTNWLWExY3JBZzBHWHoxUktHRm5iZC1fQ2Z0OGVnOWJad0dvaG9sV3BYVXdXZFRiWTNkT0lDaU0talRnS2d4UDllWU1DWjV0MUhlN2o3MWh3b0NSLUwyM2hzek1jN2hrbnBybFpOSml6WU5oVXNFdm9HZVB5MGYybHJEVGlrTHpjOEtUNUgwekp5N2ZXTjEtcUkyMEVXZDJiS1JFclpzMWVVWEFLblRrVGNWNHRmbFhPc1RUYnY2eURlQklBbzZOU1ZGU2NuUWgtQU5FTi1BOE9Cc0dfYlRwSzgwY0kwN0w3Y0xRUXJCRXc4a2o0VGs5NFFzQmVhUUdfNUgzN2pUYzR3dmxzS0EzUFRwZEFHeDNSYUFmb0hhbC1hTTVVc3ppeEZCall6cGFMbmpoSDFrU0thQlBiY1ZhT0VhSV95R1VpY0FTbV9sREx1bnlqbzYzQ1I1MlQ4YnpHOFpHV0VVTFJ3WGxLNHoyV0w4OUtoV0V3RGJkdmZGVy1hb3g3bUY4OEVyS18tdUJDZXJWNXJBSVFvUi1xa0FlNm1hanNIQi1VcFVrdTljVmVJYzVfbHVJa2Fn?oc=5",
+   "venue": "南港展覽館",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "The Sickness",
    "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "台北蚤之市史上最大規模！松菸聖誕市集12/11免費入場：四大倉庫全開、300家出攤、百萬件古物",
-   "source": "Bella.tw儂儂",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQXl4YjBWbDJnQVdqQVBwWGlmaUhMV0pLeW1Ua3lVWUF6WVZxcE1tTzRpUzZJejNYMm1feXl3OE9nWURmd0QtSlBvZXdjOGswcV95dERXY0cyNXVWN1pEd0NPWHdVVTg2Rm1ocmxhRWI2eUdFc0dUdGRtc0dvVnZRcG5jTGVBVGNBbjQxM2JtR2FXTkM2TjNz?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "台北蚤之市史上最大規模",
-   "organizer": "",
-   "event_type": "展覽・市集"
+   "event_type": "展覽・市集、演出・演唱會"
   },
   {
    "date": "2026-12-07",
@@ -60,81 +132,20 @@
    "event": "Dance Talk",
    "organizer": "Chanel",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "南港展覽館騎電動平衡車7旬翁不聽勸驚動警方到場｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
-   "source": "TVBS新聞",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BS2NrdVRpdkdJczlBbXJZcE5qOTEyZWpyTlU4MmktUzIxalhsVWJQUVFVT2J2Ylk5MjhmZ2Q5blF3TTNqYlIzajVYNGlfNld5LXNwQ0lB?oc=5",
-   "venue": "南港展覽館",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "南港展覽館騎電動平衡車7旬翁不聽勸驚動警方到場",
-   "organizer": "",
-   "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "快新聞／解散前來台開唱！日女團「超心動♡宣傳部」明年2/28登台北TICC",
-   "source": "民視新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uSmVZMWx3R3lsTjAyS1o5MnJoOTdlYW80WlluMGVTQ0ZIdDJ2Z1NDaXB3MnptYU9UMC01UzYwRmFTbV82SVVrbWFQbERoelNSeWxzRHluNklNMkU5OG43Tg?oc=5",
-   "venue": "台北國際會議中心",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "超心動♡宣傳部",
-   "organizer": "",
-   "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "義大醫療攜手義守大學、產學夥伴 醫療科技創新成果亮相南港展覽館",
-   "source": "焦點時報",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZeDFaTG51SDJhM2Q3OEpfTVBNRm1ET0tPd3FZVFZueVNwUEFUMGczRVBCUmFGazAzUDZvSmFYRWNpVVFvTEZ5cklEMDgzX3lnQThmMGxJQQ?oc=5",
-   "venue": "南港展覽館",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "義大醫療攜手義守大學、產學夥伴 醫療科技創新成果亮相南港",
-   "organizer": "義大醫療",
-   "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "耶誕打卡景點｜晶華全台唯一LV耶誕樹 台北漢來7米高英倫聖誕樹",
-   "source": "知新聞",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02QlJBbldZdjhka1UwVmwxNEc5dXJ5c0o5SVlFT3BVT3dFcDJJTlpYbnBPZUltemloRDhBYkZNNWhHX2RBeWlJMjRpeVpvaC0tYlhiWW5SeUF4dWQwVHRtN29lU09yeGRHaHVsNEdacw?oc=5",
-   "venue": "台北漢來大飯店",
-   "tier": "主要",
-   "district": "台北市",
-   "event": "耶誕打卡景點",
-   "organizer": "Louis Vuitton",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-06",
-   "title": "—\nFreya Skye 等不及見到你們了💕\n#拓元售票系統熱賣中\n\n英倫流行新星 Freya Skye\n首度世巡 Stars Align Tour\n2月22日 Zepp New Taipei 閃耀登場\n\nDon’t miss out on Freya Skye - Stars Align Tour at Zepp New Taipei on Feb. 22.\n—\nFreya Skye - Stars Align Tour\n● 時間 TIME：2027/2/22\n● 地點 VENUE：Zepp New Taipei\n\n更多訊息 More Info www.livenation.com.tw \n\n#LiveNationTaiwan",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMijwRBVV95cUxQbGViUlNtVHBta21pZldwRF9vcXlYRVpfd0lJWm5aZWdodTdJdGQzV0lZM2g2LXpSTGNick5kaUh5azVrZ3pXS2pTVXZCaXh2MmRsaEtUQWMtdi1xaE9ESVBhd0NsYlpxeVBBd3RTUm1RLXpNdzI4VzAta0t0c2JoaHRkSkNNbVMwUVp1ZVNQLXNQeHNpWUVHLUZGTkNtaEtSc3hZdUM0MWtuMG1ZbllHLXVka3pjeEpwamVjdkpUVmdQNGxyaXJCeTFOdTd3cDZtTklNU2dVWGExMDNKVHBQMG5NTVZYczJTVndTdUt2Si1taHhyNXFsenhCYW9saUs5MnJJMEg2bDl2RXFmRlk3UzFBOU9HUkRmRHNIWEhsSEQ4ajI2UEFNV1Noc1RyWGhuUEhZbEtoRU1Ia2I1cU54bTM3SkJweVZqU09Idl8wRk5kTzlBd3J3VnZremRmODlzd3RBUU9XZmlxTjMtU2ZzeDI4a0N5VjB4c2NnN0tacUtOWXE1V1RqUGlvenJpVmRZNzN6a2o1S0pUOHZFZklBeDBvalZFOGpoUlphM2xLeGhWcEpoQ05lTkVBWHk3clJPQzBpbktXY0tJSnJ5MHBLOTk2SmRxSUVUcnRiQjYtcmJKZkJWX2UxSjhUNEVGY3lIek11SzFFdThFMFNrcjdPc0hyM05oTTl6aUNFdnFPWQ?oc=5",
-   "venue": "Zepp New Taipei",
-   "tier": "其他",
-   "district": "新莊區",
-   "event": "\nFreya Skye 等不及見到你們了💕\n#拓元售票系",
-   "organizer": "",
-   "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-05",
-   "title": "快訊｜溫蒂漫步首登北流專場 3/27開唱 12/6中午KKTIX開賣",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83MXRDeFY3Nkk2cjJoR3RKRl9oRjVEY1VzamV5cnplMkc3ZFptaWY0OTVnNWxRSnJQSVR5alRXRHBMeEN4VTN6VXNfUDVqV2tfQUE?oc=5",
-   "venue": "台北流行音樂中心",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "溫蒂漫步首登北流專場 3/27開唱 12/6中午KKTI",
-   "organizer": "",
-   "event_type": "演出・演唱會"
   }
  ],
  "luxury": [
+  {
+   "date": "2026-12-09",
+   "title": "麗晶精品耶誕購物節12月17日登場 晶華三層樓LV聖誕樹成焦點",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9rU1dUdlVJMzc4MnlpdVpyMkNWbS04aHBPemxzQUM5SU1oekllcDQzS0ZiMU1tMU80aEROVHFEbFNfREwxbEZGbXlEUnROc2FLU0E?oc=5",
+   "brand": "Louis Vuitton",
+   "event": "麗晶精品耶誕購物節12月17日登場 晶華三層樓LV聖誕樹",
+   "venue": "麗晶精品",
+   "district": "中山區",
+   "event_type": "聖誕裝置・打卡"
+  },
   {
    "date": "2026-12-08",
    "title": "台北晶華聖誕月登場！LV巨型聖誕樹必拍、聖誕開心果霜淇淋回歸",
@@ -202,6 +213,17 @@
    "event_type": "聖誕裝置・打卡"
   },
   {
+   "date": "2026-11-24",
+   "title": "Longchamp綠色快閃店登陸南港LaLaport，把巴黎時尚氛圍帶進台灣！",
+   "source": "Niusnews 妞新聞",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3cjlDY1IwbE9rMTBmQ0c2MWRlUjBKcXJMWDkzcUxtRWNidDl0dDNMMWRUOEJmRnZZbmpvVE9GVWw4anJTcTJMLW5GMA?oc=5",
+   "brand": "Longchamp",
+   "event": "Longchamp綠色快閃店登陸南港LaLaport",
+   "venue": "三井LaLaport台北南港",
+   "district": "南港區",
+   "event_type": "快閃店"
+  },
+  {
    "date": "2026-11-19",
    "title": "台北101卡地亞美洲豹非凡之旅登場 12米法式雪景聖誕樹與限定咖啡聚落亮點一次看",
    "source": "moonvoke.com",
@@ -222,31 +244,25 @@
    "venue": "寶麗廣塲",
    "district": "信義區",
    "event_type": "聖誕裝置・打卡"
-  },
-  {
-   "date": "2026-11-10",
-   "title": "卡地亞美洲豹非凡之旅台北101登場！200隻小美洲豹藏身聖誕樹，11/6起開放預約",
-   "source": "Niusnews 妞新聞",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5IZ1dUX2ptZWkyUlRpVHkzQWNCS182dEdMT0JsUHd5RDVFQWJjanJzOXRwLURUVkNIUEhPMTV1b29jRHY4Q0tkZGpncw?oc=5",
-   "brand": "Cartier",
-   "event": "卡地亞美洲豹非凡之旅台北101登場",
-   "venue": "台北101",
-   "district": "信義區",
-   "event_type": "聖誕裝置・打卡"
-  },
-  {
-   "date": "2026-11-10",
-   "title": "2070 精湛 - 愛馬仕「繪聚匠心」松菸回顧！Drawn to Craft 讓想像隨筆躍然於紙- 股市爆料同學會",
-   "source": "CMoney",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8yQ0Fldl9nOUhFSXF2dmhva29na0wzOWp1MWpHVzMwaV9tR1IxYXUwbFQ0Q251bkVVVngybzBYSHZkQS0wM2lJVWlTX05KaUEySEFkOVdhdU4?oc=5",
-   "brand": "Hermès",
-   "event": "繪聚匠心",
-   "venue": "松山文創園區",
-   "district": "信義區",
-   "event_type": "活動"
   }
  ],
  "moves": [
+  {
+   "date": "2026-12-08",
+   "title": "《祕密的偶像公主》主題專門店開幕！12/12 起限量贈送台北101 主題卡片《ひみつのアイプリ》",
+   "source": "GNN 新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hQkhkNEtwNnJ4cTJyLVZYZFhuaTZ5Q1VkaHlZancwem1fdExRdGNtQVZYUFplWF9RaDhzdHBpeEZDUHVLYUluQldkSkZaUk1hX21iV0pQZ0s?oc=5",
+   "venue": "台北101",
+   "kind": "新開幕・啟用"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "臺北大巨蛋全園區開幕！第二屆拾光祭「聚光」 店家、活動、集點三日攻略全公開",
+   "source": "觸mii",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11Mm1VV2JhUWh6b2NzbUk2ZUQtUFktY0JOOWtBb293aGtfS0IyOWtVMkdwRlNma19peXBMa0QtMUgxYno4VHFTVnR2NkJma2JWSE4zUDRnWEVlMVFRNFltcHRVUFltUVYySHByZQ?oc=5",
+   "venue": "台北大巨蛋",
+   "kind": "新開幕・啟用"
+  },
   {
    "date": "2026-12-07",
    "title": "《祕密的偶像公主》第二季RING 篇登場！「偶像公主樂園」正式開幕，台北 101 限定卡片12 月 12 日起限量送",
@@ -264,39 +280,34 @@
    "kind": "新開幕・啟用"
   },
   {
+   "date": "2026-12-07",
+   "title": "台北凱撒飯店2樓Checkers自助餐，新開幕加送龍蝦| 專欄",
+   "source": "三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rUXA0UnlPYVJRenVVd1hSb1IwN240bUlubFk0ZXpmOVNmaUgzelJFYmxmN3JVUmFfcmljaXRjN3llT051c2c?oc=5",
+   "venue": "凱撒飯店",
+   "kind": "新開幕・啟用"
+  },
+  {
    "date": "2026-12-05",
    "title": "臺灣閱讀節在中正紀念堂園區開幕：雙視繪本怎麼讀，兩本手語版也能線上看",
    "source": "moonvoke.com",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13T1VhOHFjSG1CVGpjeDdsNXY0TERIdllHNnh6RTQ5dnhsTTZIMVQ5U0ZYdmFMMVlZU3FKenE0WFFNN2J5NjFCTzRWQ21ROUVrOEIxLVhhSmJJRTZtdlE?oc=5",
    "venue": "中正紀念堂",
    "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "「東南亞戲院」最後一個月 3系列活動送別",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FZFpJYm5WdnlHX2NUY0ZPWHVFWWtuMERJdE1KQzJvRTJ3alRSWUZUNzRPd2k4ZTQ5MldrR0kxUnhoZ1JZMUlEN1VmMHIyT3RZVlV3NVZB0gFWQVVfeXFMTUVkWkliblZ2eUdfY1RjRk9YdUVZa24wREl0TUpDMm9FMndqVFJZRlQ3NE93aThlNDkyV2tHSTFSeGhnUlkxSUQ3VWYwcjJPdFlWVXc1VkE?oc=5",
-   "venue": "東南亞戲院",
-   "kind": "熄燈・停業"
-  },
-  {
-   "date": "2026-12-02",
-   "title": "2027 臺北市傳統藝術季開幕音樂會3/24 國家音樂廳指揮蘇文慶黃瑩詞《臺北禮讚》首演｜喚月部落格",
-   "source": "moonvoke.com",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVc0ZqVmZpRmxrR3k0Y1BaWU9OdWFmSlYyUUpRSnF3TTRqb0hoMWxiZWw2N3pfUVJNNmhWaTRZMjN2Y241bEw2REFkSFpwbEtpWVJXWlNzOXU1MlNuN3hheTJUTWhCQ3c?oc=5",
-   "venue": "國家兩廳院",
-   "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-11-27",
-   "title": "路易莎集團Selfroom，11/26插旗台北大巨蛋，打造新浪潮健身指標",
-   "source": "經商新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xemF4TS1nSENrVkI3V3k2VDN3b2haT0xONW5nempvTGNOZVJvNDFyc19qUFVudjYyelQxdEZVR3QxaktDRlk4bTh4U0w5dw?oc=5",
-   "venue": "台北大巨蛋",
-   "kind": "新開幕・啟用"
   }
  ],
  "new_venues": [
+  {
+   "date": "2026-12-07",
+   "title": "台北凱撒飯店2樓Checkers自助餐，新開幕加送龍蝦| 專欄",
+   "source": "三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rUXA0UnlPYVJRenVVd1hSb1IwN240bUlubFk0ZXpmOVNmaUgzelJFYmxmN3JVUmFfcmljaXRjN3llT051c2c?oc=5",
+   "venue": "凱撒飯店",
+   "district": "台北市",
+   "venue_type": "飯店宴會廳",
+   "reason": "第一次出現的場地（名單外，請確認）",
+   "fresh": true
+  },
   {
    "date": "2026-11-27",
    "title": "路易莎集團Selfroom，11/26插旗台北大巨蛋，打造新浪潮健身指標",
@@ -334,15 +345,15 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 89
+   "count": 92
   },
   {
    "venue": "台北大巨蛋",
-   "count": 30
+   "count": 36
   },
   {
    "venue": "台北國際會議中心",
-   "count": 24
+   "count": 27
   },
   {
    "venue": "南港展覽館",
@@ -350,11 +361,11 @@
   },
   {
    "venue": "台北101",
-   "count": 20
+   "count": 22
   },
   {
-   "venue": "臺北表演藝術中心",
-   "count": 18
+   "venue": "台北流行音樂中心",
+   "count": 22
   }
  ],
  "similar": {
