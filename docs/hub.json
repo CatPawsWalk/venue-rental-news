@@ -1,137 +1,137 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-10T19:47:36+08:00",
- "updated": "2026-12-10 19:47",
+ "generated_at": "2026-12-11T20:30:49+08:00",
+ "updated": "2026-12-11 20:30",
  "window_days": 30,
  "counts": {
-  "news": 354,
-  "venues": 46,
-  "competitor": 258,
+  "news": 393,
+  "venues": 47,
+  "competitor": 274,
   "luxury": 19,
-  "moves": 20,
+  "moves": 29,
   "new_venues": 5,
-  "new_venues_7d": 1
+  "new_venues_7d": 2
  },
  "competitor": [
   {
-   "date": "2026-12-10",
-   "title": "台北蚤之市2026 聖誕登場！12/11–12/13 松菸四大倉庫全開，百萬件古物、黑膠音樂大展、古董車一次逛- 文章",
-   "source": "Dream & Hunter",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSnhSVU83U0l1UUp3TG1Zb3FwdnhxRDhJY1VNRlptblpPdHloUGZZUk9XMnlYQmctUXpscVZZWlJ1RDkxeDktTFdxT2NTam5DLU5DMV9jd21UcjFjMkV1YjZ1MkNPbUtXWm5LTDh1cWxHRUJUcS1wSWRxS2xOM3FPTw?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "台北蚤之市2026 聖誕登場",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "音樂祭也可以很環保 北流加入國際永續聯盟 2027年迎永續元年",
-   "source": "udn",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WZ2NsbWhpWndMWjZnMWtfRGdIQW1Fd3FMVjN4Q2RONWh5OFZUajM1WEhDNnBDT1RTSDByUlpOR19UdmJDSjRKa3J3X0ZKODds0gFWQVVfeXFMT2tiZHpaZnlBaHBoRVhFb1p1QWNQdmhTOFQxU29wWDhuRmJZU3NMNEwxVDBzVVJFLXNCNG5xTTNSREZJN3o1d0hmLTdJWUF1TUFsR0JRaVE?oc=5",
-   "venue": "台北流行音樂中心",
+   "date": "2026-12-11",
+   "title": "Diana Cheng Jewelry 鄭富糧以寶石演繹設計美學圓山花博爭艷館盛大展出- 商情",
+   "source": "工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbXB1bkZ5THpUZjNEYV80VHZpdjlSdTIzNFFGUTNhLW9oS3l1Q1RrdTB0YmJEMVdMVG05ck40RUhjb0h0S2JuTEl4WVVfbGdESTRHUl9JZER5S0k4SWtZ?oc=5",
+   "venue": "花博公園爭艷館",
    "tier": "其他",
-   "district": "南港區",
-   "event": "音樂祭也可以很環保 北流加入國際永續聯盟 2027年迎永",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "宅一番「動漫主場」快閃店 12/18 起至明年 4 月進駐華山 1914 文創園區",
-   "source": "GNN 新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50VlVvYmNRWXYzZjlGcG5KSFc1VnB5R09pSXcwaDZzMGk1QUZvN0ZRNUNIcEtoUVJKcW9qQVpoX1NPR2FHWXhfTThwczZZdVQ5TGhyWS1BQnQ?oc=5",
-   "venue": "華山1914文化創意產業園區",
-   "tier": "其他",
-   "district": "中正區",
-   "event": "動漫主場",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "「潮電Bar&RecordStore」與蔦屋松菸推出雙日限定黑膠聆聽吧",
-   "source": "Vogue Taiwan",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZmxhZWVhZGtkTGxSVkFEdHlTYUFkU05VcURwUkFXTVhXOUcyZzdLZTBVR2tGSkNHa3BxdUhtS1lBOXZlcmMtVFd4c3BzVmJqczczUTdZczhYbExya21wSVVjSF9xQXFwYkpPWFFXdi1nbldRMW5ZOVd1SHk2VG5keTNZVWE2NUU?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "潮電Bar&RecordStore",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "六福萬怡搶攻親子商機 推出性別揭曉、收涎派對、抓週3大專案",
-   "source": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xdlhWaC1FQVgtRWNFMHA5WWlMMHpxUU5oN1VvY3dUUmlGMVo1cm9mbGpRTnFwVW1ldEYwN0ptaFUwS1djRGtaVk9POC1NaGotS1lzWVYyZmYxUQ?oc=5",
-   "venue": "台北六福萬怡酒店",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "六福萬怡搶攻親子商機 推出性別揭曉、收涎派對、抓週3大專",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "北捷宅非愈近愈貴！南港展覽館、大湖公園站500公尺內便宜17.2%",
-   "source": "壹蘋新聞網",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVi0zS2FEZXF2TFg4bFBGOGZRYWpaakJCTWlDc2hZWGZ5cjc2VDhBdUdIR3BJT3FUXzlxWngtTlFNSFcyRkwxUkVFNllScWJTSm4wck1Gb2dFaWNpLVNLcWxCS05ucXNpTjVrc0xjNUtEdGF4Y25jZTBRRjZMa1h2Vm5fbw?oc=5",
-   "venue": "南港展覽館",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "北捷宅非愈近愈貴",
+   "district": "中山區",
+   "event": "Diana Cheng Jewelry 鄭富糧以寶石演繹",
    "organizer": "",
    "event_type": "展覽・市集"
   },
   {
-   "date": "2026-12-09",
-   "title": "J.Y. Park 2/27台北TICC開唱 12/12拓元全面開賣 票價2,880元起",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mT3Z3Qk1oUGtNZ0lhaVltM3QwSVZKTWdZVS1SYmVRb0k2RzBkVmRXaVg4UWpSQWhUR09OZ1JEbjNDbWpSU09Oa3dOSnhJTE1PV2c?oc=5",
-   "venue": "台北國際會議中心",
+   "date": "2026-12-11",
+   "title": "台北蚤之市第33回松菸四倉全開！逾300品牌百萬件老物免費逛！",
+   "source": "JUKSY 街星",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1OWl90Yl9qTFNaNFRmZEZvQmZyY1c3bXZHN3U5UWQwcTM2czFwY3dWR3hBQXZTNVZFcmVUTkptdHRUQU1aakoyZExfSzE?oc=5",
+   "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "J.Y. Park 2/27台北TICC開唱 12/12",
-   "organizer": "",
-   "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-09",
-   "title": "台北三創生活園區12月9日食創獎媒合會 串聯食品產業拓展商機",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxOY1p5UG0tWkVZUFVTX3FKN2RWbTZzME1VT3NkZXFvX3hCczFhODhOWC1jOHcxcjM4R0ZZOWFhdWlPWTk0X09HVHEzUnBsdEI5bE1FNW1ERVViTm52QWllXy1JcGFwZDRaZERYcFpqbVFYNl81aWtxdkdhSkZCU2hvVXp5V0JjLVpUNlNkQ2ZJSnZRRFExQ1BKN1M3eG1wTC01MFIxVXlUczlJc0N1ZHdGZWU5Ri1PWkdSREpfVTlTNE5iYy03RmtwdEs0b0k3R2VjSzFfVlN6Y3JWaXExN2Q1a0dOTFZGOTVVaWNWY21RcmRkZEkxRmU3UU9BMlVtUUNFN1VEcTBpQkE0QmZlTk50U01BMTRnX0RFLVZPRTZTa211ekpWNzFSZ2dNY25RZHA1cEJCZ2s2Rlp6eWhIMzA5cHphZnlEZFVNWkpKdGNnczZVcEhpMURfa2diN3kzaEJ3akFDRkx5S0dZaXV1eUpCSDdDcnc5NHJzMXdGeEwwQVB2Nmxy?oc=5",
-   "venue": "三創生活園區",
-   "tier": "其他",
-   "district": "中正區",
-   "event": "台北三創生活園區12月9日食創獎媒合會 串聯食品產業拓展",
+   "event": "台北蚤之市第33回松菸四倉全開",
    "organizer": "",
    "event_type": "活動"
   },
   {
-   "date": "2026-12-09",
-   "title": "為什麼美波的首場台灣演唱會從Zepp New Taipei升級至北流？",
-   "source": "Bella.tw儂儂",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmh4eWVKbm1jaUxhdGwyX08zSmFzcnNncFRHRE9mLVQtQVJnTmpXbnZJcVJaQUlSOFNLQW5YMjFmYUw1ZDVZblh3bFhjek9nM2dmTFVpd0lzRmJ6Q1B2Ml9hWHpwLUFNXzJRa2MtcWNOTEhXeVR1Ty1Jd0o4UGZRa180Y3puMjgyZTFid3hvanRkMEJ5dkpMa1Zqa0tqdG50b0YzYU9oYk0?oc=5",
+   "date": "2026-12-11",
+   "title": "12月台北最強市集週來了！德國聖誕市集、松菸最大蚤之市7大必逛市集全攻略：從圓山花博到信義松菸，聖誕美食、古著挖寶全包辦",
+   "source": "XINMEDIA欣傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83clRzZzRZckx2aDI2YjhDMF9mS3AxTVlDTkN4aVM0OUxuUXZVRXRjY1lRMDZEeFJNOWtRYzNpb0R1Z2g4OThwUElhcFIwc3pG?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "12月台北最強市集週來了",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "荷蘭普特絲防霾紗窗2026台北建材展技師現場免費幫你換紗網！12/10–12/13南港展覽館L318推年終最大檔優惠",
+   "source": "TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uM3dtdEo5aG13dER2VThpZzFIU1J0MTZBUUlNNmxPRmVSTGVQRmx1MG4ycVEzR3pMWHZSMUNONldyVjNwSHJEVm43b3BFZw?oc=5",
+   "venue": "南港展覽館",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "荷蘭普特絲防霾紗窗2026台北建材展技師現場免費幫你換紗",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "歡慶野獸國 15 週年 2026 年度展 × HOT TOYS 主題特展 12 日起於三創生活園區登場",
+   "source": "GNN 新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KX05yOVpXa0dGbHRrU0RndmlpVjc3VmJaZDBuR0k5S1UySkhyVFozMmZ0a3QwZ2gxbGp2NUdreFMtVC1WUFlrMHhqSFBzVGNHR1RFWkZJOWo?oc=5",
+   "venue": "三創生活園區",
+   "tier": "其他",
+   "district": "中正區",
+   "event": "歡慶野獸國 15 週年 2026 年度展 × HOT T",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "美波Minami 3/20北流開唱 12/12上午11點遠大實名制開賣 票價2,000至4,200元",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBkV2FyWVRUdW5hcUszeVVXQThnODRxUnZSNm0yR0hKZGplcUNxcE1xU1pKanNKM05lWnZkazJzYmdIQTVlMUxEVXZkTHdGempGd2c?oc=5",
    "venue": "台北流行音樂中心",
    "tier": "其他",
    "district": "南港區",
-   "event": "為什麼美波的首場台灣演唱會從Zepp New Taipe",
+   "event": "美波Minami 3/20北流開唱 12/12上午11點",
    "organizer": "",
    "event_type": "演出・演唱會"
   },
   {
-   "date": "2026-12-08",
-   "title": "【車勢星聞】「超心動♡宣傳部」首度亞巡即成絕響！明年2月28日台北TICC開唱",
-   "source": "CARTURE 車勢文化",
-   "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQQ09FUG9RZTg3d0ZKLTE2TWdKN2g0T1NsNi00LXV4RUY4STRMTU5RWmlKMGUzOXZHcjUwa3lyc0VPazljcUNwSkp1NjcyQ2R4dW1sMjFKMEt4UGxWLVJvYTJHcWgtU3VmeVpVTVd0SFNtTk1RLW5kU2w5cER4cGhKOG8yZ2ZaVF9tYUtFNWtBTldHVDlRVTBFWTJxTkNqQW9BZld2ZUlvOTRUV2NMT0pqeTRBU1VYSnVBV1Y2WmlWMzZUbWp3QllmMEliaGdNZlpIZ1B1M2ZITFljWld6aWVrSTRkbl9LNlFRNmlyZUxkNDlhLTZ5aUVuWjRJM0dGZWxYQkJQWTZ3MmFnUUUxdC13NDlvX2FvU2szeF9uVElxcjNGaVZCbERZekg5REk2bE5JVDBHdkVjM25TWkVJcFg5enB2THN4WmVfMkN1NEJFazdCdlByQVFXOHBrajJPOUI4RlVtYTVTNmhWU09JM25vSUFiWWxZY2tucW1CZ3F5LWlxSWVhZXlSd2lNRTZCMTNIR003S29KeWQ5VWwzYnNDVHhXeFNjY244NUh1UmNZclZqRGlFWXllSlVzV19HaHV3dkV3QWcwMnhPWEFTZXpOU19GU3hfS29LQktrRmlFck9fd3QwZ1E?oc=5",
+   "date": "2026-12-11",
+   "title": "最道地的德國聖誕市集在圓山花博！周末限定登場：逛84攤嚐德式風味，烤香腸配熱紅酒，再來一片史多倫",
+   "source": "XINMEDIA欣傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50WFdmZzdubVpyYnB0Nmtwa0hIU3phNGVuT293b3FaQmF1bjlyREFQMWo3aWFoWHhwQWZOc1VoaEhqUjkxeDZFbzA4QmstZ1NE?oc=5",
+   "venue": "圓山花博公園",
+   "tier": "其他",
+   "district": "中山區",
+   "event": "最道地的德國聖誕市集在圓山花博",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "恆展堂建築在台北南港展覽館展出 SCP 液壓式自動爬升平台",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPSmhPNkMxcE1sVF83QTNPWDZpbnMyWTU5S2pEQzQ4a1JBZml6VzVlaFZFenRPc0dXRThfa19hbU5iY3pvM012UXVPM2RTSXpGWUV2S0p5c3dHNFlXWmdHMUN1Wk9HZDVnNHlXRFZFNURUUXVWNFlzLWFTUnB5UnVRSkNZeWZtYVFIWEk4U3h5eXp1b1VCQUtpZk9VOTRRTEpZSm84WUdocjR3X2RiaUdVY2xBUXNBZS1NWUJtTXFHdU9TRWE2NUE4blJyUTF3ZEl2NmliaEpzYmV1Vm1YbFRwM0dYcDNBMUx0WGVKWlNLN05UOXBWSVpWYWxKeU02UUJoalA3Z1ZDMzlBMkw0TEl4Wl9DRHZweFR6LXlEbWpyd1BldmFBU2lxNzRIejZFR0hzeXVrLTNhdW4zSHFYUVRmbFRpeHVoek1WMjdxOHNwekRHQ1U3VWMtczNzbnJ0M3Rndk5MeXYydDdLMVA3Smg5a1FRN29fUnE5WkE?oc=5",
+   "venue": "南港展覽館",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "恆展堂建築在台北南港展覽館展出 SCP 液壓式自動爬升平",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "影響全球逾10億人！心靈導師古儒吉大師訪台　TICC親領萬人靜心解壓",
+   "source": "三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5mRDFwaVBndEVCY0NPM2pwUlRZWGs4ZkZ2cFZubk9zWU9Qa0RveUdwWERoT0RHRzhsQ2hpTndyRE9sQUZmcmV0QdIBTEFVX3lxTE5kOGloaUM5Q3VYRHhrSTlIcUlFd3g1ZzJNakFreEduU0pzRUY3RHlRbHV0eTdTOV9FYXNyQnZ3c2ZWd2xjb1JvcDR2LUQ?oc=5",
    "venue": "台北國際會議中心",
    "tier": "主要",
    "district": "信義區",
-   "event": "車勢星聞",
+   "event": "影響全球逾10億人",
    "organizer": "",
-   "event_type": "演出・演唱會"
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "小球莊鵑瑛《Reset：Roots》12/12 首辦全台語專場，Legacy 台北場票價與入場時間",
+   "source": "moonvoke.com",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvMjI2dkVzcXpDY1otNFdJU0dqeXVJRkVmQ2QtVTVzRERnSEFQWlFOUnpMM0h1TC1YOVkzc2J2YnZ3SDdmenQtQ1NuWkdER0htMFMySGVUaWtoQnRYU3pScWlmN3RXdnpI?oc=5",
+   "venue": "Legacy Taipei",
+   "tier": "其他",
+   "district": "中正區",
+   "event": "Reset：Roots",
+   "organizer": "",
+   "event_type": "活動"
   }
  ],
  "luxury": [
@@ -248,55 +248,66 @@
  ],
  "moves": [
   {
-   "date": "2026-12-08",
-   "title": "《祕密的偶像公主》主題專門店開幕！12/12 起限量贈送台北101 主題卡片《ひみつのアイプリ》",
-   "source": "GNN 新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hQkhkNEtwNnJ4cTJyLVZYZFhuaTZ5Q1VkaHlZancwem1fdExRdGNtQVZYUFplWF9RaDhzdHBpeEZDUHVLYUluQldkSkZaUk1hX21iV0pQZ0s?oc=5",
-   "venue": "台北101",
-   "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "臺北大巨蛋全園區開幕！第二屆拾光祭「聚光」 店家、活動、集點三日攻略全公開",
-   "source": "觸mii",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11Mm1VV2JhUWh6b2NzbUk2ZUQtUFktY0JOOWtBb293aGtfS0IyOWtVMkdwRlNma19peXBMa0QtMUgxYno4VHFTVnR2NkJma2JWSE4zUDRnWEVlMVFRNFltcHRVUFltUVYySHByZQ?oc=5",
+   "date": "2026-12-11",
+   "title": "台北大巨蛋12月11日全園區正式開幕 蔣萬安出席記者會",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNUHJKWkZGRVNkc3hMVWRneU11eWJRWXdxS29pNlR6SjdhOWNVbzRLMEhTM3NYanlCY3hyUHB0cWI1bjVBSHFPeHVsd2k3UlNENnVpM0syX0M1LXludDRfbFVtMlhaSXBXS0dIRTRPclJlNjNtOHVyLWNvZmUtdkxOemNGTmR5UFpuMHFkUmF3UDJTM3JkSVZhbVlRR0NSeXdzMDAwYnBxOTRIckpCdERzUDV2Yng1MGFZaWpQWkhteUh4TWo4V3FoRWMydnZpcm1WaDhBUWFKdWFiR1ZOOVBuSTFUWWgzLVN3b05fdzJXV0RYYzZZbjNWXzF2RHRFdmNKVDBtTHZmZDVPWURXWl9tSzNfV3ZOU3FTZmVDNDVPZ3pJY0ZqRzhBWTBkaDB2TXZUcE1ISy1lcTlmUTc2MW1iVjhLSF9YQlVQYk96QUxjWXQ1NWNfR3c?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
   },
   {
-   "date": "2026-12-07",
-   "title": "《祕密的偶像公主》第二季RING 篇登場！「偶像公主樂園」正式開幕，台北 101 限定卡片12 月 12 日起限量送",
-   "source": "SouNova 少女星",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQb08xTW5PMzdnYVZFNmdUUmRkU1NTWDMwTXBpbEl3a2V4RmhKdlhWT3NKeHlSa3kyRnV2VHZOOVo4NDJMaTZYY1FTYVNBSXRqcXhhU2ZybGMyT19DTU51dDlYX0JjWllhOThneDhiam1mN25VeFI1N3ZwTzV4eXZRcnlFNHpCVDlBR1hLR3hfaw?oc=5",
-   "venue": "台北101",
-   "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-12-07",
-   "title": "霍格華茲冬日盛宴限定店高雄夢時代開幕 台北大巨蛋場 12 月 11 日接力",
-   "source": "Ludens Media",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORFBFSFE0aFg0cE0ta0VHek0zQ2Zrem5ZcW82cTVVYVlUTktVaUVkMmtvakk2UG5JVnhEMlpqR2dhbktWaE51ZVNIMXdQRmxraGVlTF9jQkllN0t0Vnc5X1R5OHRReGJpcGk0U0dQdHFoc2cwakd5Sk1mWF9SSjhKaDZRTHkxRVhTMnRF?oc=5",
+   "date": "2026-12-11",
+   "title": "臺北大巨蛋全園區正式開幕 促進660萬人次入場",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQUDZLUVhkWjRuRTN0OFpBT1Ffby1SVDNjOG5uY3ZFWU9wbXFMRWdhSGFHQ2tsRk5VMVlwU1d5OF9Ha19ZTkRHLW1HV0hUaUFXWUh2U0prUnNCQ29lRjlZejJtd25tS1lFUHlORUVQWUh2ak8wQ3ZMYURObmtBNmtPQ05oQ05PX2lBYXJ2b1p1ZTY4bjdiUzFPZS1RU25obU5Pclo3SXJEd2hmYzUzMTViU1otU2x3eFdxMmlvdjZlQ2kxX0VuM21YNW82RHFGVGFvWGJEaE5aSy1uVGFSWFhJblBjY3pVVXdlV0x5Rm9xUGVEWVNHb2tqbmZzblU5NnVHY2xpWVhiMWhubFhkcFgxRE54amlTa0UwbGlxSVQtb2V3TUE3NWI4a0dQdHdfbVNJ?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
   },
   {
-   "date": "2026-12-07",
-   "title": "台北凱撒飯店2樓Checkers自助餐，新開幕加送龍蝦| 專欄",
-   "source": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rUXA0UnlPYVJRenVVd1hSb1IwN240bUlubFk0ZXpmOVNmaUgzelJFYmxmN3JVUmFfcmljaXRjN3llT051c2c?oc=5",
-   "venue": "凱撒飯店",
+   "date": "2026-12-11",
+   "title": "大巨蛋園區全開幕 蔣萬安：世界的大巨蛋、臺北的驕傲",
+   "source": "崛起新傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zY3JEd2pKOWhMN21KZU1INWpMWlk4cm5Yb0c5QUd4aW1PUEVSeWd3VWR4SzFJNDhpU3lyYXhuOTU0b2xlYVlpUy1PNzlWSDc5TGV3TQ?oc=5",
+   "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
   },
   {
-   "date": "2026-12-05",
-   "title": "臺灣閱讀節在中正紀念堂園區開幕：雙視繪本怎麼讀，兩本手語版也能線上看",
-   "source": "moonvoke.com",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13T1VhOHFjSG1CVGpjeDdsNXY0TERIdllHNnh6RTQ5dnhsTTZIMVQ5U0ZYdmFMMVlZU3FKenE0WFFNN2J5NjFCTzRWQ21ROUVrOEIxLVhhSmJJRTZtdlE?oc=5",
-   "venue": "中正紀念堂",
+   "date": "2026-12-11",
+   "title": "大巨蛋全區開幕！棒球賽平均2萬人入場",
+   "source": "鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rNDhnb3ktWUE4NGRHQXN6RnNONVVCSWtWRTZEQmdGWlFKZ0VDalNrZ042S3YtaWFHZGgzSGtKemk5ZC1oc1pQVlNEbk1WZE4xOFBKSzZHWUwzLUNN?oc=5",
+   "venue": "台北大巨蛋",
+   "kind": "新開幕・啟用"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "大巨蛋五大主體到位今啟用、週末迎Stray Kids演唱會 北捷機動調整班次",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKWmFFZC1ydTJ4dHcyb3BsQ2h1UUdyc1k4WVNJTTJma3F6QnhDMl84VzNsT2ppRjZfNHVnUXJFb1NIVV8zTUF1bkZNeEhiWElyeENvLU5qTlMxN05UcUZXYjluNUjSAWpBVV95cUxPTHQ0WEgtZFBsQlptUm5HM1hFdWpXZmtiNmstUjJkeVVCeXM2TlpnRWlTVjVpM0pMckpzTVpSLVZOMFo5cXVfV1lVUl8wU1JKcGFUWnhVWVhfX1Z0N1BsSHR0VzRwOXo1WGtR?oc=5",
+   "venue": "台北大巨蛋",
+   "kind": "新開幕・啟用"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "大巨蛋全區今開幕強碰韓團演唱會 蔣萬安：北捷輸運機動調整",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10RmdLMGpwelhnNTVfd1VVVDZCN0JYeHRXdlpxTklucWRmTnVJcVpUM19iQmFZcTJzZWg4LXdiM0lOQ2VrRmFLTmR5MXpjVmZI0gFWQVVfeXFMUDM5U0YtZWdHTmtObkljb0k2b2JhNHJzVm5wUTg4TG13cl9yczJIc1VMSndTdU5YOFRsTGxYLUU1NUdHbHNaa1FVcDlNRXk5LWI4NW1VN1E?oc=5",
+   "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
   }
  ],
  "new_venues": [
+  {
+   "date": "2026-12-11",
+   "title": "台北大巨蛋12月11日全園區正式開幕 蔣萬安出席記者會",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNUHJKWkZGRVNkc3hMVWRneU11eWJRWXdxS29pNlR6SjdhOWNVbzRLMEhTM3NYanlCY3hyUHB0cWI1bjVBSHFPeHVsd2k3UlNENnVpM0syX0M1LXludDRfbFVtMlhaSXBXS0dIRTRPclJlNjNtOHVyLWNvZmUtdkxOemNGTmR5UFpuMHFkUmF3UDJTM3JkSVZhbVlRR0NSeXdzMDAwYnBxOTRIckpCdERzUDV2Yng1MGFZaWpQWkhteUh4TWo4V3FoRWMydnZpcm1WaDhBUWFKdWFiR1ZOOVBuSTFUWWgzLVN3b05fdzJXV0RYYzZZbjNWXzF2RHRFdmNKVDBtTHZmZDVPWURXWl9tSzNfV3ZOU3FTZmVDNDVPZ3pJY0ZqRzhBWTBkaDB2TXZUcE1ISy1lcTlmUTc2MW1iVjhLSF9YQlVQYk96QUxjWXQ1NWNfR3c?oc=5",
+   "venue": "台北大巨蛋",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "reason": "新開幕・啟用",
+   "fresh": true
+  },
   {
    "date": "2026-12-07",
    "title": "台北凱撒飯店2樓Checkers自助餐，新開幕加送龍蝦| 專欄",
@@ -317,17 +328,6 @@
    "district": "士林區",
    "venue_type": "飯店宴會廳",
    "reason": "第一次出現的場地（名單外，請確認）",
-   "fresh": false
-  },
-  {
-   "date": "2026-11-27",
-   "title": "路易莎集團Selfroom，11/26插旗台北大巨蛋，打造新浪潮健身指標",
-   "source": "經商新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xemF4TS1nSENrVkI3V3k2VDN3b2haT0xONW5nempvTGNOZVJvNDFyc19qUFVudjYyelQxdEZVR3QxaktDRlk4bTh4U0w5dw?oc=5",
-   "venue": "台北大巨蛋",
-   "district": "信義區",
-   "venue_type": "體育／大型場館",
-   "reason": "新開幕・啟用",
    "fresh": false
   },
   {
@@ -356,27 +356,27 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 96
+   "count": 103
   },
   {
    "venue": "台北大巨蛋",
-   "count": 39
+   "count": 55
   },
   {
    "venue": "台北國際會議中心",
-   "count": 28
-  },
-  {
-   "venue": "台北流行音樂中心",
-   "count": 24
+   "count": 30
   },
   {
    "venue": "南港展覽館",
-   "count": 23
+   "count": 26
+  },
+  {
+   "venue": "台北流行音樂中心",
+   "count": 25
   },
   {
    "venue": "台北101",
-   "count": 22
+   "count": 25
   }
  ],
  "similar": {
