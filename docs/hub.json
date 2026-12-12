@@ -1,18 +1,54 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-11T20:30:49+08:00",
- "updated": "2026-12-11 20:30",
+ "generated_at": "2026-12-12T20:40:25+08:00",
+ "updated": "2026-12-12 20:40",
  "window_days": 30,
  "counts": {
-  "news": 393,
-  "venues": 47,
-  "competitor": 274,
+  "news": 400,
+  "venues": 45,
+  "competitor": 275,
   "luxury": 19,
-  "moves": 29,
-  "new_venues": 5,
+  "moves": 32,
+  "new_venues": 4,
   "new_venues_7d": 2
  },
  "competitor": [
+  {
+   "date": "2026-12-12",
+   "title": "台灣角川快閃店松菸登場！動漫周邊5折起、50元抽卡　限時免費逛",
+   "source": "NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JMkltWm52WG5tZmNXWWVwQWwtU1Q1ZmpsQWhERHpQRFJqQjBVc1pBVm5sTkptNjBWZGZhT2VtYW5ZTk53eVpIM1NNajNNS3FMYUHSAVJBVV95cUxPSTJJbVpudlhubWZjV1llcEFsLVNUNWZqbEFoRER6UERSakIwVXNaQVZubE5KbTYwVmRmYU9lbWFuWU5Od3laSDNTTWozTUtxTGFB?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "台灣角川快閃店松菸登場",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "鏡頭：台北晶華酒店 雙城論壇主辦論壇地點",
+   "source": "中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0dklRQ04yeUpVb3BicXJaU25kbkd2Tng2dmg1ZWJiYlZHNmVlUnFWb2pOMm5LVXB3VlpzMFo2NFNqdHZSMTJjSWp3bC0tYm5makZ2VGNYRDJsZXVZUGszN3pDblBHU28?oc=5",
+   "venue": "台北晶華酒店",
+   "tier": "其他",
+   "district": "中山區",
+   "event": "台北晶華酒店 雙城論壇主辦論壇地點",
+   "organizer": "雙城論壇",
+   "event_type": "會議"
+  },
+  {
+   "date": "2026-12-12",
+   "title": "鏡頭：圓山大飯店 雙城論壇歡迎宴主辦地點",
+   "source": "中國評論新聞",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnNvcFpucHZsX0p5SlRoMzBBd0VSNzdhVXpOMDFacENFVnJUWE1iSGQ5RjluNlZrUWtHZHhKaGdfZXdyLVhHVTUwQzJjNU9wd2NzbGJyOWdoMVJlMzJkNkRINXNRNE9WRV9NYWh4cWxKMXpRM0hRdzlxRHYyWm5jelVyekZNMjQ?oc=5",
+   "venue": "圓山大飯店",
+   "tier": "其他",
+   "district": "中山區",
+   "event": "圓山大飯店 雙城論壇歡迎宴主辦地點",
+   "organizer": "雙城論壇歡迎宴",
+   "event_type": "會議"
+  },
   {
    "date": "2026-12-11",
    "title": "Diana Cheng Jewelry 鄭富糧以寶石演繹設計美學圓山花博爭艷館盛大展出- 商情",
@@ -36,18 +72,6 @@
    "event": "台北蚤之市第33回松菸四倉全開",
    "organizer": "",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "12月台北最強市集週來了！德國聖誕市集、松菸最大蚤之市7大必逛市集全攻略：從圓山花博到信義松菸，聖誕美食、古著挖寶全包辦",
-   "source": "XINMEDIA欣傳媒",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE83clRzZzRZckx2aDI2YjhDMF9mS3AxTVlDTkN4aVM0OUxuUXZVRXRjY1lRMDZEeFJNOWtRYzNpb0R1Z2g4OThwUElhcFIwc3pG?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "12月台北最強市集週來了",
-   "organizer": "",
-   "event_type": "展覽・市集"
   },
   {
    "date": "2026-12-11",
@@ -98,39 +122,15 @@
    "event_type": "展覽・市集"
   },
   {
-   "date": "2026-12-10",
-   "title": "恆展堂建築在台北南港展覽館展出 SCP 液壓式自動爬升平台",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPSmhPNkMxcE1sVF83QTNPWDZpbnMyWTU5S2pEQzQ4a1JBZml6VzVlaFZFenRPc0dXRThfa19hbU5iY3pvM012UXVPM2RTSXpGWUV2S0p5c3dHNFlXWmdHMUN1Wk9HZDVnNHlXRFZFNURUUXVWNFlzLWFTUnB5UnVRSkNZeWZtYVFIWEk4U3h5eXp1b1VCQUtpZk9VOTRRTEpZSm84WUdocjR3X2RiaUdVY2xBUXNBZS1NWUJtTXFHdU9TRWE2NUE4blJyUTF3ZEl2NmliaEpzYmV1Vm1YbFRwM0dYcDNBMUx0WGVKWlNLN05UOXBWSVpWYWxKeU02UUJoalA3Z1ZDMzlBMkw0TEl4Wl9DRHZweFR6LXlEbWpyd1BldmFBU2lxNzRIejZFR0hzeXVrLTNhdW4zSHFYUVRmbFRpeHVoek1WMjdxOHNwekRHQ1U3VWMtczNzbnJ0M3Rndk5MeXYydDdLMVA3Smg5a1FRN29fUnE5WkE?oc=5",
-   "venue": "南港展覽館",
+   "date": "2026-12-11",
+   "title": "圓山大飯店於115年12月12日、20日、26日、27日舉辦大型宴會，觀巴藍線取消停靠「 圓山飯店」(往北)站位。",
+   "source": "臺北旅遊網",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12aDlHUkZTbUlIWXc4bEZxYXBlTkluLV9vSE4tVjZGa0xzcXNFbS1wM3U0NnRqc3g0VzdOX29Ebi1qM2lETXlib1hhUm1QTHhESmZMUDVBazc2N282clVz?oc=5",
+   "venue": "圓山大飯店",
    "tier": "其他",
-   "district": "南港區",
-   "event": "恆展堂建築在台北南港展覽館展出 SCP 液壓式自動爬升平",
-   "organizer": "",
-   "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "影響全球逾10億人！心靈導師古儒吉大師訪台　TICC親領萬人靜心解壓",
-   "source": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5mRDFwaVBndEVCY0NPM2pwUlRZWGs4ZkZ2cFZubk9zWU9Qa0RveUdwWERoT0RHRzhsQ2hpTndyRE9sQUZmcmV0QdIBTEFVX3lxTE5kOGloaUM5Q3VYRHhrSTlIcUlFd3g1ZzJNakFreEduU0pzRUY3RHlRbHV0eTdTOV9FYXNyQnZ3c2ZWd2xjb1JvcDR2LUQ?oc=5",
-   "venue": "台北國際會議中心",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "影響全球逾10億人",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "小球莊鵑瑛《Reset：Roots》12/12 首辦全台語專場，Legacy 台北場票價與入場時間",
-   "source": "moonvoke.com",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvMjI2dkVzcXpDY1otNFdJU0dqeXVJRkVmQ2QtVTVzRERnSEFQWlFOUnpMM0h1TC1YOVkzc2J2YnZ3SDdmenQtQ1NuWkdER0htMFMySGVUaWtoQnRYU3pScWlmN3RXdnpI?oc=5",
-   "venue": "Legacy Taipei",
-   "tier": "其他",
-   "district": "中正區",
-   "event": "Reset：Roots",
-   "organizer": "",
+   "district": "中山區",
+   "event": "圓山飯店",
+   "organizer": "27日",
    "event_type": "活動"
   }
  ],
@@ -248,6 +248,22 @@
  ],
  "moves": [
   {
+   "date": "2026-12-12",
+   "title": "商機滾燙！臺北大巨蛋五大拼圖到位 啟用至今創造445億元經濟效益",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdEJpOUluSWdSMFBwbE5kQ25FUVhwaEZiOHZtYmtzTXpmd1FsNW9ZTXdqQUg3U2lyazc5ZUwzak8yYTZRallqSUxtVHdiNk5n0gFWQVVfeXFMTW42R2VUVmdGOUd1NkFUZFBmb2YwN3VjTVFXZ1Yyei1ucmU4MEp4LVQ4T3YxMEMyQ296a1d2TEFkV29NR184NVlpWEt0LWYyT2ZsWFNqMUE?oc=5",
+   "venue": "台北大巨蛋",
+   "kind": "新開幕・啟用"
+  },
+  {
+   "date": "2026-12-11",
+   "title": "臺北大巨蛋全園區開幕！五大主體齊聚「聚光」 蔣萬安市長與遠雄巨蛋公司共同見證新里程碑- 社會新聞",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeERWTDJoY2FpdWd6am0zT0dzWkh6a1NzMC00QlgyLUQ0WDJMaHlkNGZabUc3MVlXOTJITlU1b2ZSZ1R3OFJwQlRqMkN1WmpyN3hPeHJ6bnVqc0ptTk1HNVB1NmZhNkZRclExVTJkWUhyRnVHeXRwVlpjNEJ4X05uZXRwdGk4cnJnVVow?oc=5",
+   "venue": "台北大巨蛋",
+   "kind": "新開幕・啟用"
+  },
+  {
    "date": "2026-12-11",
    "title": "台北大巨蛋12月11日全園區正式開幕 蔣萬安出席記者會",
    "source": "LIFE 生活網",
@@ -278,30 +294,14 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rNDhnb3ktWUE4NGRHQXN6RnNONVVCSWtWRTZEQmdGWlFKZ0VDalNrZ042S3YtaWFHZGgzSGtKemk5ZC1oc1pQVlNEbk1WZE4xOFBKSzZHWUwzLUNN?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "大巨蛋五大主體到位今啟用、週末迎Stray Kids演唱會 北捷機動調整班次",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKWmFFZC1ydTJ4dHcyb3BsQ2h1UUdyc1k4WVNJTTJma3F6QnhDMl84VzNsT2ppRjZfNHVnUXJFb1NIVV8zTUF1bkZNeEhiWElyeENvLU5qTlMxN05UcUZXYjluNUjSAWpBVV95cUxPTHQ0WEgtZFBsQlptUm5HM1hFdWpXZmtiNmstUjJkeVVCeXM2TlpnRWlTVjVpM0pMckpzTVpSLVZOMFo5cXVfV1lVUl8wU1JKcGFUWnhVWVhfX1Z0N1BsSHR0VzRwOXo1WGtR?oc=5",
-   "venue": "台北大巨蛋",
-   "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "大巨蛋全區今開幕強碰韓團演唱會 蔣萬安：北捷輸運機動調整",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10RmdLMGpwelhnNTVfd1VVVDZCN0JYeHRXdlpxTklucWRmTnVJcVpUM19iQmFZcTJzZWg4LXdiM0lOQ2VrRmFLTmR5MXpjVmZI0gFWQVVfeXFMUDM5U0YtZWdHTmtObkljb0k2b2JhNHJzVm5wUTg4TG13cl9yczJIc1VMSndTdU5YOFRsTGxYLUU1NUdHbHNaa1FVcDlNRXk5LWI4NW1VN1E?oc=5",
-   "venue": "台北大巨蛋",
-   "kind": "新開幕・啟用"
   }
  ],
  "new_venues": [
   {
-   "date": "2026-12-11",
-   "title": "台北大巨蛋12月11日全園區正式開幕 蔣萬安出席記者會",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNUHJKWkZGRVNkc3hMVWRneU11eWJRWXdxS29pNlR6SjdhOWNVbzRLMEhTM3NYanlCY3hyUHB0cWI1bjVBSHFPeHVsd2k3UlNENnVpM0syX0M1LXludDRfbFVtMlhaSXBXS0dIRTRPclJlNjNtOHVyLWNvZmUtdkxOemNGTmR5UFpuMHFkUmF3UDJTM3JkSVZhbVlRR0NSeXdzMDAwYnBxOTRIckpCdERzUDV2Yng1MGFZaWpQWkhteUh4TWo4V3FoRWMydnZpcm1WaDhBUWFKdWFiR1ZOOVBuSTFUWWgzLVN3b05fdzJXV0RYYzZZbjNWXzF2RHRFdmNKVDBtTHZmZDVPWURXWl9tSzNfV3ZOU3FTZmVDNDVPZ3pJY0ZqRzhBWTBkaDB2TXZUcE1ISy1lcTlmUTc2MW1iVjhLSF9YQlVQYk96QUxjWXQ1NWNfR3c?oc=5",
+   "date": "2026-12-12",
+   "title": "商機滾燙！臺北大巨蛋五大拼圖到位 啟用至今創造445億元經濟效益",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdEJpOUluSWdSMFBwbE5kQ25FUVhwaEZiOHZtYmtzTXpmd1FsNW9ZTXdqQUg3U2lyazc5ZUwzak8yYTZRallqSUxtVHdiNk5n0gFWQVVfeXFMTW42R2VUVmdGOUd1NkFUZFBmb2YwN3VjTVFXZ1Yyei1ucmU4MEp4LVQ4T3YxMEMyQ296a1d2TEFkV29NR184NVlpWEt0LWYyT2ZsWFNqMUE?oc=5",
    "venue": "台北大巨蛋",
    "district": "信義區",
    "venue_type": "體育／大型場館",
@@ -340,42 +340,31 @@
    "venue_type": "飯店宴會廳",
    "reason": "新開幕・啟用",
    "fresh": false
-  },
-  {
-   "date": "2026-11-12",
-   "title": "新北 台電北部展示館免門票！探索電力知識，親子同遊好去處",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxPckE1amZCaWw2WF9MWE80M3hBaENpSmcxT1N0eEtJbU9rcjA5YkhpNldjbkJEdmszV0g5UnJZakhnbHRneEVKQTNSak5mYjMwNDFmYldsYy1JcXU4NjRpTE56UTc1NW1DMC05T3NNR2hhYUp1MWZ6S0Voc3FZS19lOXdvMDVfMGlnUm13Q0daM3dUTHJpNFBKa1JzLUhoWTltOWZmVkpXeTQ1dTJINzlmdVdtaDlKT0tUODlEZ0RJWGhzdjAxNVZBTmtYSGVUVTFYOFViZ1pXYXUwcmpNRmF2TnFwNUMtWllaT00xWFlwa1gwSmgzYWNyR0FqS1NaZTY5Qi1lM2ZSM3g0SFpTYmg4LUgtaGJzWlFsUm5CSEk5MThPeVdYQWp0dUtkMG52N3MwMGhqRkhWekkyX2NuWTl1RFdXRjBfSi1kWjQzdm9hSGlhd0E0RXdsUkFWck5jdy1xR2tkdmlOZnkyTy1uNkg1YVBkT0lqcjdFR19nMHg1VExZMEU?oc=5",
-   "venue": "台電北部展示館",
-   "district": "新北市",
-   "venue_type": "展覽館",
-   "reason": "第一次出現的場地（名單外，請確認）",
-   "fresh": false
   }
  ],
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 103
+   "count": 102
   },
   {
    "venue": "台北大巨蛋",
-   "count": 55
+   "count": 61
   },
   {
    "venue": "台北國際會議中心",
-   "count": 30
-  },
-  {
-   "venue": "南港展覽館",
-   "count": 26
-  },
-  {
-   "venue": "台北流行音樂中心",
-   "count": 25
+   "count": 29
   },
   {
    "venue": "台北101",
+   "count": 25
+  },
+  {
+   "venue": "南港展覽館",
+   "count": 25
+  },
+  {
+   "venue": "台北流行音樂中心",
    "count": 25
   }
  ],
