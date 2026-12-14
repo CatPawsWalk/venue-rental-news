@@ -1,29 +1,65 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-13T18:29:58+08:00",
- "updated": "2026-12-13 18:29",
+ "generated_at": "2026-12-14T19:13:38+08:00",
+ "updated": "2026-12-14 19:13",
  "window_days": 30,
  "counts": {
-  "news": 398,
+  "news": 403,
   "venues": 45,
-  "competitor": 271,
+  "competitor": 276,
   "luxury": 20,
   "moves": 30,
   "new_venues": 4,
-  "new_venues_7d": 2
+  "new_venues_7d": 1
  },
  "competitor": [
   {
-   "date": "2026-12-13",
-   "title": "大巨蛋+松菸活動人潮 北捷運量創疫情後12月週六紀錄",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAtTnlwYmpBazhEQ2RLZDZOemZCUE9HbGVZc192aU9yallxM1BSUUE5UUFGX3JVLXNHQUxpblBoMlJZaFRvaGNqOUhsdlVWTlpsNFJ4VjJZSGJ0LXQ3LXpJaE5ScTXSAWpBVV95cUxNT0RhQXRzWEM0bUJqNXZmXzA4OU1mN1kyMXhZNm5MQlJnWTZNV2ZlNG9ycEpiWXFZakdfbTdTQ1NtZDNkOVg3b0VMVXRYd2lBMGo2TkNlV2JrQnA4VGh2VnpTZTRjYzBIYkF3?oc=5",
+   "date": "2026-12-14",
+   "title": "NCT 把夢境搬進松菸！10 週年沉浸式特展《NEO DIMENSION》明年 1 月登陸臺北，預售票正式開賣",
+   "source": "VERSE雜誌",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nd19WVi1LbG1IQ0ZpcEVCcGpHLWlMb0E2V1E5amQ5ajVrTFIxbXI0YmhpdlJXQ0xETWNHVldPdUsyRXpVbURKbkJFTVF5cm1fUU9VZ3pkUkkzbmJIdl9rQy1La2lkMVNmVUp6UUs3SVFxZw?oc=5",
    "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "大巨蛋+松菸活動人潮 北捷運量創疫情後12月週六紀錄",
+   "event": "NEO DIMENSION",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "2027台北國際電玩展攻略：南港展覽館1/21起登場，票價、入場資訊整理",
+   "source": "Harper's BAZAAR",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYi00TENyaU5WbGYtdEFscFZHQ1JZeXBPYkFXN2txX0tmdEo1SkV4MlowVEo1dlhTZVFEZ1JNSTNEa1NMdEhxR3dtYjJncjRuNnl1Q0NBZDNEU0hhdlh6SUx4dDFZSjJuX2xRUWhhYUNFdVkyMFFhcHF1VzM2UmNiY1VnZXp2dw?oc=5",
+   "venue": "南港展覽館",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "2027台北國際電玩展攻略",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "女直播主松菸拍街景又被當共諜！沈伯洋舉餐廳直播為例：有警戒心是好事，別冤枉無辜！",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPQ2JaZEtuWk5OOW9JYy1SWmZicTR2NDlHQWN1Tm9MeXRrOGV0TFJ3X19fSnVNbC14RERnRWhzNFVBUUFMeHRkTkRaTFcwdUZ6UzEwVGdhZWF1Z2tzQjVJbWN6eHpsWGRhU1N0aUdNZVI2SjRMUkJZVjUyLTBXaXFhdW9scmdraFQ2VHIySlNmbFJ5NGl0c3dfRDBXbDhYWjFxRFJaRnlqZEIxc2FFWmJ1RDVRbWVqcTdaUHFMcEZJUGVjUzRfN0dQU2dBOVRWSVR0WXVWblV6VmQ1VXZMZ3NFaVlOMUwzNE1SZHh6cG1LZExmaGxoSkFaQlJ5NXpMTWxhd0NwS0wtRTVWdnQ4M0dOaUdCVEgxdXdSNU0zLUJJV0kwXzVZTkVQR0duWGQ4YzZJakZneXNLRWNGQU1wQ1N5N1pPSVA5RTVGRW8yaF8tR1JIcnhKWEEteXg2TWQ1U1UzdzlreEVZMXFJZWUyYnV5enlzRUtRMXNnNkFrRDFpWm14ajVnN1Z5MWNISFZ5OGhxN1pyUm5DeDhRUE12QjJjYk0tZFI2VkdnaURqWXEyQlRCdGZZQ1I3QmN1UXpKa0V4cFM1cGZJSlV1NC1fNXZQakp6Z1lkdG4tQ0tqQjc0dTlRZHk3N2E5ZUoybGpGQk90Wm1WQWJuWDdkOGNZRTUzY2FYdHp3eDA?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "女直播主松菸拍街景又被當共諜",
    "organizer": "",
    "event_type": "活動"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "台北三創生活園區第11屆移民工文學獎頒獎！阮氏秋芳奪下15萬元首獎",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPSmlIeDJyQ0lZbXBnaGZac0ZJU3h2a3pKZGtub2FicWExWXZnaUJldGkxa3hkWkFoeDhPai1pdS1TVUhqT0t5ZTRoVnctWF92TUMxOGJsVkQyTDVZSjlaWlU5WXRZY3o2cjFCTkh4V2xPRTYxVzY3WE03UzVtMFh4ZlI3UzJzVEl4V2x5UEJDbHk0dG81dDA4bkN3ZlBpT25aamlFTG5BNWxBLW45bDd2dXdTRlkyZW5HeE5JUnJuTTUzV1hhSm43SWpOUmpnRFBRNG9mTVhfX05nUC1TLVVFZXdMT1VfX3E4N3h5eUM2azEwSlVxYWREaTJ3NXVqSWdZVGc4SEFYMTNfVnppak9CUlFIdWZ4S3dWLWxNTEJXYkxTVUZMMktnaml1M1VMcDBTbkM4dkNoWVczdmtvb1ZQNFY1WlJPemxBdk1yZDBrdjVUVTlZbnNHbG91Nm9WdU9ESzdQNlFCbmp2OGRBV0REbk84MTdNTTFLZ2c?oc=5",
+   "venue": "三創生活園區",
+   "tier": "其他",
+   "district": "中正區",
+   "event": "台北三創生活園區第11屆移民工文學獎頒獎",
+   "organizer": "",
+   "event_type": "典禮"
   },
   {
    "date": "2026-12-13",
@@ -46,18 +82,6 @@
    "tier": "主要",
    "district": "士林區",
    "event": "姊妹",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "2026 台灣角川松菸快閃店登場！全知讀者視角抽卡、動漫周邊 5 折、滿額贈攻略",
-   "source": "蘋果仁",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1NGdPaXczd2xFclNxUjE3TXJKZnBRNVR6T04yNW93azEtTGtpa29OS0dfangxT2ZDekFxLWFlaWdaV3NOUFkybVJJamE?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "2026 台灣角川松菸快閃店登場",
    "organizer": "",
    "event_type": "活動"
   },
@@ -106,30 +130,6 @@
    "tier": "其他",
    "district": "中山區",
    "event": "Diana Cheng Jewelry 鄭富糧以寶石演繹",
-   "organizer": "",
-   "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "荷蘭普特絲防霾紗窗2026台北建材展技師現場免費幫你換紗網！12/10–12/13南港展覽館L318推年終最大檔優惠",
-   "source": "TVBS新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1uM3dtdEo5aG13dER2VThpZzFIU1J0MTZBUUlNNmxPRmVSTGVQRmx1MG4ycVEzR3pMWHZSMUNONldyVjNwSHJEVm43b3BFZw?oc=5",
-   "venue": "南港展覽館",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "荷蘭普特絲防霾紗窗2026台北建材展技師現場免費幫你換紗",
-   "organizer": "",
-   "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "歡慶野獸國 15 週年 2026 年度展 × HOT TOYS 主題特展 12 日起於三創生活園區登場",
-   "source": "GNN 新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KX05yOVpXa0dGbHRrU0RndmlpVjc3VmJaZDBuR0k5S1UySkhyVFozMmZ0a3QwZ2gxbGp2NUdreFMtVC1WUFlrMHhqSFBzVGNHR1RFWkZJOWo?oc=5",
-   "venue": "三創生活園區",
-   "tier": "其他",
-   "district": "中正區",
-   "event": "歡慶野獸國 15 週年 2026 年度展 × HOT T",
    "organizer": "",
    "event_type": "展覽・市集"
   }
@@ -317,7 +317,7 @@
    "district": "台北市",
    "venue_type": "飯店宴會廳",
    "reason": "第一次出現的場地（名單外，請確認）",
-   "fresh": true
+   "fresh": false
   },
   {
    "date": "2026-12-01",
@@ -345,7 +345,7 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 101
+   "count": 105
   },
   {
    "venue": "台北大巨蛋",
@@ -356,16 +356,16 @@
    "count": 27
   },
   {
-   "venue": "台北101",
-   "count": 25
-  },
-  {
    "venue": "台北流行音樂中心",
    "count": 25
   },
   {
+   "venue": "台北101",
+   "count": 24
+  },
+  {
    "venue": "南港展覽館",
-   "count": 21
+   "count": 22
   }
  ],
  "similar": {
