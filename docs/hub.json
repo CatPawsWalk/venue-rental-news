@@ -1,29 +1,77 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-14T19:13:38+08:00",
- "updated": "2026-12-14 19:13",
+ "generated_at": "2026-12-16T01:16:08+08:00",
+ "updated": "2026-12-16 01:16",
  "window_days": 30,
  "counts": {
-  "news": 403,
+  "news": 408,
   "venues": 45,
-  "competitor": 276,
+  "competitor": 277,
   "luxury": 20,
-  "moves": 30,
+  "moves": 31,
   "new_venues": 4,
   "new_venues_7d": 1
  },
  "competitor": [
   {
-   "date": "2026-12-14",
-   "title": "NCT 把夢境搬進松菸！10 週年沉浸式特展《NEO DIMENSION》明年 1 月登陸臺北，預售票正式開賣",
-   "source": "VERSE雜誌",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nd19WVi1LbG1IQ0ZpcEVCcGpHLWlMb0E2V1E5amQ5ajVrTFIxbXI0YmhpdlJXQ0xETWNHVldPdUsyRXpVbURKbkJFTVF5cm1fUU9VZ3pkUkkzbmJIdl9rQy1La2lkMVNmVUp6UUs3SVFxZw?oc=5",
+   "date": "2026-12-15",
+   "title": "我是機車少女發片前夕松菸快閃 超近距離演出嗨翻500歌迷",
+   "source": "鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wR1ZQd2xKNTRpcFJoSE5tejNYVE1ILVp3Nlg0TFFYNUFlMTVJYTFJSkIwcFN4eU5kMEVXWTQ1eGVNU2ROOFpkYXFRTWhPdXRkSlNEdnhDTG5RS09JdTNIYUVEXzg?oc=5",
    "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "NEO DIMENSION",
+   "event": "我是機車少女發片前夕松菸快閃 超近距離演出嗨翻500歌迷",
    "organizer": "",
-   "event_type": "展覽・市集"
+   "event_type": "演出・演唱會"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "年末相聚提案！獨家大餐組合、松菸誠品電影院「耶誕特別放映」場次，收藏冬季暖心時光",
+   "source": "迷誠品",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52SnFpU1RoWExLZm5qY3lRQkE3YWlqV3VzWnNQaFFURDB1SVcyc3R5R3c2Mkw2enZUNzZlRERDWVhtZ05wUF9DTnNWWlBaejVLQlJv?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "耶誕特別放映",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "木村拓哉2026台北演唱會攻略：11月連唱2天！票價、入場規定與北流交通一次看",
+   "source": "maygoddejia.com.tw",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3SHRzZU1UeXFRSElpai13M0xPTEtyMTg1RHpwYTlXNnBTNlRnZG1aT0hPanp3cmVNcmx6bGgxVlpoekJMTnhaZjFlSQ?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "木村拓哉2026台北演唱會攻略",
+   "organizer": "",
+   "event_type": "演出・演唱會"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "北藝中心 2027年 1-3月節目行事曆與異動公告",
+   "source": "● 臺北表演藝術中心●",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Zcm1xUXg0SjJKZThUdzNUSjRCa0xuSkFQNXFodXViTW5EQ1JEQl9MVDViRlY2VF96NnFKNThzX3hBbjhyNElv?oc=5",
+   "venue": "臺北表演藝術中心",
+   "tier": "主要",
+   "district": "士林區",
+   "event": "北藝中心 2027年 1-3月節目行事曆與異動公告",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "「第6屆聖誕老人功能錦標賽」13日在台北世貿一館舉行，91歲的陳月美不畏雙膝置換人工關節、雙手腕動刀的手術限制，接續硬舉50公斤、推20公斤雪橇、提12公斤壺鈴並完成3公里風扇車，成為本屆最高齡完賽者。\n\n陳月美在丈夫去年離世後開始接觸重訓，如今每週固定上兩堂教練課。本屆賽事吸引133名60歲以上長者參賽，帶動更多銀髮族投入規律運動。",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMisgdBVV95cUxQS2NOM3Bhbm5ObUlYVEFtNkFLMlpSMm5NOF9fZlZNME5qSk44ZzVXb20wNDlmN1pxcmdCSWpCeTZIbXhFMzhQeWhSeXUzd3diSXRkcER6aFZ3U3NjbzBKV0Q2aTJUcVE1TG15eHZqTDBEWEpTS3FPbm94Ymp6VVpnSURrWE11NEMxSlUxWXl6R2laUlhySDRMZVNrdnF3Y2RwN1c3YVF3VUkxejNvQVdmbWNpbEJ5SXpOeFMyOW9Kc2xSemYwcmZXeUp4TjNvVG5oRW1nZEFrVTQ0VEtjMVRRQXFJZXFhN2t1a3J1ZjZ1TEZtT3loTUZ5RlR1OHdzVjNEaG5jMFJ5SlJFRGlETDFnbjhLTzJnanFSbEFSVmhleWpGVDFNTk9BUjZqaVRoNTU0d2pDQ1ZLMTk1X2V3RWpiQU5XZ1FreG11eVg3Qk1DMElaTmdRelU3VlZKSGhPQ21qVGpDbVBFQkRUM0xkRWJHczlFaE9OQWVaTEYtWjA2ZnIzNnB4VS1kemtJbFQ0a3BEd3A2cVdaR1BvSHdEc09LVWk3SmJINjV4dVQyQnZjbzBRa20zcV9IUTc2OVZlUEM2VkNsRS14ZTBrMmNLNHRnLWdDRVFxZW9ITWQ0QnNzc1liTV9RODBEZkhBM0JlcTBZaEE1dllEQlMxRjJ1UWpTNFVha3dWeGpwaGc4b2FFd0tWYUg5OTh1YUZJVWVadmZ2VEo2dWc1dm0wZ01iRzcyRnBxb1ZNdmwyLXVoV1NkbVdNLUNqT251cERyWUhWREN6d1VGTDA4YXpFRUlxVktwS0JJNUJMclFlNVh6RzBVTndDVkxIbW5sVWlheFNGOURhQ1F3TnRONlp0YXBveEdvRW5feWp4REN2RVBYQ1FZLTNFd1dkbnpHXzdrTVQzVjJWOVNKMkpqWWxPVi04b1FORGtqZnBNdDhoLXBPd1puTDViN216bl9tR3h4ME9BblgzTDU0NFdOTFlvWWVtYkl3MFBwaTFuY3BaTHpjRDhNOUo4Q09GVnhycVpBSy1kdEF4VGlxTmVmU2l6UzZMTGlYTGpwM1hMcHJSQ0pKX0N6ZEtHMWZPVXUwSjRkdjZPZjIySDNFWmlZQ2FvaC1reDAzb0N4cGVIYUdfbVVnWWJwanNVTTNCM203OGtwTzBabmVxWXZmWW1xU1VQOE5iTllucHNNdHlrSzQ5cE1ZbnVORmMwZGlCb0NCM3VLV1N1b0NZNjZrVnVoZEc3clhCa1k3amZB?oc=5",
+   "venue": "台北世貿一館",
+   "tier": "其他",
+   "district": "信義區",
+   "event": "第6屆聖誕老人功能錦標賽",
+   "organizer": "",
+   "event_type": "運動賽事"
   },
   {
    "date": "2026-12-14",
@@ -36,18 +84,6 @@
    "event": "2027台北國際電玩展攻略",
    "organizer": "",
    "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "女直播主松菸拍街景又被當共諜！沈伯洋舉餐廳直播為例：有警戒心是好事，別冤枉無辜！",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPQ2JaZEtuWk5OOW9JYy1SWmZicTR2NDlHQWN1Tm9MeXRrOGV0TFJ3X19fSnVNbC14RERnRWhzNFVBUUFMeHRkTkRaTFcwdUZ6UzEwVGdhZWF1Z2tzQjVJbWN6eHpsWGRhU1N0aUdNZVI2SjRMUkJZVjUyLTBXaXFhdW9scmdraFQ2VHIySlNmbFJ5NGl0c3dfRDBXbDhYWjFxRFJaRnlqZEIxc2FFWmJ1RDVRbWVqcTdaUHFMcEZJUGVjUzRfN0dQU2dBOVRWSVR0WXVWblV6VmQ1VXZMZ3NFaVlOMUwzNE1SZHh6cG1LZExmaGxoSkFaQlJ5NXpMTWxhd0NwS0wtRTVWdnQ4M0dOaUdCVEgxdXdSNU0zLUJJV0kwXzVZTkVQR0duWGQ4YzZJakZneXNLRWNGQU1wQ1N5N1pPSVA5RTVGRW8yaF8tR1JIcnhKWEEteXg2TWQ1U1UzdzlreEVZMXFJZWUyYnV5enlzRUtRMXNnNkFrRDFpWm14ajVnN1Z5MWNISFZ5OGhxN1pyUm5DeDhRUE12QjJjYk0tZFI2VkdnaURqWXEyQlRCdGZZQ1I3QmN1UXpKa0V4cFM1cGZJSlV1NC1fNXZQakp6Z1lkdG4tQ0tqQjc0dTlRZHk3N2E5ZUoybGpGQk90Wm1WQWJuWDdkOGNZRTUzY2FYdHp3eDA?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "女直播主松菸拍街景又被當共諜",
-   "organizer": "",
-   "event_type": "活動"
   },
   {
    "date": "2026-12-14",
@@ -86,18 +122,6 @@
    "event_type": "活動"
   },
   {
-   "date": "2026-12-13",
-   "title": "「新的開始歡迎回家」 連鎖量販店周末北藝中心舉辦生活節",
-   "source": "民視新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XQkZjUG5VZDFzZnVHeVE0d0xhT1M0WnpiWkJBM1VpRXFLZDU4Z0dQV0lILTQ5R3hnajBlNGFTdnUzM09WVTAtcEZlVjRRNlNUbko2eUd3aEVRWXpleERxaA?oc=5",
-   "venue": "臺北表演藝術中心",
-   "tier": "主要",
-   "district": "士林區",
-   "event": "新的開始歡迎回家",
-   "organizer": "連鎖量販店周末北藝中心",
-   "event_type": "活動"
-  },
-  {
    "date": "2026-12-12",
    "title": "鏡頭：台北晶華酒店 雙城論壇主辦論壇地點",
    "source": "中國評論新聞",
@@ -108,30 +132,6 @@
    "event": "台北晶華酒店 雙城論壇主辦論壇地點",
    "organizer": "雙城論壇",
    "event_type": "會議"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "鏡頭：圓山大飯店 雙城論壇歡迎宴主辦地點",
-   "source": "中國評論新聞",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnNvcFpucHZsX0p5SlRoMzBBd0VSNzdhVXpOMDFacENFVnJUWE1iSGQ5RjluNlZrUWtHZHhKaGdfZXdyLVhHVTUwQzJjNU9wd2NzbGJyOWdoMVJlMzJkNkRINXNRNE9WRV9NYWh4cWxKMXpRM0hRdzlxRHYyWm5jelVyekZNMjQ?oc=5",
-   "venue": "圓山大飯店",
-   "tier": "其他",
-   "district": "中山區",
-   "event": "圓山大飯店 雙城論壇歡迎宴主辦地點",
-   "organizer": "雙城論壇歡迎宴",
-   "event_type": "會議"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Diana Cheng Jewelry 鄭富糧以寶石演繹設計美學圓山花博爭艷館盛大展出- 商情",
-   "source": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZbXB1bkZ5THpUZjNEYV80VHZpdjlSdTIzNFFGUTNhLW9oS3l1Q1RrdTB0YmJEMVdMVG05ck40RUhjb0h0S2JuTEl4WVVfbGdESTRHUl9JZER5S0k4SWtZ?oc=5",
-   "venue": "花博公園爭艷館",
-   "tier": "其他",
-   "district": "中山區",
-   "event": "Diana Cheng Jewelry 鄭富糧以寶石演繹",
-   "organizer": "",
-   "event_type": "展覽・市集"
   }
  ],
  "luxury": [
@@ -248,6 +248,14 @@
  ],
  "moves": [
   {
+   "date": "2026-12-15",
+   "title": "冰島票房冠軍《未熄之火》全台唯一特映！前東南亞戲院熄燈前迎最後放映",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOVnoyMkxmaVAzNXBBVDBGTUU3ak4xTzQ1NjdIUFhRdnpVQl9WUWRiR0x6U2F3X2FTR2tBMFNvWXVJUVEzbFc5RlFHVG9tdnB5eGJFUkNLWm5Xdm5GQzFKUWZIbUo1akZ1bEhIWERvbWpYcUVXR3BScFpPZ0h0RFpTT3g1SVd3YUZRXzYxY3Zka3ZzTl81NzBTYkltZ0tJcDh3Y1hfN2ZWeFU3LXhUdGJPZXZFUW5zSG1XSmNueENpNGRYVDRMRVV0amNuSmdEUUV2WnhZUFYxaXFBanJoSkNCQ19Pa2d1VjEzeUs2WDFzNjI5TFVxV0N0bkdzRGVxMVg2Q090VzB2ZzVrOFVYUFJxRllmVW9CTmh1SW9YeWs0THVkWnotNDRfSTdkaWc5eDNKSXZWZHNBVWcwdDNjNlNtanRHa1JGVjhJOUttVldTcXIyVUZiS1BKcEh6WkgzZld5UUZBRGlQVmtXZUlmdHNHVVcwbWRZMk12Vk9MUkNaZEV1VkJHRXB3ZWprX3lQY3c?oc=5",
+   "venue": "東南亞戲院",
+   "kind": "熄燈・停業"
+  },
+  {
    "date": "2026-12-12",
    "title": "商機滾燙！臺北大巨蛋五大拼圖到位 啟用至今創造445億元經濟效益",
    "source": "UDN",
@@ -284,14 +292,6 @@
    "title": "大巨蛋園區全開幕 蔣萬安：世界的大巨蛋、臺北的驕傲",
    "source": "崛起新傳媒",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zY3JEd2pKOWhMN21KZU1INWpMWlk4cm5Yb0c5QUd4aW1PUEVSeWd3VWR4SzFJNDhpU3lyYXhuOTU0b2xlYVlpUy1PNzlWSDc5TGV3TQ?oc=5",
-   "venue": "台北大巨蛋",
-   "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "大巨蛋全區開幕！棒球賽平均2萬人入場",
-   "source": "鏡週刊Mirror Media",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rNDhnb3ktWUE4NGRHQXN6RnNONVVCSWtWRTZEQmdGWlFKZ0VDalNrZ042S3YtaWFHZGgzSGtKemk5ZC1oc1pQVlNEbk1WZE4xOFBKSzZHWUwzLUNN?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
   }
@@ -345,11 +345,11 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 105
+   "count": 107
   },
   {
    "venue": "台北大巨蛋",
-   "count": 63
+   "count": 65
   },
   {
    "venue": "台北國際會議中心",
@@ -357,15 +357,15 @@
   },
   {
    "venue": "台北流行音樂中心",
-   "count": 25
+   "count": 26
   },
   {
    "venue": "台北101",
-   "count": 24
+   "count": 25
   },
   {
    "venue": "南港展覽館",
-   "count": 22
+   "count": 20
   }
  ],
  "similar": {
