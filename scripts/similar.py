@@ -11,6 +11,7 @@ import venues as V
 
 CONF = json.loads((Path(__file__).with_name("similar.json")).read_text(encoding="utf-8"))
 RULE = CONF["條件"]
+BLOCK = [w for w in CONF.get("不列出的新聞", {}).get("連結包含這些字就不列", []) if w]
 FACTS = {k: v for k, v in CONF.get("場地資料", {}).items() if not k.startswith("_")}
 
 # 「場地本身」開幕／翻新的字；中間夾了這些字就是場地裡的東西（餐廳、專櫃、展覽、活動）開幕，不算
@@ -86,6 +87,8 @@ def build(items, now):
     picked = {}
     for n in items:
         if n["ts"] < since or n["venue_type"] not in RULE["算類似的場地類型"] or n["city"] not in cities:
+            continue
+        if any(w in n["link"] for w in BLOCK):                # 使用者指定不列（連結打不開）
             continue
         venue, fact = n["venues"][0], FACTS.get(n["venues"][0], {})
         if fact.get("LED") is False or (fact.get("人數") or RULE["最少人數"]) < RULE["最少人數"]:

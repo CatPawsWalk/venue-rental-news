@@ -58556,7 +58556,7 @@
   "promoted_from_excluded": 0
  },
  "last_reclassify": {
-  "time": "2026-12-05 19:20",
+  "time": "2026-12-16 11:26",
   "mode": "reclassify",
   "queries": 59,
   "failed_queries": 0,
@@ -58564,7 +58564,7 @@
   "added": 0,
   "excluded": 0,
   "too_old": 0,
-  "removed_by_rules": 2,
+  "removed_by_rules": 0,
   "promoted_from_excluded": 0
  }
 }
