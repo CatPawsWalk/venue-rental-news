@@ -9,6 +9,10 @@ permissions:
   contents: write
   issues: write
 
+# 跟 apply-review 共用，兩邊不會同時提交
+concurrency:
+  group: news-data
+
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -17,15 +21,36 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # 先讀回人工勾選的結果（apply-review 漏跑時這裡補上）
+      - name: Read review ticks
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh label create review --description "每日新聞人工判斷" --color FBCA04 --force
+          gh issue list --label review --state all --limit 200 --json body,author > "$RUNNER_TEMP/issues.json"
+          python scripts/review.py --apply "$RUNNER_TEMP/issues.json"
+
       - id: fetch
         run: python scripts/fetch_news.py
         env:
           NEW_VENUE_REPORT: ${{ runner.temp }}/new_venues.md
+      # 新的開幕／翻新消息開一張勾選清單（沒有新的就不開）
+      - id: review
+        run: python scripts/review.py --issue "$RUNNER_TEMP/review.md"
+      - name: Open the review checklist
+        if: steps.review.outputs.items != '' && steps.review.outputs.items != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh issue create --label review --title "新聞人工判斷 $(TZ=Asia/Taipei date +%F)（${{ steps.review.outputs.items }} 件）" --body-file "$RUNNER_TEMP/review.md"
+
       - name: Commit if changed
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git add docs/news.json docs/excluded.json docs/hub.json
+          git add docs/news.json docs/excluded.json docs/hub.json docs/review.json
           git diff --cached --quiet || git commit -m "update news"
           git push
       # 這次有抓到「可能是新的出租場地」的新聞，就開一個提醒 Issue（GitHub 會寄信通知 repo 的關注者）。

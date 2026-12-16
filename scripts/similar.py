@@ -76,16 +76,17 @@ def _capacity(n):
     return best
 
 
-def build(items, now):
-    """items：已合併相似報導、由新到舊排序的新聞。回傳 hub.json 的 similar 區段。"""
+def build(items, now, candidates=None):
+    """items：已合併相似報導、由新到舊排序的全部新聞（用來判斷是不是老場地）。candidates：可以列出的新聞（不給就用 items）。
+    回傳 hub.json 的 similar 區段。"""
     days, cities = RULE["看幾天內的新聞"], RULE["主要縣市"] + RULE["也列出但排在後面的縣市"]
     since = (now - timedelta(days=days)).timestamp() * 1000
     hosted = {}                                       # 每個場地「一般活動」新聞的時間（表示場地早就在營運）
     for n in items:
-        if n.get("events") == ["活動舉辦"]:
+        if n.get("events") == ["活動舉辦"] and not n.get("dup_of"):
             hosted.setdefault(n["venues"][0], []).append(n["ts"])
     picked = {}
-    for n in items:
+    for n in (items if candidates is None else candidates):
         if n["ts"] < since or n["venue_type"] not in RULE["算類似的場地類型"] or n["city"] not in cities:
             continue
         if any(w in n["link"] for w in BLOCK):                # 使用者指定不列（連結打不開）

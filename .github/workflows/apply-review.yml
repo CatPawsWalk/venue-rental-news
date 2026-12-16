@@ -1,0 +1,41 @@
+name: apply-review
+
+# 有人在「新聞人工判斷」清單打勾或取消打勾時，重新整理資料。
+# 只有 repo 協作者能改 workflow 開的 Issue 內容；review.py 也只認 github-actions 開的 Issue。
+on:
+  issues:
+    types: [edited]
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency:
+  group: news-data
+
+jobs:
+  apply:
+    if: contains(github.event.issue.labels.*.name, 'review') && github.event.issue.user.login == 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read ticks and rebuild
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh issue list --label review --state all --limit 200 --json body,author > "$RUNNER_TEMP/issues.json"
+          python scripts/review.py --apply "$RUNNER_TEMP/issues.json"
+          python scripts/fetch_news.py --reclassify
+      - name: Commit if changed
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git add docs/news.json docs/excluded.json docs/hub.json docs/review.json
+          git diff --cached --quiet || git commit -m "apply review"
+          git push

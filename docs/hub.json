@@ -1,6 +1,6 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-16T18:26:57+08:00",
+ "generated_at": "2026-12-16T20:45:49+08:00",
  "updated": "2026-12-16 18:26",
  "window_days": 30,
  "counts": {
@@ -9,7 +9,7 @@
   "competitor": 271,
   "luxury": 20,
   "moves": 32,
-  "new_venues": 4,
+  "new_venues": 3,
   "new_venues_7d": 1
  },
  "competitor": [
@@ -248,14 +248,6 @@
  ],
  "moves": [
   {
-   "date": "2026-12-15",
-   "title": "冰島票房冠軍《未熄之火》全台唯一特映！前東南亞戲院熄燈前迎最後放映",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOVnoyMkxmaVAzNXBBVDBGTUU3ak4xTzQ1NjdIUFhRdnpVQl9WUWRiR0x6U2F3X2FTR2tBMFNvWXVJUVEzbFc5RlFHVG9tdnB5eGJFUkNLWm5Xdm5GQzFKUWZIbUo1akZ1bEhIWERvbWpYcUVXR3BScFpPZ0h0RFpTT3g1SVd3YUZRXzYxY3Zka3ZzTl81NzBTYkltZ0tJcDh3Y1hfN2ZWeFU3LXhUdGJPZXZFUW5zSG1XSmNueENpNGRYVDRMRVV0amNuSmdEUUV2WnhZUFYxaXFBanJoSkNCQ19Pa2d1VjEzeUs2WDFzNjI5TFVxV0N0bkdzRGVxMVg2Q090VzB2ZzVrOFVYUFJxRllmVW9CTmh1SW9YeWs0THVkWnotNDRfSTdkaWc5eDNKSXZWZHNBVWcwdDNjNlNtanRHa1JGVjhJOUttVldTcXIyVUZiS1BKcEh6WkgzZld5UUZBRGlQVmtXZUlmdHNHVVcwbWRZMk12Vk9MUkNaZEV1VkJHRXB3ZWprX3lQY3c?oc=5",
-   "venue": "東南亞戲院",
-   "kind": "熄燈・停業"
-  },
-  {
    "date": "2026-12-12",
    "title": "商機滾燙！臺北大巨蛋五大拼圖到位 啟用至今創造445億元經濟效益",
    "source": "UDN",
@@ -265,35 +257,43 @@
   },
   {
    "date": "2026-12-11",
-   "title": "臺北大巨蛋全園區開幕！五大主體齊聚「聚光」 蔣萬安市長與遠雄巨蛋公司共同見證新里程碑- 社會新聞",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeERWTDJoY2FpdWd6am0zT0dzWkh6a1NzMC00QlgyLUQ0WDJMaHlkNGZabUc3MVlXOTJITlU1b2ZSZ1R3OFJwQlRqMkN1WmpyN3hPeHJ6bnVqc0ptTk1HNVB1NmZhNkZRclExVTJkWUhyRnVHeXRwVlpjNEJ4X05uZXRwdGk4cnJnVVow?oc=5",
+   "title": "大巨蛋全區開幕！棒球賽平均2萬人入場",
+   "source": "鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rNDhnb3ktWUE4NGRHQXN6RnNONVVCSWtWRTZEQmdGWlFKZ0VDalNrZ042S3YtaWFHZGgzSGtKemk5ZC1oc1pQVlNEbk1WZE4xOFBKSzZHWUwzLUNN?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
   },
   {
    "date": "2026-12-11",
-   "title": "台北大巨蛋12月11日全園區正式開幕 蔣萬安出席記者會",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNUHJKWkZGRVNkc3hMVWRneU11eWJRWXdxS29pNlR6SjdhOWNVbzRLMEhTM3NYanlCY3hyUHB0cWI1bjVBSHFPeHVsd2k3UlNENnVpM0syX0M1LXludDRfbFVtMlhaSXBXS0dIRTRPclJlNjNtOHVyLWNvZmUtdkxOemNGTmR5UFpuMHFkUmF3UDJTM3JkSVZhbVlRR0NSeXdzMDAwYnBxOTRIckpCdERzUDV2Yng1MGFZaWpQWkhteUh4TWo4V3FoRWMydnZpcm1WaDhBUWFKdWFiR1ZOOVBuSTFUWWgzLVN3b05fdzJXV0RYYzZZbjNWXzF2RHRFdmNKVDBtTHZmZDVPWURXWl9tSzNfV3ZOU3FTZmVDNDVPZ3pJY0ZqRzhBWTBkaDB2TXZUcE1ISy1lcTlmUTc2MW1iVjhLSF9YQlVQYk96QUxjWXQ1NWNfR3c?oc=5",
+   "title": "大巨蛋五大主體到位今啟用、週末迎Stray Kids演唱會 北捷機動調整班次",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKWmFFZC1ydTJ4dHcyb3BsQ2h1UUdyc1k4WVNJTTJma3F6QnhDMl84VzNsT2ppRjZfNHVnUXJFb1NIVV8zTUF1bkZNeEhiWElyeENvLU5qTlMxN05UcUZXYjluNUjSAWpBVV95cUxPTHQ0WEgtZFBsQlptUm5HM1hFdWpXZmtiNmstUjJkeVVCeXM2TlpnRWlTVjVpM0pMckpzTVpSLVZOMFo5cXVfV1lVUl8wU1JKcGFUWnhVWVhfX1Z0N1BsSHR0VzRwOXo1WGtR?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
   },
   {
    "date": "2026-12-11",
-   "title": "臺北大巨蛋全園區正式開幕 促進660萬人次入場",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQUDZLUVhkWjRuRTN0OFpBT1Ffby1SVDNjOG5uY3ZFWU9wbXFMRWdhSGFHQ2tsRk5VMVlwU1d5OF9Ha19ZTkRHLW1HV0hUaUFXWUh2U0prUnNCQ29lRjlZejJtd25tS1lFUHlORUVQWUh2ak8wQ3ZMYURObmtBNmtPQ05oQ05PX2lBYXJ2b1p1ZTY4bjdiUzFPZS1RU25obU5Pclo3SXJEd2hmYzUzMTViU1otU2x3eFdxMmlvdjZlQ2kxX0VuM21YNW82RHFGVGFvWGJEaE5aSy1uVGFSWFhJblBjY3pVVXdlV0x5Rm9xUGVEWVNHb2tqbmZzblU5NnVHY2xpWVhiMWhubFhkcFgxRE54amlTa0UwbGlxSVQtb2V3TUE3NWI4a0dQdHdfbVNJ?oc=5",
+   "title": "大巨蛋全區今開幕強碰韓團演唱會 蔣萬安：北捷輸運機動調整",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10RmdLMGpwelhnNTVfd1VVVDZCN0JYeHRXdlpxTklucWRmTnVJcVpUM19iQmFZcTJzZWg4LXdiM0lOQ2VrRmFLTmR5MXpjVmZI0gFWQVVfeXFMUDM5U0YtZWdHTmtObkljb0k2b2JhNHJzVm5wUTg4TG13cl9yczJIc1VMSndTdU5YOFRsTGxYLUU1NUdHbHNaa1FVcDlNRXk5LWI4NW1VN1E?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
   },
   {
-   "date": "2026-12-11",
-   "title": "大巨蛋園區全開幕 蔣萬安：世界的大巨蛋、臺北的驕傲",
-   "source": "崛起新傳媒",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zY3JEd2pKOWhMN21KZU1INWpMWlk4cm5Yb0c5QUd4aW1PUEVSeWd3VWR4SzFJNDhpU3lyYXhuOTU0b2xlYVlpUy1PNzlWSDc5TGV3TQ?oc=5",
-   "venue": "台北大巨蛋",
+   "date": "2026-12-07",
+   "title": "台北凱撒飯店2樓Checkers自助餐，新開幕加送龍蝦| 專欄",
+   "source": "三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rUXA0UnlPYVJRenVVd1hSb1IwN240bUlubFk0ZXpmOVNmaUgzelJFYmxmN3JVUmFfcmljaXRjN3llT051c2c?oc=5",
+   "venue": "凱撒飯店",
    "kind": "新開幕・啟用"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "「東南亞戲院」最後一個月 3系列活動送別",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FZFpJYm5WdnlHX2NUY0ZPWHVFWWtuMERJdE1KQzJvRTJ3alRSWUZUNzRPd2k4ZTQ5MldrR0kxUnhoZ1JZMUlEN1VmMHIyT3RZVlV3NVZB0gFWQVVfeXFMTUVkWkliblZ2eUdfY1RjRk9YdUVZa24wREl0TUpDMm9FMndqVFJZRlQ3NE93aThlNDkyV2tHSTFSeGhnUlkxSUQ3VWYwcjJPdFlWVXc1VkE?oc=5",
+   "venue": "東南亞戲院",
+   "kind": "熄燈・停業"
   }
  ],
  "new_venues": [
@@ -315,17 +315,6 @@
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rUXA0UnlPYVJRenVVd1hSb1IwN240bUlubFk0ZXpmOVNmaUgzelJFYmxmN3JVUmFfcmljaXRjN3llT051c2c?oc=5",
    "venue": "凱撒飯店",
    "district": "台北市",
-   "venue_type": "飯店宴會廳",
-   "reason": "第一次出現的場地（名單外，請確認）",
-   "fresh": false
-  },
-  {
-   "date": "2026-12-01",
-   "title": "2027企業會議專案全新登場 台北士林萬麗酒店打造質感商務交流空間",
-   "source": "今周刊",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3NwSlJpcUxsVUlYclBtWnJkWERpY1B2cW5NR2lJaXh6OVdQYlAteWp1S0IzNmNqMHFXZWEzcXg2MDZEQjQ2Ymp3OTdQczE1UVBpelBkNmpGNHBoOVRsZW5NVDVFeTdSaE9KWjdLSTFiSkUzdnBjYkxHVERtRzNueQ?oc=5",
-   "venue": "士林萬麗酒店",
-   "district": "士林區",
    "venue_type": "飯店宴會廳",
    "reason": "第一次出現的場地（名單外，請確認）",
    "fresh": false

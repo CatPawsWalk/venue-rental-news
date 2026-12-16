@@ -107,6 +107,7 @@
     </select>
     <label><input type="checkbox" id="f_merge" checked> 合併相似報導</label>
     <label><input type="checkbox" id="f_rule"> 只看待確認</label>
+    <label><input type="checkbox" id="f_small"> 包含流量低的媒體</label>
     <button id="clear">清除篩選</button>
   </div>
   <div class="status" id="status"></div>
@@ -145,6 +146,7 @@
       <p><b>場地</b>：先比對內建的大台北場地名單（例如台北國際會議中心、南港展覽館、華山1914、各大飯店宴會廳）；名單沒有的，用「名稱＋場地字尾」規則判斷（例如「○○展演空間」「○○宴會廳」），而且標題要提到台北／新北或行政區。規則判斷的會標示<span class="tag rule">待確認</span>。</p>
       <p><b>地區、類型</b>：名單內的場地用名單資料；規則判斷的從標題地名推測，推不出來就只顯示縣市或空白。</p>
       <p><b>用途、訊息類型、規模・價格、備註</b>：只從標題字詞擷取（例如「尾牙」→尾牙春酒、「熄燈」→熄燈・停業、「10桌」→規模）。標題沒寫就不會有，數字也可能是活動票價而非場租，僅供參考。</p>
+      <p><b>媒體流量與人工判斷</b>：預設只顯示媒體名單上的新聞（可勾「包含流量低的媒體」看全部）；每天的勾選清單裡被勾「不採用」的消息不顯示。媒體流量名單只有部分有排名依據。</p>
       <p><b>合併相似報導</b>：同一場地、3 天內、標題相似的多家媒體報導，只顯示最早一則，其餘收在「另有 N 則」。</p>
     </div>
   </details>
@@ -203,7 +205,10 @@
     var days = +$('f_range').value, since = days ? Date.now() - days * 86400000 : 0;
     var c = $('f_city').value, di = $('f_district').value, t = $('f_type').value, u = $('f_use').value, ev = $('f_event').value;
     var onlyRule = $('f_rule').checked;
+    var small = $('f_small').checked;
     return all.filter(function (n) {
+      if (n.rejected) return false;                 // 人工判斷勾了「不採用」
+      if (!small && n.low_media) return false;      // 不在媒體流量名單上
       if (since && n.ts < since) return false;
       if (c && n.city !== c) return false;
       if (di && n.district !== di) return false;
@@ -251,7 +256,7 @@
 
   // 新場地提醒：不受篩選影響，永遠看全部資料。近 7 天有就用醒目的橘框，否則只列近 30 天的摘要
   function renderAlert() {
-    var now = Date.now(), seen = {}, rows = all.filter(function (n) { return n.new_venue && !n.dup_of && n.ts >= now - 30 * 86400000; })
+    var now = Date.now(), seen = {}, rows = all.filter(function (n) { return n.new_venue && !n.dup_of && !n.rejected && !n.low_media && n.ts >= now - 30 * 86400000; })
       .sort(function (a, b) { return b.ts - a.ts; })
       .filter(function (n) { var k = n.venues[0]; if (seen[k]) return false; seen[k] = 1; return true; });
     var fresh = rows.filter(function (n) { return n.ts >= now - 7 * 86400000; });
@@ -428,9 +433,9 @@
       render();
     }
   });
-  ['q'].concat(FILTERS, ['f_range', 'f_merge', 'f_rule']).forEach(function (id) { $(id).addEventListener('input', render); });
+  ['q'].concat(FILTERS, ['f_range', 'f_merge', 'f_rule', 'f_small']).forEach(function (id) { $(id).addEventListener('input', render); });
   $('clear').addEventListener('click', function () {
-    $('q').value = ''; FILTERS.forEach(function (id) { $(id).value = ''; }); $('f_range').value = '0'; $('f_rule').checked = false; render();
+    $('q').value = ''; FILTERS.forEach(function (id) { $(id).value = ''; }); $('f_range').value = '0'; $('f_rule').checked = false; $('f_small').checked = false; render();
   });
   $('excl').addEventListener('toggle', function () { if (this.open && !$('exclRows').innerHTML) loadExcluded(); });
   var hv = { '#comp': 'comp', '#lux': 'lux', '#new': 'new' }[location.hash];

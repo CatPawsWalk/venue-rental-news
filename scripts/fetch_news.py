@@ -23,6 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import venues as V  # noqa: E402
+import review  # noqa: E402
 import similar  # noqa: E402
 
 QUERIES = [
@@ -449,6 +450,7 @@ HUB_LIST = 10
 
 def build_hub(data, now):
     """營運儀表板用的精簡摘要。欄位固定（schema venue-news-hub/1），只有公開新聞的標題與連結，沒有個資。"""
+    state = review.load_state()
     items = [n for n in data["news"] if not n.get("dup_of")]   # 合併相似報導
     items.sort(key=lambda n: n["ts"], reverse=True)
     since = (now - timedelta(days=HUB_WINDOW_DAYS)).timestamp() * 1000
@@ -476,11 +478,11 @@ def build_hub(data, now):
             capped.append(n)
     comp = capped
     lux = distinct([n for n in items if "luxury" in n.get("sections", [])][:60], same_brand=True)
-    moves = [n for n in items if set(n["events"]) & set(MOVE_EVENTS)]
+    moves = [n for n in items if set(n["events"]) & set(MOVE_EVENTS) and review.shown(n, state)]
     # 新場地提醒：近 30 天，同一個場地只列最新一則；7 天內的標 fresh（儀表板會特別提醒）
     seen_nv, newv = set(), []
     for n in recent:
-        if n.get("new_venue") and n["venues"][0] not in seen_nv:
+        if n.get("new_venue") and n["venues"][0] not in seen_nv and review.shown(n, state):
             seen_nv.add(n["venues"][0])
             newv.append(n)
     fresh_since = (now - timedelta(days=7)).timestamp() * 1000
@@ -512,7 +514,7 @@ def build_hub(data, now):
         "new_venues": [dict(base(n), venue=n["venues"][0], district=place(n), venue_type=n["venue_type"],
                             reason=n["new_venue"], fresh=n["ts"] >= fresh_since) for n in newv[:8]],
         "top_venues": [{"venue": k, "count": v} for k, v in sorted(venue_count.items(), key=lambda kv: -kv[1])[:6]],
-        "similar": similar.build(items, now),   # 跟我們類似的場地：新開幕、即將開幕、翻新（條件在 similar.json）
+        "similar": similar.build(items, now, review.listed_reports(data["news"], state)),   # 只列名單上媒體、沒被勾掉的新聞； 跟我們類似的場地：新開幕、即將開幕、翻新（條件在 similar.json）
     }
 
 
@@ -649,7 +651,13 @@ def main(argv):
     mark_duplicates(data["news"])
     mark_first_seen(data["news"])
     data["news"].sort(key=lambda n: n["ts"], reverse=True)
-    run_alerts = [n for n in data["news"] if n["id"] >= first_new_id and n.get("new_venue") and not n.get("dup_of")]
+    state = review.load_state()
+    for n in data["news"]:                                    # 網頁用：小媒體預設隱藏、人工勾掉的不顯示
+        n["low_media"] = review.rank(n["source"]) is None
+        n["rejected"] = bool(n.get("new_venue") or set(n["events"]) & set(review.WATCH)) \
+            and review.is_rejected(n, state)
+    run_alerts = [n for n in data["news"] if n["id"] >= first_new_id and n.get("new_venue") and not n.get("dup_of")
+                  and review.shown(n, state)]
     report_alerts(run_alerts)
     now = datetime.now(TZ).strftime("%Y-%m-%d %H:%M")
     if not reclassify_only:
