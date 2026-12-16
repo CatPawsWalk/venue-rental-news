@@ -1,6 +1,211 @@
 {
- "updated": "2026-12-16 01:16",
+ "updated": "2026-12-16 18:26",
  "news": [
+  {
+   "ts": 1797393000000,
+   "time": "2026-12-16 11:50",
+   "title": "北流《潮台北TMEX ＆ JAM JAM ASIA》獲2026 Taiwan Design BEST100肯定",
+   "source": "工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwbE9XRjhXNzl4M3dBNDVqcmxNMXVPdk9WaFZLVTNqRE1ZU2E2VE5TQUhZWFBfaVZJN0RTVXFOc0pUZERudWl2MUF1TlRNVjFXNVJsRnpmZUlnQXh0ZEhB?oc=5",
+   "query": "台北 展演空間",
+   "group": "venue",
+   "id": 1452,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北流行音樂中心",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "潮台北TMEX ＆ JAM JAM ASIA",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "台北流行音樂中心"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "南港區",
+   "venue_type": "展演空間",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null
+  },
+  {
+   "ts": 1797387780000,
+   "time": "2026-12-16 10:23",
+   "title": "唐治平現身南港展覽館！消瘦到像竹竿…低聲自言自語 女友護愛舉動全被拍",
+   "source": "緯來新聞網",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNXAyXzNmSGJoUUtEVEc3dTR1OUNEZC13NjJIODM1M29FUDhsdU42ZVNTM3dzSjFRNFlwalFYd19FV19acmhlUVo3Z0ZiazFMUWVXaXF5bkFJZlRxYU9fdFRxNk9KQVNWMHN1WjNJR1RtU2I1Y2lwb3FHNEFVVEJlNlZvYVZrdw?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "id": 1451,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "南港展覽館",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "唐治平現身南港展覽館",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "南港展覽館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "南港區",
+   "venue_type": "展覽館",
+   "uses": [
+    "展覽・市集"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null
+  },
+  {
+   "ts": 1797387137000,
+   "time": "2026-12-16 10:12",
+   "title": "世界級名椅齊聚新北市藝文中心 「懷德居」創校20周年特展",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JeklmTFNFbkFHNDBOa0IzSHZ1VUY1b1J6LUVfdldFbGFVOGxNRlNVQjI2eWpxLWVXNzRQRWRYS0lZb2UxYUVjcFBwSXN1UWQ5NXZhNzNn0gFWQVVfeXFMTkl6SWZMU0VuQUc0ME5rQjNIdnVVRjVvUnotRV92V0VsYVU4bE1GU1VCMjZ5anEtZVc3NFBFZFhLSVlvZTFhRWNwUHBJc3VRZDk1dmE3M2c?oc=5",
+   "query": "(\"三創生活園區\" OR \"台北國際藝術村\" OR \"空總臺灣當代文化實驗場\" OR \"板橋435藝文特區\" OR \"新北市藝文中心\" OR \"南港展覽館\")",
+   "group": "competitor",
+   "id": 1450,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "新北市藝文中心",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "懷德居",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "新北市藝文中心"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "新北市",
+   "district": "板橋區",
+   "venue_type": "劇場／表演廳",
+   "uses": [
+    "展覽・市集"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null
+  },
+  {
+   "ts": 1797353365000,
+   "time": "2026-12-16 00:49",
+   "title": "台北博物館免費日2026～2027｜故宮5天、北美館週六夜、當代親子日，7館票價優惠一次整理",
+   "source": "moonvoke.com",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1ekx2dXdMRkFERHBaRmFzTnBFdEhZREkzRW43dXc1cUN2WDJYdVV0Q252bmVsWmFGcnBYOVRmTTZMNzM2UjRrSmN3ODM5TnNrdGhKd1lLd1Z2NGxQUTlPV3RkM2Z0UmlGelIyTTByVzl0LWM?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "id": 1449,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "台北博物館免費日2026～2027",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "臺北市立美術館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "中山區",
+   "venue_type": "美術館／博物館",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null
+  },
+  {
+   "ts": 1797347400000,
+   "time": "2026-12-15 23:10",
+   "title": "討論牆 | 我是機車少女發片前夕松菸快閃 超近距離演出嗨翻500歌迷",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBBVVJpWF85UDdaUjQ4MDhYajFUV2lmN1BhdFFDTzNlNy1GZDYxQ1ZlVGxiLW1rT1Y3REFCLV9UMlVnNjVxdU9fNF92QVU4WHdtNXQ0ZWtaYWJZX3NUcWRBTEpjX2Y?oc=5",
+   "query": "(\"大安福華會館\" OR \"福華文教會館\" OR \"華南銀行國際會議中心\" OR \"松山文創園區\" OR \"松菸\" OR \"松山菸廠\")",
+   "group": "competitor",
+   "id": 1448,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "討論牆 ",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1440
+  },
   {
    "ts": 1797345600000,
    "time": "2026-12-15 22:40",
@@ -127,6 +332,48 @@
    "note": "",
    "new_venue": "",
    "dup_of": null
+  },
+  {
+   "ts": 1797330600000,
+   "time": "2026-12-15 18:30",
+   "title": "NIJISANJI EN 元旦快閃店進駐松菸！七位 Liver 居家造型周邊、海外限定商品與會場遊戲登場",
+   "source": "SouNova 少女星",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMkdfbFA2bENLODllZGkzcTdGakVObU5lRjJQZTA5bEd0UlZKa24yVTJ2SkhLaWpEMFlfTHFnclBMaVpkUVhmZjBidzltckhxRGhxWTdhNUhjSUxJXzlBUW9kcnFMSlNSWUlqX0tCVDMxcEsyS0ZxYllFQ29TYlUyMEI5MU00bGs?oc=5",
+   "query": "台北 文創園區 場地",
+   "group": "venue",
+   "id": 1447,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "NIJISANJI EN 元旦快閃店進駐松菸",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1437
   },
   {
    "ts": 1797328930000,
@@ -959,7 +1206,7 @@
    "dates": [],
    "note": "",
    "new_venue": "",
-   "dup_of": null
+   "dup_of": 1445
   },
   {
    "ts": 1797161558000,
@@ -1321,6 +1568,45 @@
    "uses": [
     "演出・演唱會"
    ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null
+  },
+  {
+   "ts": 1797085560000,
+   "time": "2026-12-12 22:26",
+   "title": "直擊／大巨蛋安可出動2台花車！Stray Kids唱不夠集體「倒讚JYP」 他踩壞1副墨鏡慌張求饒…3.6萬人笑歪",
+   "source": "鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vQm9QRVE0NVp5UkZpMXJJdXMwOXJkYjVsRndZT2YwS0lLWFQyTmtQWnMwcGhINElPZmplbThmYXRzOXhGWUZDY1J3RHdKZHZGQl9v?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "id": 1446,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "倒讚JYP",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "台北大巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "uses": [],
    "events": [
     "活動舉辦"
    ],
@@ -2898,6 +3184,45 @@
    "uses": [
     "展覽・市集"
    ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null
+  },
+  {
+   "ts": 1796976000000,
+   "time": "2026-12-11 16:00",
+   "title": "Off-White™ 全新旗艦店進駐台北微風南山！竟融入台灣夜市文化！",
+   "source": "COOL-STYLE 潮流生活網",
+   "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxPRnl2aTI2NnRzYTdSNW5mNDc2QW1FZllHZkFaMGFXaGJVOVNacGJBeG5vVU9LVlhnVklCbDBiZXE5SGt4b0pkUFRDSTZaXzdHQURZcTl0MDFua3puV1hyUW1fbHZUMzBSR3BoUzh1d0ZnQk9hcTB4cjNSSTRtQkNlR0JwZlV0WWppRDNGUHh0NkZOeGpZSHRkcGw5Q3ZfTTMwUUk0aFVYZzhJck5TRzdiMFJiYXZkREpJQ0E2OU1mS0FiaXlDRlh3NmZNM0hNV3pDRXRfWS1ndFgySXJfaUVXcVdwLWkwSlZXOGNCTUw3Mk95ZHhYMWJobmJ3aWJyWkZqY1NOQnNLWU1DRWNtWEhNZkpwd3NGZDloS0VTYU03QXhPdGdwa1NRaDJ6YWR5cGZVYVNKRTZuX3lGUmxJQlV0NE43akx4TkxoYWFJMl9NQnZoY3RncnFobmRaYW1GY2VDYVV30gHjAkFVX3lxTE9GeXZpMjY2dHNhN1I1bmY0NzZBbUVmWUdmQVowYVdoYlU5U1pwYkF4bm9VT0tWWGdWSUJsMGJlcTlIa3hvSmRQVENJNlpfN0dBRFlxOXQwMW5rem5XWHJRbV9sdlQzMFJHcGhTOHV3RmdCT2FxMHhyM1JJNG1CQ2VHQnBmVXRZamlEM0ZQeHQ2Rk54allIdGRwbDlDdl9NMzBRSTRoVVhnOElyTlNHN2IwUmJhdmRESklDQTY5TWZLQWJpeUNGWHc2Zk0zSE1XekNFdF9ZLWd0WDJJcl9pRVdxV3AtaTBKVlc4Y0JNTDcyT3lkeFgxYmhuYndpYnJaRmpjU05Cc0tZTUNFY21YSE1mSnB3c0ZkOWhLRVNhTTdBeE90Z3BrU1FoMnphZHlwZlVhU0pFNm5feUZSbElCVXQ0TjdqTHhOTGhhYUkyX01CdmhjdGdycWhuZFphbUZjZUNhVXc?oc=5",
+   "query": "台北 新 活動場地 開幕",
+   "group": "newvenue",
+   "id": 1445,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "Off-White™ 全新旗艦店進駐台北微風南山",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "微風南山"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "百貨／商場",
+   "uses": [],
    "events": [
     "活動舉辦"
    ],
@@ -9294,6 +9619,45 @@
    "dup_of": 758
   },
   {
+   "ts": 1796371200000,
+   "time": "2026-12-04 16:00",
+   "title": "島語吃到飽大巨蛋店正式開幕！頂級海鮮開吃攻略快收",
+   "source": "卡優新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nQ2U5ZnlPN2dIWWE2UnctT2pEMjJORTA0Wk9uVktUWlU2ZllGWk8tVmVIMUptT0xXQUlDX003SkhidmNMcV9rZGpnWncyTXFmZjlrNlQ5bmcwQ1lE?oc=5",
+   "query": "台北 新開幕 會議中心",
+   "group": "newvenue",
+   "id": 1444,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "島語吃到飽大巨蛋店正式開幕",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北大巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "uses": [],
+   "events": [
+    "新開幕・啟用"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "新開幕・啟用",
+   "new_venue": "",
+   "dup_of": null
+  },
+  {
    "ts": 1796368380000,
    "time": "2026-12-04 15:13",
    "title": "日本限定市集〈静岡手創り市〉首度來台！ 陶器、金工物件本週齊聚於松菸",
@@ -9998,6 +10362,48 @@
    "note": "",
    "dup_of": 677,
    "new_venue": ""
+  },
+  {
+   "ts": 1796321144000,
+   "time": "2026-12-04 02:05",
+   "title": "討論牆 | 台灣醫療科技展 南港展覽館展出（2）(圖)",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vNEtuSngwMGdiVFp5bUxha0YyZXM4OFNrUWNNVE5RN1J3dGk5RG80b2xUclFITy10VlR0a1lMb2tfMXJaM1A5VXJQaHJSNHhoSVRQSjhTbUFUaTYxSGU3VlJ5Wmg?oc=5",
+   "query": "(\"三創生活園區\" OR \"台北國際藝術村\" OR \"空總臺灣當代文化實驗場\" OR \"板橋435藝文特區\" OR \"新北市藝文中心\" OR \"南港展覽館\")",
+   "group": "competitor",
+   "id": 1443,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "南港展覽館",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "討論牆 ",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "南港展覽館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "南港區",
+   "venue_type": "展覽館",
+   "uses": [
+    "展覽・市集"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 677
   },
   {
    "ts": 1796314346000,
@@ -18290,6 +18696,45 @@
    "note": "",
    "dup_of": null,
    "new_venue": ""
+  },
+  {
+   "ts": 1795248000000,
+   "time": "2026-11-21 16:00",
+   "title": "寶雅也能抓寶！寶可夢340處據點曝光 台北101變道館",
+   "source": "民報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sanpXOFZ6ZzE2R0lEYUNOVTJ2SVAydHAyT1ppOXZYQnRNS1ptMG5FRk1sOENOS1dwd0NlSUVOMzZQMjZDSEZEYlJ0XzdVc01ZemVhYllROFJNNnpCZFE4?oc=5",
+   "query": "台北 新場地 租借",
+   "group": "newvenue",
+   "id": 1442,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "寶雅也能抓寶",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北101"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "百貨／商場",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null
   },
   {
    "ts": 1795236480000,
@@ -58544,13 +58989,13 @@
   }
  ],
  "last_run": {
-  "time": "2026-12-16 01:16",
+  "time": "2026-12-16 18:26",
   "mode": "daily",
   "queries": 59,
   "failed_queries": 0,
-  "fetched": 1554,
-  "added": 21,
-  "excluded": 1212,
+  "fetched": 1536,
+  "added": 11,
+  "excluded": 1204,
   "too_old": 0,
   "removed_by_rules": 0,
   "promoted_from_excluded": 0

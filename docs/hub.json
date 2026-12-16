@@ -1,18 +1,54 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-16T11:26:24+08:00",
- "updated": "2026-12-16 01:16",
+ "generated_at": "2026-12-16T18:26:57+08:00",
+ "updated": "2026-12-16 18:26",
  "window_days": 30,
  "counts": {
-  "news": 408,
-  "venues": 45,
-  "competitor": 277,
+  "news": 405,
+  "venues": 46,
+  "competitor": 271,
   "luxury": 20,
-  "moves": 31,
+  "moves": 32,
   "new_venues": 4,
   "new_venues_7d": 1
  },
  "competitor": [
+  {
+   "date": "2026-12-16",
+   "title": "北流《潮台北TMEX ＆ JAM JAM ASIA》獲2026 Taiwan Design BEST100肯定",
+   "source": "工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwbE9XRjhXNzl4M3dBNDVqcmxNMXVPdk9WaFZLVTNqRE1ZU2E2VE5TQUhZWFBfaVZJN0RTVXFOc0pUZERudWl2MUF1TlRNVjFXNVJsRnpmZUlnQXh0ZEhB?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "潮台北TMEX ＆ JAM JAM ASIA",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "唐治平現身南港展覽館！消瘦到像竹竿…低聲自言自語 女友護愛舉動全被拍",
+   "source": "緯來新聞網",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNXAyXzNmSGJoUUtEVEc3dTR1OUNEZC13NjJIODM1M29FUDhsdU42ZVNTM3dzSjFRNFlwalFYd19FV19acmhlUVo3Z0ZiazFMUWVXaXF5bkFJZlRxYU9fdFRxNk9KQVNWMHN1WjNJR1RtU2I1Y2lwb3FHNEFVVEJlNlZvYVZrdw?oc=5",
+   "venue": "南港展覽館",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "唐治平現身南港展覽館",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "世界級名椅齊聚新北市藝文中心 「懷德居」創校20周年特展",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JeklmTFNFbkFHNDBOa0IzSHZ1VUY1b1J6LUVfdldFbGFVOGxNRlNVQjI2eWpxLWVXNzRQRWRYS0lZb2UxYUVjcFBwSXN1UWQ5NXZhNzNn0gFWQVVfeXFMTkl6SWZMU0VuQUc0ME5rQjNIdnVVRjVvUnotRV92V0VsYVU4bE1GU1VCMjZ5anEtZVc3NFBFZFhLSVlvZTFhRWNwUHBJc3VRZDk1dmE3M2c?oc=5",
+   "venue": "新北市藝文中心",
+   "tier": "其他",
+   "district": "板橋區",
+   "event": "懷德居",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
   {
    "date": "2026-12-15",
    "title": "我是機車少女發片前夕松菸快閃 超近距離演出嗨翻500歌迷",
@@ -96,42 +132,6 @@
    "event": "台北三創生活園區第11屆移民工文學獎頒獎",
    "organizer": "",
    "event_type": "典禮"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "信義區跨年新選擇！臺北洲際酒店7家餐廳推聖誕跨年方案、即刻訂位在大巨蛋旁看煙火迎2027",
-   "source": "Zeek玩家誌",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YeG9uWlFyclo5VXowTC1YR2FTb0tjY3NETDhGZzNDdGVfQTVtaDVUZHdSd3NkXzdpLXBoQml3azFsYWtENVBUYmIwX3lfcE1Ca3c?oc=5",
-   "venue": "臺北洲際酒店",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "信義區跨年新選擇",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "北市國歌劇《姊妹》12月18日北藝中心登場 宜蘭戲班故事與三場購票資訊",
-   "source": "moonvoke.com",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PWnRQbm9UQlc1dkpTdXljQ0lBdDMyME5QSzk3aWdNTzk4NVhxUUVTS1lQRUw1TXRkVWYwUVNDMzJIMGNPVmMtZEc4eVp5aElZRTNTUjhGNm5XOWJOcXdEeG1uREc0dnY0Y0tQcjJ3?oc=5",
-   "venue": "臺北表演藝術中心",
-   "tier": "主要",
-   "district": "士林區",
-   "event": "姊妹",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "鏡頭：台北晶華酒店 雙城論壇主辦論壇地點",
-   "source": "中國評論新聞",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0dklRQ04yeUpVb3BicXJaU25kbkd2Tng2dmg1ZWJiYlZHNmVlUnFWb2pOMm5LVXB3VlpzMFo2NFNqdHZSMTJjSWp3bC0tYm5makZ2VGNYRDJsZXVZUGszN3pDblBHU28?oc=5",
-   "venue": "台北晶華酒店",
-   "tier": "其他",
-   "district": "中山區",
-   "event": "台北晶華酒店 雙城論壇主辦論壇地點",
-   "organizer": "雙城論壇",
-   "event_type": "會議"
   }
  ],
  "luxury": [
@@ -345,27 +345,27 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 107
+   "count": 101
   },
   {
    "venue": "台北大巨蛋",
-   "count": 65
+   "count": 67
+  },
+  {
+   "venue": "台北流行音樂中心",
+   "count": 27
   },
   {
    "venue": "台北國際會議中心",
    "count": 27
   },
   {
-   "venue": "台北流行音樂中心",
+   "venue": "台北101",
    "count": 26
   },
   {
-   "venue": "台北101",
-   "count": 25
-  },
-  {
    "venue": "南港展覽館",
-   "count": 20
+   "count": 21
   }
  ],
  "similar": {
