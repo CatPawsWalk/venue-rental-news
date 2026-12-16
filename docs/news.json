@@ -8195,7 +8195,7 @@
    "new_venue": "第一次出現的場地（名單外，請確認）",
    "dup_of": null,
    "low_media": false,
-   "rejected": true
+   "rejected": false
   },
   {
    "ts": 1796569632000,
@@ -61972,7 +61972,7 @@
   "promoted_from_excluded": 0
  },
  "last_reclassify": {
-  "time": "2026-12-16 20:49",
+  "time": "2026-12-16 20:50",
   "mode": "reclassify",
   "queries": 59,
   "failed_queries": 0,
