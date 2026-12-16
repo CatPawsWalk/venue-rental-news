@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-16 18:26",
+ "updated": "2026-12-16 20:48",
  "news": [
+  {
+   "ts": 1797418949000,
+   "time": "2026-12-16 19:02",
+   "title": "成團15年 六度登台開唱 ➡️ 你參與了幾場？\n\nAGAINST THE CURRENT : TILL DEATH & BACK TOUR\n#拓元售票系統熱賣中  1月15號（五） TICC 搖滾開唱\n\n15 years since it all began in 2012! Five times in Taipei, and we're coming back for the SIXTH! AGAINST THE CURRENT: TILL DEATH & BACK TOUR is coming to Taipei on 15 January 2027. Get your tickets NOW!\n\n—\nAGAINST THE CURRENT : TILL DEATH & BACK TOUR\n● 時間 TIME：2027/1/15（FRI）\n● 地點 VENUE：TICC\n\n朝聖更多演唱會 More Concerts www.livenation.com.tw\n#LiveNationTaiwan",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOOS1LM0J6RU5jZHh4VGJjd0JrQTY0ajRaZFR3UmZsNnhick0wZ0N0N1h2aTdRN0Nibmo5RFFFZ01tcEppSDlaNUthN0VwSmluUFNxcTNUbVRBcDhLRnFtTElYOWVocE1UREJ2SEF4RDd5TTJSbzhpUHFjUktFaC1pVmsxbTdoaGpkUzNqWkhGbEMybTJWRlB1NXBzREtiM1BlZ2pLZlR5WjJDVTJZemQ3bmYxbzVhU3pVSjZXWmp2aXF5c0dpYWJ0aU9HQmx3QTByUXVuZDVuNm05UkNsOXJ4OF85SkpDT1RkYlRGQU1lYTR6SmpfekQwWXc1R1VNYk54M1FVcEh2cjFmUzQ5UUg2bGE4elNsMzgxeTRSSVowY0VtVC1ZYUhQd2t5cXhWMF9fZ0p0Tzh3N2toQVZ0RXNqM09JV0tfUklzOERiSktjazV0ckgwWlpvWEN0YjhDakRzMExfbUg5YzctTjZ1SklKOFZtTkNNWWFkRUMzY0wxUVpfRlJ0ZzJDTkloODFHSWdXdFNzLTlLTHVHY3VaWDZhQ295V05kM0JQaWp1cjBVM0Y2aEJBZFFtUV9nMHY5Y3dXR3FoX0E1LXJJanozNGM5RWdBSHhzX2ZhQU9VLWJwLXBBWjFyNlNtazNpLWp5MzFHYUYyOW9sa2h3dmM?oc=5",
+   "query": "(\"臺北表演藝術中心\" OR \"北藝中心\" OR \"台北國際會議中心\" OR \"TICC\" OR \"富邦國際會議中心\" OR \"富邦會議中心\")",
+   "group": "competitor",
+   "id": 1455,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北國際會議中心",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "成團15年 六度登台開唱 ➡️ 你參與了幾場",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北國際會議中心"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "會議中心",
+   "uses": [
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "1月15",
+    "27/1"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797418084000,
+   "time": "2026-12-16 18:48",
+   "title": "進擊的巨人快閃店12/30松菸免費入場！巨人抱枕、抽卡機與滿額明信片亮點",
+   "source": "輕旅行",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlOU9YSFlVcXpfaXZjQTBtdlVER1p2aW1VWkJ6V2FWN1h5YUYtZVJibG9HR1BZNG4xcnJ1TXRaSFI4bEcxWWlPenpjd0Q0Zw?oc=5",
+   "query": "(\"大安福華會館\" OR \"福華文教會館\" OR \"華南銀行國際會議中心\" OR \"松山文創園區\" OR \"松菸\" OR \"松山菸廠\")",
+   "group": "competitor",
+   "id": 1454,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "進擊的巨人快閃店12/30松菸免費入場",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "12/30"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
   {
    "ts": 1797393000000,
    "time": "2026-12-16 11:50",
@@ -81,6 +172,54 @@
    "price": [],
    "capacity": [],
    "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797387175000,
+   "time": "2026-12-16 10:12",
+   "title": "AKMU台北加場1/17北流開唱 12/18會員預購 12/19ibon開賣",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xLXFKbnN5Z1dJcFpla2Q5cm1oUnBIMnFWankydmxhX09OUDUwbE8tVlVaSGZqblZiZnlwblpkVmNNOHVFTDNtV0c4bV9qWDdrZnc?oc=5",
+   "query": "台北 活動場地",
+   "group": "venue",
+   "id": 1453,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北流行音樂中心",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "AKMU台北加場1/17北流開唱 12/18會員預購 1",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北流行音樂中心"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "南港區",
+   "venue_type": "展演空間",
+   "uses": [
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "1/17",
+    "12/18",
+    "12/19"
+   ],
    "note": "",
    "new_venue": "",
    "dup_of": null,
@@ -61821,13 +61960,13 @@
   }
  ],
  "last_run": {
-  "time": "2026-12-16 18:26",
+  "time": "2026-12-16 20:48",
   "mode": "daily",
   "queries": 59,
   "failed_queries": 0,
-  "fetched": 1536,
-  "added": 11,
-  "excluded": 1204,
+  "fetched": 1537,
+  "added": 3,
+  "excluded": 1200,
   "too_old": 0,
   "removed_by_rules": 0,
   "promoted_from_excluded": 0

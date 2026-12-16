@@ -1,18 +1,42 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-16T20:45:49+08:00",
- "updated": "2026-12-16 18:26",
+ "generated_at": "2026-12-16T20:48:51+08:00",
+ "updated": "2026-12-16 20:48",
  "window_days": 30,
  "counts": {
-  "news": 405,
+  "news": 408,
   "venues": 46,
-  "competitor": 271,
+  "competitor": 274,
   "luxury": 20,
   "moves": 32,
   "new_venues": 3,
   "new_venues_7d": 1
  },
  "competitor": [
+  {
+   "date": "2026-12-16",
+   "title": "成團15年 六度登台開唱 ➡️ 你參與了幾場？\n\nAGAINST THE CURRENT : TILL DEATH & BACK TOUR\n#拓元售票系統熱賣中  1月15號（五） TICC 搖滾開唱\n\n15 years since it all began in 2012! Five times in Taipei, and we're coming back for the SIXTH! AGAINST THE CURRENT: TILL DEATH & BACK TOUR is coming to Taipei on 15 January 2027. Get your tickets NOW!\n\n—\nAGAINST THE CURRENT : TILL DEATH & BACK TOUR\n● 時間 TIME：2027/1/15（FRI）\n● 地點 VENUE：TICC\n\n朝聖更多演唱會 More Concerts www.livenation.com.tw\n#LiveNationTaiwan",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxOOS1LM0J6RU5jZHh4VGJjd0JrQTY0ajRaZFR3UmZsNnhick0wZ0N0N1h2aTdRN0Nibmo5RFFFZ01tcEppSDlaNUthN0VwSmluUFNxcTNUbVRBcDhLRnFtTElYOWVocE1UREJ2SEF4RDd5TTJSbzhpUHFjUktFaC1pVmsxbTdoaGpkUzNqWkhGbEMybTJWRlB1NXBzREtiM1BlZ2pLZlR5WjJDVTJZemQ3bmYxbzVhU3pVSjZXWmp2aXF5c0dpYWJ0aU9HQmx3QTByUXVuZDVuNm05UkNsOXJ4OF85SkpDT1RkYlRGQU1lYTR6SmpfekQwWXc1R1VNYk54M1FVcEh2cjFmUzQ5UUg2bGE4elNsMzgxeTRSSVowY0VtVC1ZYUhQd2t5cXhWMF9fZ0p0Tzh3N2toQVZ0RXNqM09JV0tfUklzOERiSktjazV0ckgwWlpvWEN0YjhDakRzMExfbUg5YzctTjZ1SklKOFZtTkNNWWFkRUMzY0wxUVpfRlJ0ZzJDTkloODFHSWdXdFNzLTlLTHVHY3VaWDZhQ295V05kM0JQaWp1cjBVM0Y2aEJBZFFtUV9nMHY5Y3dXR3FoX0E1LXJJanozNGM5RWdBSHhzX2ZhQU9VLWJwLXBBWjFyNlNtazNpLWp5MzFHYUYyOW9sa2h3dmM?oc=5",
+   "venue": "台北國際會議中心",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "成團15年 六度登台開唱 ➡️ 你參與了幾場",
+   "organizer": "",
+   "event_type": "演出・演唱會"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "進擊的巨人快閃店12/30松菸免費入場！巨人抱枕、抽卡機與滿額明信片亮點",
+   "source": "輕旅行",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlOU9YSFlVcXpfaXZjQTBtdlVER1p2aW1VWkJ6V2FWN1h5YUYtZVJibG9HR1BZNG4xcnJ1TXRaSFI4bEcxWWlPenpjd0Q0Zw?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "進擊的巨人快閃店12/30松菸免費入場",
+   "organizer": "",
+   "event_type": "活動"
+  },
   {
    "date": "2026-12-16",
    "title": "北流《潮台北TMEX ＆ JAM JAM ASIA》獲2026 Taiwan Design BEST100肯定",
@@ -39,6 +63,18 @@
   },
   {
    "date": "2026-12-16",
+   "title": "AKMU台北加場1/17北流開唱 12/18會員預購 12/19ibon開賣",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xLXFKbnN5Z1dJcFpla2Q5cm1oUnBIMnFWankydmxhX09OUDUwbE8tVlVaSGZqblZiZnlwblpkVmNNOHVFTDNtV0c4bV9qWDdrZnc?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "AKMU台北加場1/17北流開唱 12/18會員預購 1",
+   "organizer": "",
+   "event_type": "演出・演唱會"
+  },
+  {
+   "date": "2026-12-16",
    "title": "世界級名椅齊聚新北市藝文中心 「懷德居」創校20周年特展",
    "source": "UDN",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JeklmTFNFbkFHNDBOa0IzSHZ1VUY1b1J6LUVfdldFbGFVOGxNRlNVQjI2eWpxLWVXNzRQRWRYS0lZb2UxYUVjcFBwSXN1UWQ5NXZhNzNn0gFWQVVfeXFMTkl6SWZMU0VuQUc0ME5rQjNIdnVVRjVvUnotRV92V0VsYVU4bE1GU1VCMjZ5anEtZVc3NFBFZFhLSVlvZTFhRWNwUHBJc3VRZDk1dmE3M2c?oc=5",
@@ -58,30 +94,6 @@
    "tier": "主要",
    "district": "信義區",
    "event": "我是機車少女發片前夕松菸快閃 超近距離演出嗨翻500歌迷",
-   "organizer": "",
-   "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "年末相聚提案！獨家大餐組合、松菸誠品電影院「耶誕特別放映」場次，收藏冬季暖心時光",
-   "source": "迷誠品",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52SnFpU1RoWExLZm5qY3lRQkE3YWlqV3VzWnNQaFFURDB1SVcyc3R5R3c2Mkw2enZUNzZlRERDWVhtZ05wUF9DTnNWWlBaejVLQlJv?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "耶誕特別放映",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "木村拓哉2026台北演唱會攻略：11月連唱2天！票價、入場規定與北流交通一次看",
-   "source": "maygoddejia.com.tw",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3SHRzZU1UeXFRSElpai13M0xPTEtyMTg1RHpwYTlXNnBTNlRnZG1aT0hPanp3cmVNcmx6bGgxVlpoekJMTnhaZjFlSQ?oc=5",
-   "venue": "台北流行音樂中心",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "木村拓哉2026台北演唱會攻略",
    "organizer": "",
    "event_type": "演出・演唱會"
   },
@@ -120,18 +132,6 @@
    "event": "2027台北國際電玩展攻略",
    "organizer": "",
    "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "台北三創生活園區第11屆移民工文學獎頒獎！阮氏秋芳奪下15萬元首獎",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPSmlIeDJyQ0lZbXBnaGZac0ZJU3h2a3pKZGtub2FicWExWXZnaUJldGkxa3hkWkFoeDhPai1pdS1TVUhqT0t5ZTRoVnctWF92TUMxOGJsVkQyTDVZSjlaWlU5WXRZY3o2cjFCTkh4V2xPRTYxVzY3WE03UzVtMFh4ZlI3UzJzVEl4V2x5UEJDbHk0dG81dDA4bkN3ZlBpT25aamlFTG5BNWxBLW45bDd2dXdTRlkyZW5HeE5JUnJuTTUzV1hhSm43SWpOUmpnRFBRNG9mTVhfX05nUC1TLVVFZXdMT1VfX3E4N3h5eUM2azEwSlVxYWREaTJ3NXVqSWdZVGc4SEFYMTNfVnppak9CUlFIdWZ4S3dWLWxNTEJXYkxTVUZMMktnaml1M1VMcDBTbkM4dkNoWVczdmtvb1ZQNFY1WlJPemxBdk1yZDBrdjVUVTlZbnNHbG91Nm9WdU9ESzdQNlFCbmp2OGRBV0REbk84MTdNTTFLZ2c?oc=5",
-   "venue": "三創生活園區",
-   "tier": "其他",
-   "district": "中正區",
-   "event": "台北三創生活園區第11屆移民工文學獎頒獎",
-   "organizer": "",
-   "event_type": "典禮"
   }
  ],
  "luxury": [
@@ -334,19 +334,19 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 101
+   "count": 102
   },
   {
    "venue": "台北大巨蛋",
    "count": 67
   },
   {
-   "venue": "台北流行音樂中心",
-   "count": 27
+   "venue": "台北國際會議中心",
+   "count": 28
   },
   {
-   "venue": "台北國際會議中心",
-   "count": 27
+   "venue": "台北流行音樂中心",
+   "count": 28
   },
   {
    "venue": "台北101",
