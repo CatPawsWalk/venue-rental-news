@@ -1,6 +1,6 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-16T20:48:51+08:00",
+ "generated_at": "2026-12-16T20:49:42+08:00",
  "updated": "2026-12-16 20:48",
  "window_days": 30,
  "counts": {
@@ -9,7 +9,7 @@
   "competitor": 274,
   "luxury": 20,
   "moves": 32,
-  "new_venues": 3,
+  "new_venues": 2,
   "new_venues_7d": 1
  },
  "competitor": [
@@ -280,20 +280,20 @@
    "kind": "新開幕・啟用"
   },
   {
-   "date": "2026-12-07",
-   "title": "台北凱撒飯店2樓Checkers自助餐，新開幕加送龍蝦| 專欄",
-   "source": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rUXA0UnlPYVJRenVVd1hSb1IwN240bUlubFk0ZXpmOVNmaUgzelJFYmxmN3JVUmFfcmljaXRjN3llT051c2c?oc=5",
-   "venue": "凱撒飯店",
-   "kind": "新開幕・啟用"
-  },
-  {
    "date": "2026-12-04",
    "title": "「東南亞戲院」最後一個月 3系列活動送別",
    "source": "UDN",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FZFpJYm5WdnlHX2NUY0ZPWHVFWWtuMERJdE1KQzJvRTJ3alRSWUZUNzRPd2k4ZTQ5MldrR0kxUnhoZ1JZMUlEN1VmMHIyT3RZVlV3NVZB0gFWQVVfeXFMTUVkWkliblZ2eUdfY1RjRk9YdUVZa24wREl0TUpDMm9FMndqVFJZRlQ3NE93aThlNDkyV2tHSTFSeGhnUlkxSUQ3VWYwcjJPdFlWVXc1VkE?oc=5",
    "venue": "東南亞戲院",
    "kind": "熄燈・停業"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "臺北大巨蛋全園區12/11正式開幕！2026拾光祭活動亮點、美食市集登場，甜約翰樂團開唱",
+   "source": "ELLE",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWdDJNQ1c4a0Q2WnBEcHVfZjd2c3MtMUNyRTFWRkhHQmdtRDJMUTZsTjlhQmI1bC1KNUJZQThBWnFvYlJldm9kVS1OeXRqQVE0a0t1YVlPenBGN3hiQnd2RktmckN5YWZoYmhWNmUxZ3VFUVRpUEYtbTJlZ2c?oc=5",
+   "venue": "台北大巨蛋",
+   "kind": "新開幕・啟用"
   }
  ],
  "new_venues": [
@@ -307,17 +307,6 @@
    "venue_type": "體育／大型場館",
    "reason": "新開幕・啟用",
    "fresh": true
-  },
-  {
-   "date": "2026-12-07",
-   "title": "台北凱撒飯店2樓Checkers自助餐，新開幕加送龍蝦| 專欄",
-   "source": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rUXA0UnlPYVJRenVVd1hSb1IwN240bUlubFk0ZXpmOVNmaUgzelJFYmxmN3JVUmFfcmljaXRjN3llT051c2c?oc=5",
-   "venue": "凱撒飯店",
-   "district": "台北市",
-   "venue_type": "飯店宴會廳",
-   "reason": "第一次出現的場地（名單外，請確認）",
-   "fresh": false
   },
   {
    "date": "2026-11-19",
