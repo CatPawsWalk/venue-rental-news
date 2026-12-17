@@ -1,18 +1,54 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-16T20:50:37+08:00",
- "updated": "2026-12-16 20:48",
+ "generated_at": "2026-12-17T11:42:05+08:00",
+ "updated": "2026-12-17 11:42",
  "window_days": 30,
  "counts": {
-  "news": 408,
-  "venues": 46,
-  "competitor": 274,
-  "luxury": 20,
-  "moves": 32,
+  "news": 418,
+  "venues": 47,
+  "competitor": 281,
+  "luxury": 19,
+  "moves": 34,
   "new_venues": 3,
   "new_venues_7d": 1
  },
  "competitor": [
+  {
+   "date": "2026-12-17",
+   "title": "南港六福萬怡春酒搶訂！早鳥享紅酒啤酒暢飲 抽抽樂增添懷舊趣味",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNcndvSlFoc1Y2NElMaGhfLS1oMmRjZW5qcm5iTi0yQzNwallLR2Y0eWlJUUVQMDk5a3dUdTcteERpQTEyMUt3eWR4Rm9XeW9hS0lWVWFTSzNQaVNtTE9rR281QWxCb2w0UXVVeEpGdnJWOHNHeVdVS3pqdlVRRmhxaE1ZVldfdF9Wcl9XZGt2dHk2dGJaV0l4NWZZNDhYSnEzLXhpcW9iT2dPc1FvMWpnSXJ1aFR6bUtab2owWG81Vy11cDJ2Tkk5MEpXM2lWMUdLSEktcEVXTzdYVTdwbHRwNTd5TjNka2V1VE41Mm1mWEUyaDNVSkdQRXNiMGZHN2xqSWNvcG9vVzJ4VUpRamtEdEU5NEhRdjUtRlVZYXozTDhMM2dOR2VSTGtDVVFvWVFjNDZjSzQzUTlHNEFwNnExYWpvaTJVbC1fZFVTa19mRzVtTFdieUFTZURlMmhnZnBrNmlfeFROcTlpSDJweG91eW5XS2QzejhNMmkyLVJVTWdxMkhTMHcxWk5xSlpZUHNfLUF0aWFCNlQyZw?oc=5",
+   "venue": "台北六福萬怡酒店",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "南港六福萬怡春酒搶訂",
+   "organizer": "",
+   "event_type": "尾牙春酒"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "專訪台北流行音樂中心董事長梁序倫 帶你神遊北流常設展2.0",
+   "source": "Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qZTNmS3ZCZU9VOG5Kbmgwdlhtc3dkb0hJTXpqMUdjXzRxcEVWVnRXUEw3ZEh2QjNXMzQyVEUtV1FmdDdhUndBSmFzZVRGeXBHSDQwTTZuNGR3ZDFTYkJXTw?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "專訪台北流行音樂中心董事長梁序倫 帶你神遊北流常設展2.",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "台北 101 煙火倒數新選擇！臺北洲際推 8 種跨年提案",
+   "source": "CARTURE 車勢文化",
+   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNWnBYX0ZrUVE5cmxuLW5TZmNJQnprT0JjUS1hSE5TX0VZUjU3ai1IUElLTFdBd1pOaGI1OUJ3MWx1WUQ2WHNwR3o4VFhMRDlkZEhRSjdqRm80b1VhUkRuNEIyWDB1NDNORFNieHlydWllVkI1NExaQ2dlb0M2Mms2VzN2c0JOdEhFZHFjV3pXMWhGWTFrWm1zeVI1X3c3MlNYMVRVRTJKb1Q4NkhMcHBrblF2LWtCSVNsYjZSbHJ4N0RWQ0Z0bjA3S0FDQnRpVEllYnFQaExiMWtBS0ZXbWE3S0l6NlJ5OEhURUNsZTlPYWVjd3RvSGtLSnhrZ1Y3dmNKVDZfZVUyMGhHSUl2aVVrYkU3MWI2eXRVRjVNT1BBMlNmNENqdURZSUI1eldObHBRWVh2bUhCeXdWamxPRDNEclNtSmdqaTZzd1pyWWw4YnhMVklpbmdQdEVJZi1aOTlRamc?oc=5",
+   "venue": "臺北洲際酒店",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "台北 101 煙火倒數新選擇",
+   "organizer": "",
+   "event_type": "活動"
+  },
   {
    "date": "2026-12-16",
    "title": "成團15年 六度登台開唱 ➡️ 你參與了幾場？\n\nAGAINST THE CURRENT : TILL DEATH & BACK TOUR\n#拓元售票系統熱賣中  1月15號（五） TICC 搖滾開唱\n\n15 years since it all began in 2012! Five times in Taipei, and we're coming back for the SIXTH! AGAINST THE CURRENT: TILL DEATH & BACK TOUR is coming to Taipei on 15 January 2027. Get your tickets NOW!\n\n—\nAGAINST THE CURRENT : TILL DEATH & BACK TOUR\n● 時間 TIME：2027/1/15（FRI）\n● 地點 VENUE：TICC\n\n朝聖更多演唱會 More Concerts www.livenation.com.tw\n#LiveNationTaiwan",
@@ -63,18 +99,6 @@
   },
   {
    "date": "2026-12-16",
-   "title": "AKMU台北加場1/17北流開唱 12/18會員預購 12/19ibon開賣",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xLXFKbnN5Z1dJcFpla2Q5cm1oUnBIMnFWankydmxhX09OUDUwbE8tVlVaSGZqblZiZnlwblpkVmNNOHVFTDNtV0c4bV9qWDdrZnc?oc=5",
-   "venue": "台北流行音樂中心",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "AKMU台北加場1/17北流開唱 12/18會員預購 1",
-   "organizer": "",
-   "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-16",
    "title": "世界級名椅齊聚新北市藝文中心 「懷德居」創校20周年特展",
    "source": "UDN",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JeklmTFNFbkFHNDBOa0IzSHZ1VUY1b1J6LUVfdldFbGFVOGxNRlNVQjI2eWpxLWVXNzRQRWRYS0lZb2UxYUVjcFBwSXN1UWQ5NXZhNzNn0gFWQVVfeXFMTkl6SWZMU0VuQUc0ME5rQjNIdnVVRjVvUnotRV92V0VsYVU4bE1GU1VCMjZ5anEtZVc3NFBFZFhLSVlvZTFhRWNwUHBJc3VRZDk1dmE3M2c?oc=5",
@@ -108,30 +132,6 @@
    "event": "北藝中心 2027年 1-3月節目行事曆與異動公告",
    "organizer": "",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "「第6屆聖誕老人功能錦標賽」13日在台北世貿一館舉行，91歲的陳月美不畏雙膝置換人工關節、雙手腕動刀的手術限制，接續硬舉50公斤、推20公斤雪橇、提12公斤壺鈴並完成3公里風扇車，成為本屆最高齡完賽者。\n\n陳月美在丈夫去年離世後開始接觸重訓，如今每週固定上兩堂教練課。本屆賽事吸引133名60歲以上長者參賽，帶動更多銀髮族投入規律運動。",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMisgdBVV95cUxQS2NOM3Bhbm5ObUlYVEFtNkFLMlpSMm5NOF9fZlZNME5qSk44ZzVXb20wNDlmN1pxcmdCSWpCeTZIbXhFMzhQeWhSeXUzd3diSXRkcER6aFZ3U3NjbzBKV0Q2aTJUcVE1TG15eHZqTDBEWEpTS3FPbm94Ymp6VVpnSURrWE11NEMxSlUxWXl6R2laUlhySDRMZVNrdnF3Y2RwN1c3YVF3VUkxejNvQVdmbWNpbEJ5SXpOeFMyOW9Kc2xSemYwcmZXeUp4TjNvVG5oRW1nZEFrVTQ0VEtjMVRRQXFJZXFhN2t1a3J1ZjZ1TEZtT3loTUZ5RlR1OHdzVjNEaG5jMFJ5SlJFRGlETDFnbjhLTzJnanFSbEFSVmhleWpGVDFNTk9BUjZqaVRoNTU0d2pDQ1ZLMTk1X2V3RWpiQU5XZ1FreG11eVg3Qk1DMElaTmdRelU3VlZKSGhPQ21qVGpDbVBFQkRUM0xkRWJHczlFaE9OQWVaTEYtWjA2ZnIzNnB4VS1kemtJbFQ0a3BEd3A2cVdaR1BvSHdEc09LVWk3SmJINjV4dVQyQnZjbzBRa20zcV9IUTc2OVZlUEM2VkNsRS14ZTBrMmNLNHRnLWdDRVFxZW9ITWQ0QnNzc1liTV9RODBEZkhBM0JlcTBZaEE1dllEQlMxRjJ1UWpTNFVha3dWeGpwaGc4b2FFd0tWYUg5OTh1YUZJVWVadmZ2VEo2dWc1dm0wZ01iRzcyRnBxb1ZNdmwyLXVoV1NkbVdNLUNqT251cERyWUhWREN6d1VGTDA4YXpFRUlxVktwS0JJNUJMclFlNVh6RzBVTndDVkxIbW5sVWlheFNGOURhQ1F3TnRONlp0YXBveEdvRW5feWp4REN2RVBYQ1FZLTNFd1dkbnpHXzdrTVQzVjJWOVNKMkpqWWxPVi04b1FORGtqZnBNdDhoLXBPd1puTDViN216bl9tR3h4ME9BblgzTDU0NFdOTFlvWWVtYkl3MFBwaTFuY3BaTHpjRDhNOUo4Q09GVnhycVpBSy1kdEF4VGlxTmVmU2l6UzZMTGlYTGpwM1hMcHJSQ0pKX0N6ZEtHMWZPVXUwSjRkdjZPZjIySDNFWmlZQ2FvaC1reDAzb0N4cGVIYUdfbVVnWWJwanNVTTNCM203OGtwTzBabmVxWXZmWW1xU1VQOE5iTllucHNNdHlrSzQ5cE1ZbnVORmMwZGlCb0NCM3VLV1N1b0NZNjZrVnVoZEc3clhCa1k3amZB?oc=5",
-   "venue": "台北世貿一館",
-   "tier": "其他",
-   "district": "信義區",
-   "event": "第6屆聖誕老人功能錦標賽",
-   "organizer": "",
-   "event_type": "運動賽事"
-  },
-  {
-   "date": "2026-12-14",
-   "title": "2027台北國際電玩展攻略：南港展覽館1/21起登場，票價、入場資訊整理",
-   "source": "Harper's BAZAAR",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYi00TENyaU5WbGYtdEFscFZHQ1JZeXBPYkFXN2txX0tmdEo1SkV4MlowVEo1dlhTZVFEZ1JNSTNEa1NMdEhxR3dtYjJncjRuNnl1Q0NBZDNEU0hhdlh6SUx4dDFZSjJuX2xRUWhhYUNFdVkyMFFhcHF1VzM2UmNiY1VnZXp2dw?oc=5",
-   "venue": "南港展覽館",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "2027台北國際電玩展攻略",
-   "organizer": "",
-   "event_type": "展覽・市集"
   }
  ],
  "luxury": [
@@ -334,23 +334,23 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 102
+   "count": 103
   },
   {
    "venue": "台北大巨蛋",
-   "count": 67
+   "count": 70
+  },
+  {
+   "venue": "台北流行音樂中心",
+   "count": 29
   },
   {
    "venue": "台北國際會議中心",
    "count": 28
   },
   {
-   "venue": "台北流行音樂中心",
-   "count": 28
-  },
-  {
    "venue": "台北101",
-   "count": 26
+   "count": 24
   },
   {
    "venue": "南港展覽館",
