@@ -1,6 +1,313 @@
 {
- "updated": "2026-12-17 11:42",
+ "updated": "2026-12-18 10:55",
  "news": [
+  {
+   "ts": 1797502800000,
+   "time": "2026-12-17 18:20",
+   "title": "Akira Back Taipei跨年派對嗨翻！臺北洲際「訂一餐玩兩場」帝王蟹腳套餐暢飲、每人送HEAVENSAKE清酒再看101煙火",
+   "source": "Niusnews妞新聞",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54T2hoV2tObHdVdEJLYlJwWVlrYlFDS1dUaXlveWFoZUJtcC1neUlPQzdRcjRLNlhzWVBBalF1dUxZREdTU3lCRGV5WQ?oc=5",
+   "query": "台北 宴會廳",
+   "group": "venue",
+   "id": 1485,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "臺北洲際酒店",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "訂一餐玩兩場",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "臺北洲際酒店"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "飯店宴會廳",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797502149000,
+   "time": "2026-12-17 18:09",
+   "title": "坂口健太郎驚喜現身台北！合體柯佳嬿逛TATRAS新光三越A9快閃店",
+   "source": "udnSTYLE",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmX3hUM1pEN3JkOHlPcFl3Rk5GcTQwajl3dElIbnhieFpVQ29sQkxsTWl5aTFxLTZuNmZCX2JsU1NFbTA5MGp0aU5QeWpqMFVhS2taLXdFUTBXcXBKdGRfRWRxZXdTZkNuYlZPN1lZVGJVZVVjdlpWNW5lWndiQdIBYEFVX3lxTE5rV0M3NzVYaE11eDE0OFRtaldHcFlSdEpOcmJVeVJrZW1DcUJxcGcyMHFLcE1HY1VBd01OV19wWS1uc1N1RzF4YUpxVS1pS3NLb0YtcnRXSTh0S2xsdUZYRg?oc=5",
+   "query": "精品 台北 快閃",
+   "group": "luxury",
+   "id": 1484,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "坂口健太郎驚喜現身台北",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "新光三越信義新天地"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "百貨／商場",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": false,
+   "rejected": false
+  },
+  {
+   "ts": 1797499900000,
+   "time": "2026-12-17 17:31",
+   "title": "台北六福萬怡春酒早鳥開跑 1/8前預訂享紅酒或啤酒暢飲",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XeThGOHVaYkJGNEF0UWtMRnNTV3JJWFdVTWRUVlhvbGtXaV9ZZUo5Z0RCTkVnSHFHTXpYSDNjc3JlMDlIOGY0eDZHN3BXODZNdGc?oc=5",
+   "query": "(\"台北萬豪酒店\" OR \"台北喜來登大飯店\" OR \"台北福華大飯店\" OR \"台北美福大飯店\" OR \"台北文華東方酒店\" OR \"台北六福萬怡酒店\")",
+   "group": "competitor",
+   "id": 1483,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北六福萬怡酒店",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "台北六福萬怡春酒早鳥開跑 1/8前預訂享紅酒或啤酒暢飲",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北六福萬怡酒店"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "南港區",
+   "venue_type": "飯店宴會廳",
+   "uses": [
+    "尾牙春酒"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "1/8"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797499293000,
+   "time": "2026-12-17 17:21",
+   "title": "台北松菸24小時書店｜《喵咪的怪獸新室友》新書分享會",
+   "source": "迷誠品",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jNUMyMUFPeW4zMl9jbENWNUFGOTJmcTJXUzJiT0hvNDVXSHNTcnAwbldwQTVTODhjSGZTWGRDYlZtN2ptX0lrYjgyUzA5QmhldmVYNVZfQTZVd3NMb3FF?oc=5",
+   "query": "(\"大安福華會館\" OR \"福華文教會館\" OR \"華南銀行國際會議中心\" OR \"松山文創園區\" OR \"松菸\" OR \"松山菸廠\")",
+   "group": "competitor",
+   "id": 1482,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "喵咪的怪獸新室友",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797493770000,
+   "time": "2026-12-17 15:49",
+   "title": "北美館12/19免費入場！《借我一分鐘》偶發表演、坂本龍一玻璃扭蛋開賣",
+   "source": "民報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sNklLOVBSS0NVQjVhX1UyaGhNd2dzT0FxVjRCUTZjX0tPTkQ0V1JpU3lWMHJPYTZ4VTZsUlJMZzc1UXotMV9ITURGaW5HMkdjb1VrR3JWbmY5NnVMdUVJ?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "id": 1481,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "借我一分鐘",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "臺北市立美術館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "中山區",
+   "venue_type": "美術館／博物館",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "12/19"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797490200000,
+   "time": "2026-12-17 14:50",
+   "title": "台北六福萬怡春酒早鳥開跑！1月8日前預訂享紅酒或啤酒暢飲，懷舊主題、抽抽樂與桌數加碼禮遇",
+   "source": "Niusnews妞新聞",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0wX0tINEszWXFpVmZENHJVS2h4T0wzMTV5cFZ1dG5SbEd6am0wWFJLZk8tWVlBNi1wR0loUl9XNzdQeXY1TWRCZmlacw?oc=5",
+   "query": "台北 宴會廳",
+   "group": "venue",
+   "id": 1480,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北六福萬怡酒店",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "台北六福萬怡春酒早鳥開跑",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北六福萬怡酒店"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "南港區",
+   "venue_type": "飯店宴會廳",
+   "uses": [
+    "尾牙春酒"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "1月8日"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1469,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797478920000,
+   "time": "2026-12-17 11:42",
+   "title": "六福萬怡推2027春酒早鳥 1月8日前訂2、3月宴席可選暢飲",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3RXhtQ0tFVUNraXVCLVBJZHM1UXVTeFNTUWRTMU5vRGVzSGJIaFFZY1NpeVRIM0N5bEFJWlpjb052N3RoRXBfMVpYenlsdm5lR0E?oc=5",
+   "query": "台北 宴會廳",
+   "group": "venue",
+   "id": 1479,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北六福萬怡酒店",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "六福萬怡推2027春酒早鳥 1月8日前訂2、3月宴席可選",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北六福萬怡酒店"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "南港區",
+   "venue_type": "飯店宴會廳",
+   "uses": [
+    "尾牙春酒"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "1月8日",
+    "3月"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
   {
    "ts": 1797476820000,
    "time": "2026-12-17 11:07",
@@ -308,6 +615,50 @@
    "rejected": false
   },
   {
+   "ts": 1797407747000,
+   "time": "2026-12-16 15:55",
+   "title": "世界級經典椅作齊聚！「懷德居」20週年特展登場 新北市藝文中心展現家具工藝魅力",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRSllabEptcXVRUzhXbWc0Z1JGWUNxNlZnanUxMlN5bG9XY1FybkZaQ0U5Sl9JWEJ4S1ZBbFFnd0VISjk3YU9IVnZmTVBUaDVpMmc?oc=5",
+   "query": "(\"三創生活園區\" OR \"台北國際藝術村\" OR \"空總臺灣當代文化實驗場\" OR \"板橋435藝文特區\" OR \"新北市藝文中心\" OR \"南港展覽館\")",
+   "group": "competitor",
+   "id": 1478,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "新北市藝文中心",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "懷德居",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "新北市藝文中心"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "新北市",
+   "district": "板橋區",
+   "venue_type": "劇場／表演廳",
+   "uses": [
+    "展覽・市集"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1450,
+   "low_media": true,
+   "rejected": false
+  },
+  {
    "ts": 1797393000000,
    "time": "2026-12-16 11:50",
    "title": "北流《潮台北TMEX ＆ JAM JAM ASIA》獲2026 Taiwan Design BEST100肯定",
@@ -347,6 +698,50 @@
    "new_venue": "",
    "dup_of": null,
    "low_media": false,
+   "rejected": false
+  },
+  {
+   "ts": 1797389588000,
+   "time": "2026-12-16 10:53",
+   "title": "懷德居木工學校創校20週年特展《歲月成器》在新北市藝文中心登場",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQSFhidTRkVmhBNS1YLW9MQVF0aTFWVXVxZHJhcF93RXh4ZzczaW5aTEswS0kzWFhnNDZZRmxLWi14YjNVcXBJbFZBaTNfV1k2YkE?oc=5",
+   "query": "(\"三創生活園區\" OR \"台北國際藝術村\" OR \"空總臺灣當代文化實驗場\" OR \"板橋435藝文特區\" OR \"新北市藝文中心\" OR \"南港展覽館\")",
+   "group": "competitor",
+   "id": 1477,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "新北市藝文中心",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "歲月成器",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "新北市藝文中心"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "新北市",
+   "district": "板橋區",
+   "venue_type": "劇場／表演廳",
+   "uses": [
+    "展覽・市集"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1450,
+   "low_media": true,
    "rejected": false
   },
   {
@@ -836,6 +1231,50 @@
    "rejected": false
   },
   {
+   "ts": 1797328059000,
+   "time": "2026-12-15 17:47",
+   "title": "NIJISANJI EN 元旦快閃松菸七位Liver 居家造型亮相海外限定周邊登場- 遊戲新聞",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNemJBLWtfSjlNdDlDbmNURDVfVHlxWmJFMUJMVW1OOWxzZVg4enJEVlR3NUVYRUpicXJUS3FoVThfakQ2TVpFODVOM0IzVWRhZ3p3MGNkd1NOYmpYN0QwWW13MjVvWkxlR1NacUY0NWNxYWxfZFgxNmh4VGt5M3VsM3BvMzM?oc=5",
+   "query": "台北 文創園區 場地",
+   "group": "venue",
+   "id": 1476,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "NIJISANJI EN 元旦快閃松菸七位Liver 居",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1437,
+   "low_media": true,
+   "rejected": false
+  },
+  {
    "ts": 1797326555000,
    "time": "2026-12-15 17:22",
    "title": "「進撃的巨人The Final Season」快閃店 預定 12/30 於松山文創園區登場",
@@ -872,6 +1311,51 @@
    "capacity": [],
    "dates": [
     "12/30"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797313729000,
+   "time": "2026-12-15 13:48",
+   "title": "太妍宣布重返台北大巨蛋！2027年4月開唱　搶票時間、票價曝光",
+   "source": "噓！星聞",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HUTNDWmg5T1QtSnA4Zzc2eG91UVdjbTNJd0hTMm13YVM5STllWUdlcm00dkE1S1hEcHh0YzFnUUdfUmlNbHlZM3NldEt2WW9jc3pWWmthX3VYZ9IBX0FVX3lxTE51ZVlNd0NWUjFFQUMyY09Sems4LXRJX1RlTFI3NWpBUnN4a1hCSlFZNkhZMFBKdHBzWDVIUkw5Ukh2SDRaLWVndGE5cEdYSXh3LVdLanZNUUhNcVJCQzZj?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "id": 1475,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "太妍宣布重返台北大巨蛋",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北大巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "uses": [
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "2027年4月"
    ],
    "note": "",
    "new_venue": "",
@@ -6965,6 +7449,51 @@
    "rejected": false
   },
   {
+   "ts": 1796716800000,
+   "time": "2026-12-08 16:00",
+   "title": "田馥甄《要去什麼地方》12/12小巨蛋開唱 6場時間、取票與實名入場須知",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNaUJlVGJCZDNQWGRhVGdkd2JvdmNEWmFVR3N0eXo4WHk1Q2JaWnFKLTNxMzhCUmtXUEcwcXRJeUNBU3dTMDYyMnRPRDctMDJtVDRXM0g4S0JFNVcyV3JRNmdzd2xGVWJxdmtkVnlEZ0dHRzVabGl1RWNPNmJyNTVIVWgzZ2JBR1d1Tjdsc2Q3QlFNa2U5S0p6WlZuQWd2SmpoaE14TW1kazhkQlRJLTVIM2IwM3BVNzF5MUJ5SHh1bkdxbDgwamJNSVZzd2trTk10OEdJazJkc09HUkhQSUpTMENQRGYyaGg3WldfTG44T0JNYTM0c0RkbTJjUmMwbzJBZjRGZU51ZDFMbUNnS0lVazVVaFBqcmFZOEptLVpSZVVSNFpfalEzVGhnR0stZ2lUb0lVX3ZmS0dRYVJXa1lJWnZHclZ4elo1WDhVZlUtTQ?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "id": 1474,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "要去什麼地方",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "台北小巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "松山區",
+   "venue_type": "體育／大型場館",
+   "uses": [
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "12/12"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
    "ts": 1796716068000,
    "time": "2026-12-08 15:47",
    "title": "《祕密的偶像公主》主題專門店開幕！12/12 起限量贈送台北101 主題卡片《ひみつのアイプリ》",
@@ -8841,6 +9370,47 @@
    "capacity": [],
    "dates": [],
    "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1796544000000,
+   "time": "2026-12-06 16:00",
+   "title": "台灣閱讀節中正紀念堂開幕 逾150項活動打造多元閱讀體驗",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5nN2M0TGJnQmtFN3p6T21ObXFFVHpKN2prMzhwcm82WUcyclJ3MzNiWmZacFI2alNBRVdMMTFiSllaZXN3X0paZGgtdXVBQlZHNVE?oc=5",
+   "query": "台北 新 活動場地 開幕",
+   "group": "newvenue",
+   "id": 1473,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "台灣閱讀節中正紀念堂開幕 逾150項活動打造多元閱讀體驗",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "中正紀念堂"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "中正區",
+   "venue_type": "古蹟／公有場地",
+   "uses": [],
+   "events": [
+    "新開幕・啟用"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "新開幕・啟用",
    "new_venue": "",
    "dup_of": null,
    "low_media": true,
@@ -11810,6 +12380,47 @@
    "dup_of": null,
    "new_venue": "",
    "low_media": false,
+   "rejected": false
+  },
+  {
+   "ts": 1796284800000,
+   "time": "2026-12-03 16:00",
+   "title": "TWG Tea台北101旗艦店改裝：外帶茶買一送一、茶香冰品回歸",
+   "source": "moonvoke.com",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9fVkUzSmFBemJvbVpBTWRwT2VlX1A4SE04aERCVjdIZFl0LVdCbWNqWWdJd0xrUUp0Rm9pM2VyRDlLZ0JOTk9KMWt3WUYzX2hFbWxYWUJHNERoSEtMTFNKaV9fTHlSMXFYdEJoR1VtclQ2d05jVTBuMXpR?oc=5",
+   "query": "精品 台北 快閃",
+   "group": "luxury",
+   "id": 1472,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "TWG Tea台北101旗艦店改裝",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北101"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "百貨／商場",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1143,
+   "low_media": true,
    "rejected": false
   },
   {
@@ -16092,6 +16703,48 @@
    "rejected": false
   },
   {
+   "ts": 1795756703000,
+   "time": "2026-11-27 13:18",
+   "title": "沈伯洋車掃第二站肥皂箱 北藝中心（ 鏡新聞 ）1126",
+   "source": "美洲台灣日報",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XZmMxMlNSZ1AtMm9oLUJUQ2JkTFozVU82Wm9CUkwxd0FCNVVRcFg4MUNCbWhua1RVYVdjNFVOMlcyUTBCNEI1aHRmcVktSUhMTjVYR1dYOHZGdlB6YVZTbUlheHU3MGNTVUZyMkJ2ODlwY0JTY1M0?oc=5",
+   "query": "(\"臺北表演藝術中心\" OR \"北藝中心\" OR \"台北國際會議中心\" OR \"TICC\" OR \"富邦國際會議中心\" OR \"富邦會議中心\")",
+   "group": "competitor",
+   "id": 1471,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "臺北表演藝術中心",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "沈伯洋車掃第二站肥皂箱 北藝中心（ 鏡新聞 ）1126",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "臺北表演藝術中心"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "士林區",
+   "venue_type": "劇場／表演廳",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
    "ts": 1795756443000,
    "time": "2026-11-27 13:14",
    "title": "沈伯洋車掃抵北藝中心 與眾人自拍合影 (圖)",
@@ -19075,6 +19728,49 @@
    "new_venue": "",
    "dup_of": null,
    "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1795507200000,
+   "time": "2026-11-24 16:00",
+   "title": "看台北101跨年派對還可預約！4家飯店最低1980元起 摸彩抽住宿券 | 美食旅遊 | 生活",
+   "source": "NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14NXlCRGJ2LVZqWWF6WnpQMzdpYmxUXzduaGtmTlhTcEwxak5ZdlhKMm9vaFVqVTdXSHcyNmdXUGZ5Q242V3R0UXJtTVo?oc=5",
+   "query": "台北 宴會廳",
+   "group": "venue",
+   "id": 1470,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "看台北101跨年派對還可預約",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北101"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "百貨／商場",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [
+    "1980元"
+   ],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1109,
+   "low_media": false,
    "rejected": false
   },
   {
@@ -62573,13 +63269,13 @@
   }
  ],
  "last_run": {
-  "time": "2026-12-17 11:42",
+  "time": "2026-12-18 10:55",
   "mode": "daily",
   "queries": 59,
   "failed_queries": 0,
-  "fetched": 1549,
-  "added": 14,
-  "excluded": 1212,
+  "fetched": 1523,
+  "added": 16,
+  "excluded": 1179,
   "too_old": 0,
   "removed_by_rules": 0,
   "promoted_from_excluded": 0

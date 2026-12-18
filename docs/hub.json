@@ -1,27 +1,63 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-17T11:42:05+08:00",
- "updated": "2026-12-17 11:42",
+ "generated_at": "2026-12-18T10:55:57+08:00",
+ "updated": "2026-12-18 10:55",
  "window_days": 30,
  "counts": {
   "news": 418,
   "venues": 47,
-  "competitor": 281,
+  "competitor": 280,
   "luxury": 19,
-  "moves": 34,
+  "moves": 35,
   "new_venues": 3,
   "new_venues_7d": 1
  },
  "competitor": [
   {
    "date": "2026-12-17",
-   "title": "南港六福萬怡春酒搶訂！早鳥享紅酒啤酒暢飲 抽抽樂增添懷舊趣味",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNcndvSlFoc1Y2NElMaGhfLS1oMmRjZW5qcm5iTi0yQzNwallLR2Y0eWlJUUVQMDk5a3dUdTcteERpQTEyMUt3eWR4Rm9XeW9hS0lWVWFTSzNQaVNtTE9rR281QWxCb2w0UXVVeEpGdnJWOHNHeVdVS3pqdlVRRmhxaE1ZVldfdF9Wcl9XZGt2dHk2dGJaV0l4NWZZNDhYSnEzLXhpcW9iT2dPc1FvMWpnSXJ1aFR6bUtab2owWG81Vy11cDJ2Tkk5MEpXM2lWMUdLSEktcEVXTzdYVTdwbHRwNTd5TjNka2V1VE41Mm1mWEUyaDNVSkdQRXNiMGZHN2xqSWNvcG9vVzJ4VUpRamtEdEU5NEhRdjUtRlVZYXozTDhMM2dOR2VSTGtDVVFvWVFjNDZjSzQzUTlHNEFwNnExYWpvaTJVbC1fZFVTa19mRzVtTFdieUFTZURlMmhnZnBrNmlfeFROcTlpSDJweG91eW5XS2QzejhNMmkyLVJVTWdxMkhTMHcxWk5xSlpZUHNfLUF0aWFCNlQyZw?oc=5",
+   "title": "Akira Back Taipei跨年派對嗨翻！臺北洲際「訂一餐玩兩場」帝王蟹腳套餐暢飲、每人送HEAVENSAKE清酒再看101煙火",
+   "source": "Niusnews妞新聞",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54T2hoV2tObHdVdEJLYlJwWVlrYlFDS1dUaXlveWFoZUJtcC1neUlPQzdRcjRLNlhzWVBBalF1dUxZREdTU3lCRGV5WQ?oc=5",
+   "venue": "臺北洲際酒店",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "訂一餐玩兩場",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "台北六福萬怡春酒早鳥開跑 1/8前預訂享紅酒或啤酒暢飲",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XeThGOHVaYkJGNEF0UWtMRnNTV3JJWFdVTWRUVlhvbGtXaV9ZZUo5Z0RCTkVnSHFHTXpYSDNjc3JlMDlIOGY0eDZHN3BXODZNdGc?oc=5",
    "venue": "台北六福萬怡酒店",
    "tier": "其他",
    "district": "南港區",
-   "event": "南港六福萬怡春酒搶訂",
+   "event": "台北六福萬怡春酒早鳥開跑 1/8前預訂享紅酒或啤酒暢飲",
+   "organizer": "",
+   "event_type": "尾牙春酒"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "台北松菸24小時書店｜《喵咪的怪獸新室友》新書分享會",
+   "source": "迷誠品",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jNUMyMUFPeW4zMl9jbENWNUFGOTJmcTJXUzJiT0hvNDVXSHNTcnAwbldwQTVTODhjSGZTWGRDYlZtN2ptX0lrYjgyUzA5QmhldmVYNVZfQTZVd3NMb3FF?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "喵咪的怪獸新室友",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "六福萬怡推2027春酒早鳥 1月8日前訂2、3月宴席可選暢飲",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3RXhtQ0tFVUNraXVCLVBJZHM1UXVTeFNTUWRTMU5vRGVzSGJIaFFZY1NpeVRIM0N5bEFJWlpjb052N3RoRXBfMVpYenlsdm5lR0E?oc=5",
+   "venue": "台北六福萬怡酒店",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "六福萬怡推2027春酒早鳥 1月8日前訂2、3月宴席可選",
    "organizer": "",
    "event_type": "尾牙春酒"
   },
@@ -34,18 +70,6 @@
    "tier": "其他",
    "district": "南港區",
    "event": "專訪台北流行音樂中心董事長梁序倫 帶你神遊北流常設展2.",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "台北 101 煙火倒數新選擇！臺北洲際推 8 種跨年提案",
-   "source": "CARTURE 車勢文化",
-   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNWnBYX0ZrUVE5cmxuLW5TZmNJQnprT0JjUS1hSE5TX0VZUjU3ai1IUElLTFdBd1pOaGI1OUJ3MWx1WUQ2WHNwR3o4VFhMRDlkZEhRSjdqRm80b1VhUkRuNEIyWDB1NDNORFNieHlydWllVkI1NExaQ2dlb0M2Mms2VzN2c0JOdEhFZHFjV3pXMWhGWTFrWm1zeVI1X3c3MlNYMVRVRTJKb1Q4NkhMcHBrblF2LWtCSVNsYjZSbHJ4N0RWQ0Z0bjA3S0FDQnRpVEllYnFQaExiMWtBS0ZXbWE3S0l6NlJ5OEhURUNsZTlPYWVjd3RvSGtLSnhrZ1Y3dmNKVDZfZVUyMGhHSUl2aVVrYkU3MWI2eXRVRjVNT1BBMlNmNENqdURZSUI1eldObHBRWVh2bUhCeXdWamxPRDNEclNtSmdqaTZzd1pyWWw4YnhMVklpbmdQdEVJZi1aOTlRamc?oc=5",
-   "venue": "臺北洲際酒店",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "台北 101 煙火倒數新選擇",
    "organizer": "",
    "event_type": "活動"
   },
@@ -108,30 +132,6 @@
    "event": "懷德居",
    "organizer": "",
    "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "我是機車少女發片前夕松菸快閃 超近距離演出嗨翻500歌迷",
-   "source": "鏡週刊Mirror Media",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wR1ZQd2xKNTRpcFJoSE5tejNYVE1ILVp3Nlg0TFFYNUFlMTVJYTFJSkIwcFN4eU5kMEVXWTQ1eGVNU2ROOFpkYXFRTWhPdXRkSlNEdnhDTG5RS09JdTNIYUVEXzg?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "我是機車少女發片前夕松菸快閃 超近距離演出嗨翻500歌迷",
-   "organizer": "",
-   "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "北藝中心 2027年 1-3月節目行事曆與異動公告",
-   "source": "● 臺北表演藝術中心●",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1Zcm1xUXg0SjJKZThUdzNUSjRCa0xuSkFQNXFodXViTW5EQ1JEQl9MVDViRlY2VF96NnFKNThzX3hBbjhyNElv?oc=5",
-   "venue": "臺北表演藝術中心",
-   "tier": "主要",
-   "district": "士林區",
-   "event": "北藝中心 2027年 1-3月節目行事曆與異動公告",
-   "organizer": "",
-   "event_type": "活動"
   }
  ],
  "luxury": [
@@ -334,7 +334,7 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 103
+   "count": 101
   },
   {
    "venue": "台北大巨蛋",
@@ -342,7 +342,7 @@
   },
   {
    "venue": "台北流行音樂中心",
-   "count": 29
+   "count": 28
   },
   {
    "venue": "台北國際會議中心",
@@ -354,7 +354,7 @@
   },
   {
    "venue": "南港展覽館",
-   "count": 21
+   "count": 20
   }
  ],
  "similar": {
