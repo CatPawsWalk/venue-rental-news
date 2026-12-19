@@ -1,18 +1,42 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-18T10:55:57+08:00",
- "updated": "2026-12-18 10:55",
+ "generated_at": "2026-12-19T10:52:11+08:00",
+ "updated": "2026-12-19 10:52",
  "window_days": 30,
  "counts": {
-  "news": 418,
-  "venues": 47,
-  "competitor": 280,
-  "luxury": 19,
-  "moves": 35,
+  "news": 426,
+  "venues": 48,
+  "competitor": 284,
+  "luxury": 20,
+  "moves": 34,
   "new_venues": 3,
-  "new_venues_7d": 1
+  "new_venues_7d": 0
  },
  "competitor": [
+  {
+   "date": "2026-12-18",
+   "title": "【攤位圖】松菸「毛孩藝術生活節」12/18 連 3 天登場！30 組品牌、創作者出攤貓城堡、鼻紋銀飾工作坊一次看",
+   "source": "上報Up Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZYldJWjNEVkZQdDduYlREekk4c0J6emRQUFJZUHJBRGIzSE4xRXItRUdaUGhYbnVrRENCYVVqMTNLUUg2ak1DNm5xWjNvNFJaWDV2WGVPaTYtcFU?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "攤位圖",
+   "organizer": "",
+   "event_type": "講座課程"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "離婚藍正龍3年近況公開！周幼婷在松菸擺攤賣包包 手藝不輸精品 | 戲劇 | 娛樂",
+   "source": "NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ad3NFV2dleFlrRHFFY3gwQWQyMGJZdkJKUGJTcU1aNTFWdTZZM2g0R0FJSmpib2JqQmJnb0QyMTBpZHY0TkpkM0hGR2w?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "離婚藍正龍3年近況公開",
+   "organizer": "",
+   "event_type": "活動"
+  },
   {
    "date": "2026-12-17",
    "title": "Akira Back Taipei跨年派對嗨翻！臺北洲際「訂一餐玩兩場」帝王蟹腳套餐暢飲、每人送HEAVENSAKE清酒再看101煙火",
@@ -36,18 +60,6 @@
    "event": "台北六福萬怡春酒早鳥開跑 1/8前預訂享紅酒或啤酒暢飲",
    "organizer": "",
    "event_type": "尾牙春酒"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "台北松菸24小時書店｜《喵咪的怪獸新室友》新書分享會",
-   "source": "迷誠品",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jNUMyMUFPeW4zMl9jbENWNUFGOTJmcTJXUzJiT0hvNDVXSHNTcnAwbldwQTVTODhjSGZTWGRDYlZtN2ptX0lrYjgyUzA5QmhldmVYNVZfQTZVd3NMb3FF?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "喵咪的怪獸新室友",
-   "organizer": "",
-   "event_type": "活動"
   },
   {
    "date": "2026-12-17",
@@ -87,30 +99,6 @@
   },
   {
    "date": "2026-12-16",
-   "title": "進擊的巨人快閃店12/30松菸免費入場！巨人抱枕、抽卡機與滿額明信片亮點",
-   "source": "輕旅行",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBlOU9YSFlVcXpfaXZjQTBtdlVER1p2aW1VWkJ6V2FWN1h5YUYtZVJibG9HR1BZNG4xcnJ1TXRaSFI4bEcxWWlPenpjd0Q0Zw?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "進擊的巨人快閃店12/30松菸免費入場",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "北流《潮台北TMEX ＆ JAM JAM ASIA》獲2026 Taiwan Design BEST100肯定",
-   "source": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwbE9XRjhXNzl4M3dBNDVqcmxNMXVPdk9WaFZLVTNqRE1ZU2E2VE5TQUhZWFBfaVZJN0RTVXFOc0pUZERudWl2MUF1TlRNVjFXNVJsRnpmZUlnQXh0ZEhB?oc=5",
-   "venue": "台北流行音樂中心",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "潮台北TMEX ＆ JAM JAM ASIA",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-16",
    "title": "唐治平現身南港展覽館！消瘦到像竹竿…低聲自言自語 女友護愛舉動全被拍",
    "source": "緯來新聞網",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNXAyXzNmSGJoUUtEVEc3dTR1OUNEZC13NjJIODM1M29FUDhsdU42ZVNTM3dzSjFRNFlwalFYd19FV19acmhlUVo3Z0ZiazFMUWVXaXF5bkFJZlRxYU9fdFRxNk9KQVNWMHN1WjNJR1RtU2I1Y2lwb3FHNEFVVEJlNlZvYVZrdw?oc=5",
@@ -120,6 +108,18 @@
    "event": "唐治平現身南港展覽館",
    "organizer": "",
    "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "AKMU台北加場1/17北流開唱 12/18會員預購 12/19ibon開賣",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xLXFKbnN5Z1dJcFpla2Q5cm1oUnBIMnFWankydmxhX09OUDUwbE8tVlVaSGZqblZiZnlwblpkVmNNOHVFTDNtV0c4bV9qWDdrZnc?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "AKMU台北加場1/17北流開唱 12/18會員預購 1",
+   "organizer": "",
+   "event_type": "演出・演唱會"
   },
   {
    "date": "2026-12-16",
@@ -135,6 +135,17 @@
   }
  ],
  "luxury": [
+  {
+   "date": "2026-12-19",
+   "title": "梵克雅寶彩蝶飛進微風信義 攜手藝術家構築北歐花園 蝴蝶系列珠寶捎來新年祝福",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oSFRFZHNuUEFNZ3IzQkh5UTEzc0NxS1ZqaElydmtsVExDeG41RzJfb1pmcTFJWFlPSDVnRUQ4RDVDSmJreVhDbjA4bkhORDVx0gFWQVVfeXFMUHFxQkg3dlo1eldzRExFRzZyVGFYdU5MNnJ6X3lJdldZaXM0Q1oyNC03N1l6YWJHdHdocWlzX0tDN2dUb3BVLS14Xy1Nc044WFJaMlVWcHc?oc=5",
+   "brand": "Van Cleef & Arpels",
+   "event": "梵克雅寶彩蝶飛進微風信義 攜手藝術家構築北歐花園 蝴蝶系",
+   "venue": "微風信義",
+   "district": "信義區",
+   "event_type": "活動"
+  },
   {
    "date": "2026-12-09",
    "title": "麗晶精品耶誕購物節12月17日登場 晶華三層樓LV聖誕樹成焦點",
@@ -170,9 +181,9 @@
   },
   {
    "date": "2026-12-06",
-   "title": "亞洲最大！LOEWE《聖誕夜驚魂》聖誕樹　Cafuné大巨蛋獨賣禮盒",
+   "title": "亞洲最大！LOEWE《聖誕夜驚魂》聖誕樹 Cafuné大巨蛋獨賣禮盒 | 生活消費 | 生活",
    "source": "NOWnews今日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4taU1IakxvUDlRS1hRb1RfSFpkVEo1RGxGUXNhYjJjYVhHU3Z4WnJuTlA1UjFaSi1HRWxYTWVlUUNLNE9pZHVVa3FyS3dQbnprd2fSAVJBVV95cUxOLWlNSGpMb1A5UUtYUW9UX0haZFRKNURsRlFzYWIyY2FYR1N2eFpybk5QNVIxWkotR0VsWE1lZVFDSzRPaWR1VWtxckt3UG56a3dn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OV0d0Qk1DTXd1SHBvRGxNTDhWRy1uc0lWa0N6Q1FVRFVQZkNtc2J5UFpQMUVobVRPQVdSNWo3U2g1MmF4MHlDRkdVZmc?oc=5",
    "brand": "Loewe",
    "event": "聖誕夜驚魂",
    "venue": "台北大巨蛋",
@@ -231,17 +242,6 @@
    "brand": "Cartier",
    "event": "台北101卡地亞美洲豹非凡之旅登場 12米法式雪景聖誕樹",
    "venue": "台北101",
-   "district": "信義區",
-   "event_type": "聖誕裝置・打卡"
-  },
-  {
-   "date": "2026-11-19",
-   "title": "BELLAVITA寶麗廣塲Dior金色薑餅聖誕樹登場！7米高金緻夢想工坊、拍貼機與法式卡片全攻略",
-   "source": "moonvoke.com",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZDlFX1ZuODhSYVQ5UEdQVXZpT1hERHQ0RXB5bTFIa3hRRS10V3loR25XT0VSZzd0WGFIcW5kckwzdDJoMndCUEJQZEFsbWh0TjVreDVnWUFhVGZnVFdESy1EaWhGY0RXdEVJY3d1OWc4RUVlTUNVUi13WGZPWnJ3Vg?oc=5",
-   "brand": "Dior",
-   "event": "BELLAVITA寶麗廣塲Dior金色薑餅聖誕樹登場",
-   "venue": "寶麗廣塲",
    "district": "信義區",
    "event_type": "聖誕裝置・打卡"
   }
@@ -306,7 +306,7 @@
    "district": "信義區",
    "venue_type": "體育／大型場館",
    "reason": "新開幕・啟用",
-   "fresh": true
+   "fresh": false
   },
   {
    "date": "2026-12-07",
@@ -334,11 +334,11 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 101
+   "count": 105
   },
   {
    "venue": "台北大巨蛋",
-   "count": 70
+   "count": 71
   },
   {
    "venue": "台北流行音樂中心",
