@@ -1,39 +1,51 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-19T10:52:11+08:00",
- "updated": "2026-12-19 10:52",
+ "generated_at": "2026-12-20T10:34:49+08:00",
+ "updated": "2026-12-20 10:34",
  "window_days": 30,
  "counts": {
-  "news": 426,
-  "venues": 48,
-  "competitor": 284,
-  "luxury": 20,
-  "moves": 34,
-  "new_venues": 3,
+  "news": 414,
+  "venues": 47,
+  "competitor": 275,
+  "luxury": 19,
+  "moves": 31,
+  "new_venues": 2,
   "new_venues_7d": 0
  },
  "competitor": [
   {
-   "date": "2026-12-18",
-   "title": "【攤位圖】松菸「毛孩藝術生活節」12/18 連 3 天登場！30 組品牌、創作者出攤貓城堡、鼻紋銀飾工作坊一次看",
-   "source": "上報Up Media",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZYldJWjNEVkZQdDduYlREekk4c0J6emRQUFJZUHJBRGIzSE4xRXItRUdaUGhYbnVrRENCYVVqMTNLUUg2ak1DNm5xWjNvNFJaWDV2WGVPaTYtcFU?oc=5",
-   "venue": "松山文創園區",
+   "date": "2026-12-20",
+   "title": "大巨蛋旁迎接2027！臺北洲際酒店七大餐飲品牌跨年派對登場",
+   "source": "壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnE2SDF6R1had1I4RUNsM09vVGdiTFJ0eWVsQ0tZZEo5OThFUkMzU0Q3dldTQ0tCd0hVVFUwYWloZjRDQms1S2gxTGZ0blpwaWplU0dPbDlmNWQwVndrbUdyWldLSm9ZdXlMZ2JyRjd4S2JKV1lmUVhBbzQ2akNmbXNtTmU?oc=5",
+   "venue": "臺北洲際酒店",
    "tier": "主要",
    "district": "信義區",
-   "event": "攤位圖",
+   "event": "大巨蛋旁迎接2027",
    "organizer": "",
-   "event_type": "講座課程"
+   "event_type": "活動"
   },
   {
-   "date": "2026-12-18",
-   "title": "離婚藍正龍3年近況公開！周幼婷在松菸擺攤賣包包 手藝不輸精品 | 戲劇 | 娛樂",
-   "source": "NOWnews今日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ad3NFV2dleFlrRHFFY3gwQWQyMGJZdkJKUGJTcU1aNTFWdTZZM2g0R0FJSmpib2JqQmJnb0QyMTBpZHY0TkpkM0hGR2w?oc=5",
+   "date": "2026-12-19",
+   "title": "周幼婷離婚罕露面「松菸擺攤賣手作包」價格曝光　好友心疼曝近況",
+   "source": "ETtoday星光雲",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiRC1WOEg5N1FKYkUyaGduYzRfRnRTY2VXVG9kX1dVZm96VGswdk91MC00SW42M0NNcnVjZlRaS3YwTjRzaHdKLU9yMlU4Z9IBTEFVX3lxTFAzOF9oVlI4ZzV2ZkV6WDVwM0c1b1UwaXRDNlhheHM5eGNGUGRtYmdYUmg5SGlRU3lSYmctWE1iZ3htV1NWdGdoTThaN2M?oc=5",
    "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "離婚藍正龍3年近況公開",
+   "event": "松菸擺攤賣手作包",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-19",
+   "title": "THEiCON潮玩展松菸登場！LABUBU之父參展 地點、時間、票價一覽 | 動漫 | 電玩",
+   "source": "NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QeW1TQkQxbWoyVC1RNEFtS0NqOEFnSTdGMkNZVk11eDlDdVh5WVpUejExU2FlS2Y0Ty05RFNwRnl2dU43bGhNR3JqYWU?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "THEiCON潮玩展松菸登場",
    "organizer": "",
    "event_type": "活動"
   },
@@ -120,18 +132,6 @@
    "event": "AKMU台北加場1/17北流開唱 12/18會員預購 1",
    "organizer": "",
    "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "世界級名椅齊聚新北市藝文中心 「懷德居」創校20周年特展",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JeklmTFNFbkFHNDBOa0IzSHZ1VUY1b1J6LUVfdldFbGFVOGxNRlNVQjI2eWpxLWVXNzRQRWRYS0lZb2UxYUVjcFBwSXN1UWQ5NXZhNzNn0gFWQVVfeXFMTkl6SWZMU0VuQUc0ME5rQjNIdnVVRjVvUnotRV92V0VsYVU4bE1GU1VCMjZ5anEtZVc3NFBFZFhLSVlvZTFhRWNwUHBJc3VRZDk1dmE3M2c?oc=5",
-   "venue": "新北市藝文中心",
-   "tier": "其他",
-   "district": "板橋區",
-   "event": "懷德居",
-   "organizer": "",
-   "event_type": "展覽・市集"
   }
  ],
  "luxury": [
@@ -318,27 +318,16 @@
    "venue_type": "飯店宴會廳",
    "reason": "第一次出現的場地（名單外，請確認）",
    "fresh": false
-  },
-  {
-   "date": "2026-11-19",
-   "title": "2027全台新開幕酒店盤點！台灣首間「溫德姆花園酒店」、安達仕酒店插旗台北&台中",
-   "source": "Harper's BAZAAR",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXNhRDFBNHBqU2RrVkEwZHRNRzBmWG9ZT1pCbEFBdm5HMHhTNGZOQVl3dkQtQmdVZWJDNHBfdlM1LVIwS1FsZ0RjaEZMSzBEUklDVTN4b3g0ckpjVENwZ2dXbUczcDQzNE5nOTA2ZDdTbVRyM3hWRkMzQnBMY25CR1d1MDR5b1JwX2k4b1FFMXljUQ?oc=5",
-   "venue": "溫德姆花園酒店",
-   "district": "台北市",
-   "venue_type": "飯店宴會廳",
-   "reason": "新開幕・啟用",
-   "fresh": false
   }
  ],
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 105
+   "count": 99
   },
   {
    "venue": "台北大巨蛋",
-   "count": 71
+   "count": 69
   },
   {
    "venue": "台北流行音樂中心",
@@ -346,14 +335,14 @@
   },
   {
    "venue": "台北國際會議中心",
-   "count": 28
+   "count": 27
   },
   {
    "venue": "台北101",
-   "count": 24
+   "count": 25
   },
   {
-   "venue": "南港展覽館",
+   "venue": "臺北表演藝術中心",
    "count": 20
   }
  ],
