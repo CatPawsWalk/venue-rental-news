@@ -1,6 +1,176 @@
 {
- "updated": "2026-12-20 10:34",
+ "updated": "2026-12-21 10:53",
  "news": [
+  {
+   "ts": 1797819900000,
+   "time": "2026-12-21 10:25",
+   "title": "田馥甄小巨蛋最終場！Selina藏身搖滾區大方出手 遭笑問「不會要開發票吧」",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQbVBUMkJ4TGhtRXp6SFVfUWg0OWpPODNfYzBGR3lOMHF2dW1VMktVdjdkeG04YS1aX1IzMzNlVXlNZmtCMnF0MlZmRXllcnNkUEIyV185eXE0cFJ4SDBRYWppbm9sWVY2d0E0T01sd2U4OEFyZWY5eVNOV3lXSlRfMk8xNi10bVA5SjF6WkgxRjlZVFNBUW5fWTlndVl1cktDVkM5UUYycE5od05XbU1seE1ZNkZKX3QwMzdsZGg3dnJsbS1uMDZUaHItMG5maXUxc3djcG5SQnJlbEw3Q3l4QXJVeWt5aE1ENnUwd05RUHpWYjFJSWVkSUhKa1ViYW9DQ083ckFoR1BNYVl3TFhtdGFsM2dQa0NBSTdBV3ZKcEstdm1yZTd2dXdtaVNTNW5oWHlrbVlOMGVFSHkwdzNoa196bzNmVGRoRXNfamF3?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "id": 1531,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "不會要開發票吧",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "台北小巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "松山區",
+   "venue_type": "體育／大型場館",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797816426000,
+   "time": "2026-12-21 09:27",
+   "title": "歲末最暖鉅獻！寶吉祥《歌之饗宴 17 贊聲 陳怡婷演唱會》TICC 盛大登場",
+   "source": "桃園電子報",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kODU0dFU5Slo1ZEp0UkRfVVBWZm9rNUl5cjRVcEJqTzJ3UEw2cTVlYmpPUDZRTmpCUVotZmc5dG15elJ5MzNTSGozdFM?oc=5",
+   "query": "(\"臺北表演藝術中心\" OR \"北藝中心\" OR \"台北國際會議中心\" OR \"TICC\" OR \"富邦國際會議中心\" OR \"富邦會議中心\")",
+   "group": "competitor",
+   "id": 1530,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北國際會議中心",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "歌之饗宴 17 贊聲 陳怡婷演唱會",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "台北國際會議中心"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "會議中心",
+   "uses": [
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797771257000,
+   "time": "2026-12-20 20:54",
+   "title": "松菸插畫市集超過100攤一次逛！",
+   "source": "WalkerLand 窩客島",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zWVI2bWRPMXI4ZWpFOU5tMGlqVEFmdU5fM3JuX1FNdlctMExZSGY3RVlxODl5OHIwSWpqMTl6ZHlxZ2FLNzMyQnR6N2ZNQkFBbnhjN3N1Ujk?oc=5",
+   "query": "(\"大安福華會館\" OR \"福華文教會館\" OR \"華南銀行國際會議中心\" OR \"松山文創園區\" OR \"松菸\" OR \"松山菸廠\")",
+   "group": "competitor",
+   "id": 1529,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "松菸插畫市集超過100攤一次逛",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [
+    "展覽・市集"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797768540000,
+   "time": "2026-12-20 20:09",
+   "title": "新北美術館年度壓軸大展「無主之歌─在廢墟與體系之間」探討當代關係",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxOa21fcnpqemVfR3czZVc1YUJVVFBtaU4tSWJuTV83bjcxVEdDSDE3ZEduUmRpZGEwS3Z2ZUhEWkpNNjg4bnVMUVROWmtsbTBIcXlXNkl0NFpSOHFfMGhMRFFSOFozYUtQQWVsWVBUc2xsY2VPQmFWOXUwck5NMElselFuMHJ5Zms1N2wzdERMcF9IYlJpQkRXSzdSMHNrRjVPdG0zT1Bna0VCNklYVWphZ09RMjZZSFI2TWVTcm9reXhUdHl0WVdMUFlMZW5fMHpINVpvaXZhNjdHTVlWaWtOSGdIUHJ5cDBkcE5sN2JYcHFkUUlMNktXSWZaUDkyMmdYT1k2VHpVZUF3RGFoOFpXZENpUkJJNjI5VkZXN2FiQ0txSFdkdjBXS3dBbHJ5LTVsRWRrVndoR3dRcGZHVlkyT2xTYW1BNzRhbjhhUEVyTDZCeFVpajJuNEdqVXNvaTVGWUQ3aHZiOURZWWctY1llRTMtdlJSdFRESWZOdl9mM3hDYkZfbWszRVd1d003ektaVkJJdnh3V3Y0N3NmNU1kLWMtaThGZmFCeVhCVkkxdW1Oems?oc=5",
+   "query": "新北 展覽館",
+   "group": "venue",
+   "id": 1528,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "無主之歌─在廢墟與體系之間",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "新北市美術館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "新北市",
+   "district": "鶯歌區",
+   "venue_type": "藝文空間",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": false,
+   "rejected": false
+  },
   {
    "ts": 1797724800000,
    "time": "2026-12-20 08:00",
@@ -1118,6 +1288,49 @@
    "rejected": false
   },
   {
+   "ts": 1797490200000,
+   "time": "2026-12-17 14:50",
+   "title": "本週六限定！北美館全館免費入場：展覽免費看、互動藝術表演一起玩，坂本龍一限定玻璃扭蛋同步開賣",
+   "source": "Marie Claire 美麗佳人",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjR1NCajN4TTMwby1Udk8wMEtPZE1iX19qY25SR2dDbHhfRy0tb3p5eUZISGh2SVY4dFJFSmF6djA3R0MySHk5SnNFdjEzQ1VnTGh0enR2ZmFKdy1zd0pB?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "id": 1527,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "本週六限定",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "臺北市立美術館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "中山區",
+   "venue_type": "美術館／博物館",
+   "uses": [
+    "展覽・市集"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
    "ts": 1797478920000,
    "time": "2026-12-17 11:42",
    "title": "六福萬怡推2027春酒早鳥 1月8日前訂2、3月宴席可選暢飲",
@@ -1554,6 +1767,50 @@
    "new_venue": "",
    "dup_of": 1494,
    "low_media": false,
+   "rejected": false
+  },
+  {
+   "ts": 1797392906000,
+   "time": "2026-12-16 11:48",
+   "title": "「懷德居」創校20週年特展 世界級名椅齊聚新北市藝文中心",
+   "source": "國立教育廣播電台",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KOEdQWVpVbFA5MzlBTG53V2JXMDlkT1RZcUVSU3F4bG5TNnV5b0dYSWJZSGFhYXBBOE9NQjhRUDBHWWN6WThGMnFHaWJTWHBUYVA3NWF0YVpfVFIxS1hDMFVuVml2WXVmTEpmMlVn?oc=5",
+   "query": "(\"三創生活園區\" OR \"台北國際藝術村\" OR \"空總臺灣當代文化實驗場\" OR \"板橋435藝文特區\" OR \"新北市藝文中心\" OR \"南港展覽館\")",
+   "group": "competitor",
+   "id": 1526,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "新北市藝文中心",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "懷德居",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "新北市藝文中心"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "新北市",
+   "district": "板橋區",
+   "venue_type": "劇場／表演廳",
+   "uses": [
+    "展覽・市集"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1450,
+   "low_media": true,
    "rejected": false
   },
   {
@@ -12939,7 +13196,7 @@
    "capacity": [],
    "dates": [],
    "note": "",
-   "dup_of": 677,
+   "dup_of": 1524,
    "new_venue": "",
    "low_media": false,
    "rejected": false
@@ -12984,7 +13241,7 @@
    "dates": [],
    "note": "",
    "new_venue": "",
-   "dup_of": 677,
+   "dup_of": 1524,
    "low_media": false,
    "rejected": false
   },
@@ -13068,7 +13325,7 @@
    "dates": [],
    "note": "",
    "new_venue": "",
-   "dup_of": 677,
+   "dup_of": 1524,
    "low_media": false,
    "rejected": false
   },
@@ -13099,7 +13356,7 @@
    "capacity": [],
    "dates": [],
    "note": "",
-   "dup_of": 677,
+   "dup_of": 1524,
    "sections": [
     "venue",
     "competitor"
@@ -13365,7 +13622,7 @@
    "capacity": [],
    "dates": [],
    "note": "",
-   "dup_of": 677,
+   "dup_of": 1524,
    "new_venue": "",
    "low_media": false,
    "rejected": false
@@ -13409,7 +13666,7 @@
    "capacity": [],
    "dates": [],
    "note": "",
-   "dup_of": 677,
+   "dup_of": 1524,
    "new_venue": "",
    "low_media": false,
    "rejected": false
@@ -13453,7 +13710,7 @@
    "capacity": [],
    "dates": [],
    "note": "",
-   "dup_of": null,
+   "dup_of": 1524,
    "new_venue": "",
    "low_media": false,
    "rejected": false
@@ -13580,6 +13837,96 @@
    "new_venue": "",
    "dup_of": null,
    "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1796284800000,
+   "time": "2026-12-03 16:00",
+   "title": "醫療科技展南港展覽館盛大登場中科攜六家創新醫材廠商亮相- 尋夢新聞",
+   "source": "尋夢園聊天室",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zZlVLTGp5T2RiTkZTcm5YbnRzS2RudzZybFIyM0NndFdRYVI1SjRRcVFuYUFpR1NLZ21UeXFzWU1NNmVBZjZuc3k3RUx6R2RKWWZLRjJwaVd1dw?oc=5",
+   "query": "(\"三創生活園區\" OR \"台北國際藝術村\" OR \"空總臺灣當代文化實驗場\" OR \"板橋435藝文特區\" OR \"新北市藝文中心\" OR \"南港展覽館\")",
+   "group": "competitor",
+   "id": 1524,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "南港展覽館",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "醫療科技展南港展覽館盛大登場中科攜六家創新醫材廠商亮相-",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "南港展覽館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "南港區",
+   "venue_type": "展覽館",
+   "uses": [
+    "展覽・市集"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1796284800000,
+   "time": "2026-12-03 16:00",
+   "title": "俏皮雪人配巨型品牌禮盒超好拍 海瑞溫斯頓聖誕樹降臨台北101",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPa0hLVnR4RzFETms4U3BVMmNmRExibjJOTEY1c3p3RldFQVh4QWsyMlBGeUlDOF82ZDJ1U2sybEhlVEZQUDJIME9fQUpGWndjbWJ4SUFBYm9YaWxzSy1hanNIVTE0NmlWZnJ2ZXlsZFFTWW1BZElKSGhOSTlfekhzdXlWZDhpRGd0V3hzZlkwaWtHTE5Takw1a1dfc2h3Q3RmdXB4aF9FUkhQM1FqSzFWTV80OXhSMEdTNF9DYjBYVkdrelFJRHU1VlI1TV9fSy1OLWFPX01zbDZCdzhocURkdGx6dnNvRkhxM2R3Yy1rWFNLeDY2aTU3TEVvMnJKTWkzazdRamdFc3dtRnpXNlNuZUtmQTBkZWpqb25qSEtqOWh5SE02NFktSXVRSUNGX01VZWpwcWlFZXQtb0NRMEZ6N1V5R2s5ZS1CRXI3NWZBRW5DNERkUkxNWnVoZVl5X1pRUHBfZ1h4enc3WUVGZzdBZG0xTS1DWU1FOVlncEdON0VkQmdTUk83QXRWSWxUTmFi?oc=5",
+   "query": "(Fendi OR Loewe OR CELINE OR Bottega OR Burberry OR Balenciaga OR Valentino OR Delvaux OR Longchamp) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
+   "group": "luxury",
+   "id": 1525,
+   "sections": [
+    "venue",
+    "luxury"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [
+    "Harry Winston"
+   ],
+   "lux_types": [
+    "聖誕裝置・打卡"
+   ],
+   "event_name": "俏皮雪人配巨型品牌禮盒超好拍 海瑞溫斯頓聖誕樹降臨台北1",
+   "event_from": "標題前段",
+   "organizer": "Harry Winston",
+   "venues": [
+    "台北101"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "百貨／商場",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": false,
    "rejected": false
   },
   {
@@ -19907,6 +20254,50 @@
    "rejected": false
   },
   {
+   "ts": 1795593600000,
+   "time": "2026-11-25 16:00",
+   "title": "台北萬豪跨年住房3萬4500元起！保證101煙火房 高空派對同步登場",
+   "source": "壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaGVSWmo0ZnpBVVJ0bTFIajN3Z2pydFFmdTJ3Xzk5RXc0aUs3cWJHT3JncGVzYU82emNXWjBPU0Jwa2R1VE5mdEwyUkNDYkgwRGk3di15TDBSUURnZnJ4OFh2MWJoVmNVT1N6MDZsLXF1WFBPeU4tVXprQVJRWm1VSUpCQ3Y?oc=5",
+   "query": "(\"台北萬豪酒店\" OR \"台北喜來登大飯店\" OR \"台北福華大飯店\" OR \"台北美福大飯店\" OR \"台北文華東方酒店\" OR \"台北六福萬怡酒店\")",
+   "group": "competitor",
+   "id": 1523,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北萬豪酒店",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "台北萬豪跨年住房3萬4500元起",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北萬豪酒店"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "中山區",
+   "venue_type": "飯店宴會廳",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [
+    "4500元"
+   ],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": false,
+   "rejected": false
+  },
+  {
    "ts": 1795575993000,
    "time": "2026-11-25 11:06",
    "title": "台北晶華攜手LV點亮全台飯店室內最高聖誕樹 名廚須賀洋介打造節慶限定套餐",
@@ -20246,7 +20637,7 @@
    ],
    "dates": [],
    "note": "",
-   "dup_of": null,
+   "dup_of": 1522,
    "sections": [
     "venue",
     "competitor"
@@ -21147,6 +21538,52 @@
    "new_venue": "",
    "dup_of": 1109,
    "low_media": false,
+   "rejected": false
+  },
+  {
+   "ts": 1795507200000,
+   "time": "2026-11-24 16:00",
+   "title": "〈台北國泰萬怡酒店引領「彈性婚宴」新風尚！10桌以下小型婚宴全面開放〉彙整頁面",
+   "source": "墨新聞-MORE News",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNeERxS2NzLXVvaWZCYXBobWRVR0ZseHBicEFKc0VFV3p0VVBfRGxudFRhMDFlY1c4VkQ1dHRtcm44dFc0NTlRam51ZGxXbVB6VFZ6U1I1cEl4dGFJM1R3M2w4dHJhaHc4S3lqaTBDOVVnWWVGSExQOXlwSnBCMnNtaE0zZUd4N0VNSTdnakJxNkpwQ21DaWYzbTBaelgtRU05eUl4Z2R4SDYydlRCMmJhc0xkaTlTVEJlcTFXNmJieGt0Vm5Ueng3VWFPT09ROUVGTGhXR1NndUZfVVo0eVY5STFmdTlwb2VuSkxuZFdNc01TTUtpc1lmcVRqN0E3OF92aHdsTjNxbjduZGZ6LUZHOEtZRXZ1ZnRMLWdHdk9RaUxZVnJZRWwyWGROMmh2aGdqVnFKbGZka3ZXMUVnUUFBZmExQk9ZYVZ5QWc?oc=5",
+   "query": "(\"台北國賓大飯店\" OR \"台北遠東香格里拉\" OR \"君品酒店\" OR \"維多麗亞酒店\" OR \"台北國泰萬怡酒店\" OR \"大直典華\")",
+   "group": "competitor",
+   "id": 1522,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北國泰萬怡酒店",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "〈台北國泰萬怡酒店引領「彈性婚宴」新風尚",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北國泰萬怡酒店"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "",
+   "venue_type": "飯店宴會廳",
+   "uses": [
+    "婚宴"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [
+    "10桌"
+   ],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
    "rejected": false
   },
   {
@@ -64822,13 +65259,13 @@
   }
  ],
  "last_run": {
-  "time": "2026-12-20 10:34",
+  "time": "2026-12-21 10:53",
   "mode": "daily",
   "queries": 59,
   "failed_queries": 0,
-  "fetched": 1586,
-  "added": 16,
-  "excluded": 1228,
+  "fetched": 1616,
+  "added": 10,
+  "excluded": 1257,
   "too_old": 0,
   "removed_by_rules": 0,
   "promoted_from_excluded": 0

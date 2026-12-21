@@ -1,18 +1,42 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-20T10:34:49+08:00",
- "updated": "2026-12-20 10:34",
+ "generated_at": "2026-12-21T10:53:16+08:00",
+ "updated": "2026-12-21 10:53",
  "window_days": 30,
  "counts": {
-  "news": 414,
-  "venues": 47,
-  "competitor": 275,
-  "luxury": 19,
-  "moves": 31,
+  "news": 400,
+  "venues": 44,
+  "competitor": 263,
+  "luxury": 20,
+  "moves": 30,
   "new_venues": 2,
   "new_venues_7d": 0
  },
  "competitor": [
+  {
+   "date": "2026-12-21",
+   "title": "歲末最暖鉅獻！寶吉祥《歌之饗宴 17 贊聲 陳怡婷演唱會》TICC 盛大登場",
+   "source": "桃園電子報",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kODU0dFU5Slo1ZEp0UkRfVVBWZm9rNUl5cjRVcEJqTzJ3UEw2cTVlYmpPUDZRTmpCUVotZmc5dG15elJ5MzNTSGozdFM?oc=5",
+   "venue": "台北國際會議中心",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "歌之饗宴 17 贊聲 陳怡婷演唱會",
+   "organizer": "",
+   "event_type": "演出・演唱會"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "松菸插畫市集超過100攤一次逛！",
+   "source": "WalkerLand 窩客島",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zWVI2bWRPMXI4ZWpFOU5tMGlqVEFmdU5fM3JuX1FNdlctMExZSGY3RVlxODl5OHIwSWpqMTl6ZHlxZ2FLNzMyQnR6N2ZNQkFBbnhjN3N1Ujk?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "松菸插畫市集超過100攤一次逛",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
   {
    "date": "2026-12-20",
    "title": "大巨蛋旁迎接2027！臺北洲際酒店七大餐飲品牌跨年派對登場",
@@ -34,18 +58,6 @@
    "tier": "主要",
    "district": "信義區",
    "event": "松菸擺攤賣手作包",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "THEiCON潮玩展松菸登場！LABUBU之父參展 地點、時間、票價一覽 | 動漫 | 電玩",
-   "source": "NOWnews今日新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QeW1TQkQxbWoyVC1RNEFtS0NqOEFnSTdGMkNZVk11eDlDdVh5WVpUejExU2FlS2Y0Ty05RFNwRnl2dU43bGhNR3JqYWU?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "THEiCON潮玩展松菸登場",
    "organizer": "",
    "event_type": "活動"
   },
@@ -120,18 +132,6 @@
    "event": "唐治平現身南港展覽館",
    "organizer": "",
    "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-16",
-   "title": "AKMU台北加場1/17北流開唱 12/18會員預購 12/19ibon開賣",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xLXFKbnN5Z1dJcFpla2Q5cm1oUnBIMnFWankydmxhX09OUDUwbE8tVlVaSGZqblZiZnlwblpkVmNNOHVFTDNtV0c4bV9qWDdrZnc?oc=5",
-   "venue": "台北流行音樂中心",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "AKMU台北加場1/17北流開唱 12/18會員預購 1",
-   "organizer": "",
-   "event_type": "演出・演唱會"
   }
  ],
  "luxury": [
@@ -202,6 +202,17 @@
    "event_type": "聖誕裝置・打卡"
   },
   {
+   "date": "2026-12-03",
+   "title": "俏皮雪人配巨型品牌禮盒超好拍 海瑞溫斯頓聖誕樹降臨台北101",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPa0hLVnR4RzFETms4U3BVMmNmRExibjJOTEY1c3p3RldFQVh4QWsyMlBGeUlDOF82ZDJ1U2sybEhlVEZQUDJIME9fQUpGWndjbWJ4SUFBYm9YaWxzSy1hanNIVTE0NmlWZnJ2ZXlsZFFTWW1BZElKSGhOSTlfekhzdXlWZDhpRGd0V3hzZlkwaWtHTE5Takw1a1dfc2h3Q3RmdXB4aF9FUkhQM1FqSzFWTV80OXhSMEdTNF9DYjBYVkdrelFJRHU1VlI1TV9fSy1OLWFPX01zbDZCdzhocURkdGx6dnNvRkhxM2R3Yy1rWFNLeDY2aTU3TEVvMnJKTWkzazdRamdFc3dtRnpXNlNuZUtmQTBkZWpqb25qSEtqOWh5SE02NFktSXVRSUNGX01VZWpwcWlFZXQtb0NRMEZ6N1V5R2s5ZS1CRXI3NWZBRW5DNERkUkxNWnVoZVl5X1pRUHBfZ1h4enc3WUVGZzdBZG0xTS1DWU1FOVlncEdON0VkQmdTUk83QXRWSWxUTmFi?oc=5",
+   "brand": "Harry Winston",
+   "event": "俏皮雪人配巨型品牌禮盒超好拍 海瑞溫斯頓聖誕樹降臨台北1",
+   "venue": "台北101",
+   "district": "信義區",
+   "event_type": "聖誕裝置・打卡"
+  },
+  {
    "date": "2026-11-30",
    "title": "LOEWE點亮《聖誕夜驚魂》聖誕樹！山本耀司進駐大巨蛋、PRADA春夏這服裝超前衛",
    "source": "udn 女子漾",
@@ -233,17 +244,6 @@
    "venue": "三井LaLaport台北南港",
    "district": "南港區",
    "event_type": "快閃店"
-  },
-  {
-   "date": "2026-11-19",
-   "title": "台北101卡地亞美洲豹非凡之旅登場 12米法式雪景聖誕樹與限定咖啡聚落亮點一次看",
-   "source": "moonvoke.com",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPejF0WXZCbVpKX2d2SDNQa2hRZEtfb2xMYmRVSy1fWi0xM0I3VGtheExBX1loTVlFWTFFNXE2U1dvX01xSW9WVjl3NnNIWEhia2VnazlwNmtkWGF2aHNmNGNOXzI0ZzRlTXZKa1BIWlJDdUtIS3Y1QlI2STBZdWZjdkJuakhTa3M?oc=5",
-   "brand": "Cartier",
-   "event": "台北101卡地亞美洲豹非凡之旅登場 12米法式雪景聖誕樹",
-   "venue": "台北101",
-   "district": "信義區",
-   "event_type": "聖誕裝置・打卡"
   }
  ],
  "moves": [
@@ -323,23 +323,23 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 99
+   "count": 98
   },
   {
    "venue": "台北大巨蛋",
-   "count": 69
-  },
-  {
-   "venue": "台北流行音樂中心",
-   "count": 28
-  },
-  {
-   "venue": "台北國際會議中心",
-   "count": 27
+   "count": 65
   },
   {
    "venue": "台北101",
-   "count": 25
+   "count": 26
+  },
+  {
+   "venue": "台北流行音樂中心",
+   "count": 26
+  },
+  {
+   "venue": "台北國際會議中心",
+   "count": 24
   },
   {
    "venue": "臺北表演藝術中心",
