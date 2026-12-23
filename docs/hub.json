@@ -1,18 +1,102 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-22T12:34:59+08:00",
- "updated": "2026-12-22 12:34",
+ "generated_at": "2026-12-23T11:49:10+08:00",
+ "updated": "2026-12-23 11:49",
  "window_days": 30,
  "counts": {
-  "news": 422,
-  "venues": 45,
-  "competitor": 266,
+  "news": 427,
+  "venues": 44,
+  "competitor": 267,
   "luxury": 23,
-  "moves": 39,
+  "moves": 40,
   "new_venues": 2,
   "new_venues_7d": 0
  },
  "competitor": [
+  {
+   "date": "2026-12-23",
+   "title": "台北松菸24小時書店｜1月活動推薦",
+   "source": "迷誠品",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Y0lKVzVJS2gzMTZKbzBPd3E4aTZHazdNYWZ2cUJXbEs4X3VYbGFzVV83ejJrdldLelhzVkNDMzFzb01Vc0Nra3RhcFIwb3BCQWZoZWFLYkRIQUhJS0dZ?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "台北松菸24小時書店",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "台北國際電玩展2027陣容公開！任天堂與CAPCOM齊聚南港展覽館，早鳥票搶購一空",
+   "source": "mashdigi.com",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ra1ROUnhQMjV4THJnbXFfM19FcUJMOEtYSEk0SDJVMW13VGx4MzAwTHJxYTM4R2ltUGJtVzkxY2FhcFJINGxmbDNlMWtCUmlDZFFudkVSUTRsTWxVYjBYMURob0xRME1GOF9F?oc=5",
+   "venue": "南港展覽館",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "台北國際電玩展2027陣容公開",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "陳怡婷TICC連唱2天兩場完售！蕭煌奇冒雨驚喜現身獻唱！",
+   "source": "JUKSY 街星",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lUWVrZ2FJeU9BSjlxcmFzVUJWVm53VnAzSkI2R1NYeHh2ZEJfRFhVNmpXV3JxVGFDX1l2dTl3YURZc3g0dkFTTTJTX3c?oc=5",
+   "venue": "台北國際會議中心",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "陳怡婷TICC連唱2天兩場完售",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "走進松菸結合直播陪逛！聖誕公益市集吸近4萬人參與 募款額增近三成",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc08xZGRvSXl4QWstWlpYcHVjcWxCUENvY2NCeERZYzlNNVdoMmFWV0VydXRHUW1UTEU0NUxBUHhVSTZqZVpSc1pwYXl6YkFlYThOUEJmNWRfa0xZZHdFbnhveVIzQmx3cFhuMFJpUWpRZWtPVTdNWUJ0SHRHSUZSX3VHSjRabWN0?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "走進松菸結合直播陪逛",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "新春最讚 趣遊動漫2027台北國際動漫節 1/28~2/1世貿一館 熱情登場",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oNDdyc0ZLM2tjYVpCRDgzc25UU1RZM0hOZVRkOUFvSXo2STZUQzg3SnF6YmdZeE5OYkxZVzdvNW5LWEJPakFIbmwxUUw3VF9kR1E?oc=5",
+   "venue": "台北世貿一館",
+   "tier": "其他",
+   "district": "信義區",
+   "event": "新春最讚 趣遊動漫2027台北國際動漫節 1/28~2/",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "臺北文化軟實力獲肯定 北美館、北流、北藝中心奪設計大獎",
+   "source": "墨新聞-MORE News",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SME1RMDVkVzNVU0h3aFczckZQVGRZd2tqenBDeVhmdm9aTUVSSXdwcUVhcnVKNHdOVE50QXYzZWNpQQ?oc=5",
+   "venue": "臺北表演藝術中心",
+   "tier": "主要",
+   "district": "士林區",
+   "event": "臺北文化軟實力獲肯定 北美館、北流、北藝中心奪設計大獎",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "「懷德居」創校20週年特展 世界級名椅齊聚新北市藝文中心 | 大媒體",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jd25RUFdqRVVHNzV0MlFuZW0zamxvYWNpX2FDODRaM1R2VFNCN3hsU1JDMXljOFdLVlFrTUhudGM0Q3VZaVBUN1hoU2VzU05mS2VGVGhn?oc=5",
+   "venue": "新北市藝文中心",
+   "tier": "其他",
+   "district": "板橋區",
+   "event": "懷德居",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
   {
    "date": "2026-12-21",
    "title": "不用飛日本也能吃到LV餐廳！須賀洋介客座台北晶華，3層樓高聖誕樹還有小火車整點出發",
@@ -39,99 +123,15 @@
   },
   {
    "date": "2026-12-21",
-   "title": "黃本蕊尼尼個展「原始療法」松菸登場！34件新作、首次木板畫與1月2日導覽",
-   "source": "輕旅行",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tbi13emhwc0ZwYmRxSnV1YjZnLTcxNVFDNDNlMXk5SXY0eEswMjdLWFJHN1VIMlRxSXZqMXVUajlxZi1TNDNHVVp6eWlkZw?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "原始療法",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "《五月天5525大電影：昨日重現》12/31跨年上映 台北流行音樂中心變身5525電影樂園",
-   "source": "Taiwan News",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJZFJhOHE5QWFxWm5zT05MZTVmOUlVLWh0dnRiOGJUM081Wk1WbnoxcW9sTmViX1lTdy1QaTNEZlFlM3N1TjlNcTR3bEtCVHBiRmJTdlFORkg?oc=5",
-   "venue": "台北流行音樂中心",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "五月天5525大電影：昨日重現",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "歲末最暖鉅獻！寶吉祥《歌之饗宴 17 贊聲 陳怡婷演唱會》TICC 盛大登場",
-   "source": "桃園電子報",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kODU0dFU5Slo1ZEp0UkRfVVBWZm9rNUl5cjRVcEJqTzJ3UEw2cTVlYmpPUDZRTmpCUVotZmc5dG15elJ5MzNTSGozdFM?oc=5",
-   "venue": "台北國際會議中心",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "歌之饗宴 17 贊聲 陳怡婷演唱會",
-   "organizer": "",
-   "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-20",
-   "title": "松菸插畫市集超過100攤一次逛！",
-   "source": "WalkerLand 窩客島",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zWVI2bWRPMXI4ZWpFOU5tMGlqVEFmdU5fM3JuX1FNdlctMExZSGY3RVlxODl5OHIwSWpqMTl6ZHlxZ2FLNzMyQnR6N2ZNQkFBbnhjN3N1Ujk?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "松菸插畫市集超過100攤一次逛",
-   "organizer": "",
-   "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-18",
-   "title": "明年二月，你最想現場聽到哪首歌？\n#拓元售票系統熱賣中\n\n英倫流行新星 Freya Skye\n首度世巡 Stars Align Tour\n2月22日 Zepp New Taipei 閃耀登場\n\nDon’t miss out on Freya Skye - Stars Align Tour at Zepp New Taipei on Feb. 22.\n—\nFreya Skye - Stars Align Tour\n● 時間 TIME：2027/2/22\n● 地點 VENUE：Zepp New Taipei\n\n更多訊息 More Info www.livenation.com.tw \n\n#LiveNationTaiwan",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQR0Q4TTRud3JfQnltV3RVbnoteWFQWnZHWGRWMlpLR3NDOUxXT1RaNXlJUlNPTHYyaURtNVB1c2x6ZVdhQkM3WFRIWHFGLWlKZGloSHFRZDdtaHVOQTJ0RHJHV3hpS09uYWk2U042RDdjUTQ3ZWVKc3o2Wm9hNTFsVC10ZjdwM2hFaWVaUWRJOXdUbGc1a3c0a0MxOXFoS0lVeE1yRWtjVnJXNVJMbTQ5b1R5cndyNlpvR2hyWDNORzBHX19tejlsS3lQUF9PSzJBZm4xX2FyT251YkoteWZFV0Q1R0JjV0ZPMzZaamdBMzZYR3NfV09GSjVWUDlBSHJYamViTzlYZDdjaTd6azJqS3JrWmIyUlpQN1U5ekxKXzNZdjJqNC1nc2JXY2hPelJaTWhLbDJVQWhyQ2RUYzVrMHJZeERYekdLVFV3c2tHS1NnanNRMEdGblRsclZrOHRXZ0UycTZlT3oySm4xNnhDN1d3SEM5Y1VIa2ZISnlFRWJPa2xRYUY3ai1vemhKNGVmT2lRTmFrQURnNDY5YzNSQ3NwaVdWR2RvdEwyRUdJcERWUXduU1BaYkxaZzJ1MThseTZoNi1kbHFnNXhIR2VUVnZFdFJabE5XT1hFM1dwbEJpc1pjZ3JCdkVkaklZWEs1QWVMQUdkUnJlMEJOVnJrRDhPUnJPU09KMTlzajdxNUxweDdfelpxaGJvalFaTm40dUtOVnZYVlZvYnFTZElMRUVoeUNGMlZaY1FJeWluaWtOQTZFVEQyeDItYXdjVm8?oc=5",
+   "title": "日本樂團Chilli Beans.巡演最終站唱進台北！4/10 Zepp New Taipei開唱",
+   "source": "Blow 吹音樂",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ESURxU2JfQU9JRkdXUzUwLUVRWWM2OWduR1RxQlFuOVNtRVhpZ0tUSmdORTdzdDVrREhpUXZfM0VPVXRwZDFVV3dsbw?oc=5",
    "venue": "Zepp New Taipei",
    "tier": "其他",
    "district": "新莊區",
-   "event": "明年二月",
+   "event": "日本樂團Chilli Beans.巡演最終站唱進台北",
    "organizer": "",
    "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Akira Back Taipei跨年派對嗨翻！臺北洲際「訂一餐玩兩場」帝王蟹腳套餐暢飲、每人送HEAVENSAKE清酒再看101煙火",
-   "source": "Niusnews妞新聞",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54T2hoV2tObHdVdEJLYlJwWVlrYlFDS1dUaXlveWFoZUJtcC1neUlPQzdRcjRLNlhzWVBBalF1dUxZREdTU3lCRGV5WQ?oc=5",
-   "venue": "臺北洲際酒店",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "訂一餐玩兩場",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "台北六福萬怡春酒早鳥開跑 1/8前預訂享紅酒或啤酒暢飲",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5XeThGOHVaYkJGNEF0UWtMRnNTV3JJWFdVTWRUVlhvbGtXaV9ZZUo5Z0RCTkVnSHFHTXpYSDNjc3JlMDlIOGY0eDZHN3BXODZNdGc?oc=5",
-   "venue": "台北六福萬怡酒店",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "台北六福萬怡春酒早鳥開跑 1/8前預訂享紅酒或啤酒暢飲",
-   "organizer": "",
-   "event_type": "尾牙春酒"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "六福萬怡推2027春酒早鳥 1月8日前訂2、3月宴席可選暢飲",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3RXhtQ0tFVUNraXVCLVBJZHM1UXVTeFNTUWRTMU5vRGVzSGJIaFFZY1NpeVRIM0N5bEFJWlpjb052N3RoRXBfMVpYenlsdm5lR0E?oc=5",
-   "venue": "台北六福萬怡酒店",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "六福萬怡推2027春酒早鳥 1月8日前訂2、3月宴席可選",
-   "organizer": "",
-   "event_type": "尾牙春酒"
   }
  ],
  "luxury": [
@@ -248,6 +248,14 @@
  ],
  "moves": [
   {
+   "date": "2026-12-23",
+   "title": "台北101新景點「SKY91天空露台」1/18開幕！360度超白玻璃視野、門票調漲800元與限時套票攻略",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPS053LXJsSmx2dlNyQUV0OWdzT3N0aS1PQjMwT1d6MGd1c2VMamRTRWxIMHhDcFd0SWFieFpyQVNEdTN6THptUHd4ZEJ3eVgyWTl3ZjFzMVFkSHZXTHRwZ0lfYnJmSk9ldVlZSWs4QlJYRmQ3Qm5mal9wRzB5ZGFhT1BYejdoTzhFdzlqQUlDbUFtN05tZU1EV3plLTNULUdSSGo5ZlRTUWRZTzFtVmN6RVZnQ2wxMnJFQ3dabnpyMDJCVk93NGpfcXN1aVE4MTJfNDB6RjdPOXZXTHkzMURBS3IyUlQ1cXJ6TUU2Qk5sdGdUZ0EzT1g4RUt0THdfVm43Mk45VWt4cFIyQWx2Zmt4ZEpKYXA5Ynh5aHlpcDVOLWRVMHJ4VGNsdGNvNDgtZUY2YlJ1REpuUERzU0doZVM0YV9QanNTNUxDazFoeWNoQWZtWHk4bVNQUWlTOGxQN2hfenZZVlZlQmkzS3R0MnlwRTBIbmpNUlh5V1JDczIwdmNOSDZ5OGtXUEJ3NktETVduMkJpV1RNVlZrNmR2REt4ekd4VF9LTmVwRGkzbTFlVE5JVkpzN1dKOFU5a3oxWDJSWUpfRU9XbEx2S2VZTkpjM3pIakNhN0dUX3JoMjBmNmF1c25rMUswX1ZjTDV3bVJ0cmJ4YVY2TFJ5ZHVDVGM5QkZR?oc=5",
+   "venue": "台北101",
+   "kind": "新開幕・啟用、租金・價格"
+  },
+  {
    "date": "2026-12-22",
    "title": "中正紀念堂存廢──決斷力決定民主轉型的高度",
    "source": "鏡週刊Mirror Media",
@@ -286,14 +294,6 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5N2NZQVFTTHlBLTJSZ3JBVy0xLVdCdG10LVRyT0JWZS1lWjlpRVhfMXdSWlRZYldMOUxxR1JJX09pVlBxVGQzSXNROUFfQ05HSUQxR3FIbWFiSFpBb1ZF?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "大巨蛋五大主體到位今啟用、週末迎Stray Kids演唱會 北捷機動調整班次",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKWmFFZC1ydTJ4dHcyb3BsQ2h1UUdyc1k4WVNJTTJma3F6QnhDMl84VzNsT2ppRjZfNHVnUXJFb1NIVV8zTUF1bkZNeEhiWElyeENvLU5qTlMxN05UcUZXYjluNUjSAWpBVV95cUxPTHQ0WEgtZFBsQlptUm5HM1hFdWpXZmtiNmstUjJkeVVCeXM2TlpnRWlTVjVpM0pMckpzTVpSLVZOMFo5cXVfV1lVUl8wU1JKcGFUWnhVWVhfX1Z0N1BsSHR0VzRwOXo1WGtR?oc=5",
-   "venue": "台北大巨蛋",
-   "kind": "新開幕・啟用"
   }
  ],
  "new_venues": [
@@ -323,7 +323,7 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 102
+   "count": 104
   },
   {
    "venue": "台北大巨蛋",
@@ -331,19 +331,19 @@
   },
   {
    "venue": "台北101",
-   "count": 29
+   "count": 31
   },
   {
    "venue": "台北流行音樂中心",
-   "count": 27
+   "count": 25
   },
   {
    "venue": "台北國際會議中心",
-   "count": 21
+   "count": 22
   },
   {
    "venue": "臺北表演藝術中心",
-   "count": 20
+   "count": 21
   }
  ],
  "similar": {

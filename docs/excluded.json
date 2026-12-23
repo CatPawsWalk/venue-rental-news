@@ -1,12 +1,912 @@
 {
  "news": [
   {
+   "ts": 1797996479000,
+   "time": "2026-12-23 11:27",
+   "title": "新北市坪林茶業博物館推全新特展「山海菁－茶山故事特展」 結合四大靈獸探索茶山故事",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE13Yk9LYTNxWkV2Rk8zTTVLZHZZcDZvS3JaeEIyNFpqOUp4UmFfYzFiMWZMek5QckhtSktXdWQzYXVUcW5adHRzUFBCeWc2ZmhSLVE?oc=5",
+   "query": "新北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797996000000,
+   "time": "2026-12-23 11:20",
+   "title": "2027台北電玩展1月登場 亞太遊戲高峰會逾30場演講聚焦AI",
+   "source": "鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxa2RDZ0t5aUhjN3RYTVRJaExTRVR0VURvV2pYeVl2R3JzU0M1TldoSlByOC1uTjlrRmZQeVJacVpSemJaQ1o5RGxxdEZSU1ZvRTVJ?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797994445000,
+   "time": "2026-12-23 10:54",
+   "title": "三重重陽籃球場整修工程完工開放 打造優質河濱運動空間",
+   "source": "台灣好新聞",
+   "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQS2d0bi1xVUNvNDhjSl9DSXBxUlNoMzdXeDZoNDhfblJ1ZVZCVXl0SkpSSGFQTVI2SnU0dnVGWG1hX0JYWUNZNXhRTUJ4UlBZOGZiZTVHVzZXLXFRTGt2WDM0b0UtOTlCa3ZYVzFWOFNQT0oyYkQwRmFvTjFoanR3VGdJT3g4YkxrMzNoZ052eDJuNDZMWVR2emFwOGJUV2FFX3p6VDE0SDJYVllsQ1FRbVdMQzZuVnhQZUp4b1ZVazRmRjJPVS13MlM0VFJsVF9wWGp6TThlTG5lakFPWWd2Wi1hMGM1VUpta2lJaXZYSFVBaV90ODBtTzZyZW1zdjBFc285M3NSX0djajFjVG1xb1RuNkQ1TVUxV3Zkbm5GSkZWeW0wRlFYRW1MZzAway1lWkdGQ1ZSYVZwSlM3cDZOclNpZjB2VWROVzZqVWNjLUFuS09SYXYwZ0pucDdyMGVzRVZxa2VERURXYnowcXkzdkMydzV5cUpQWWJlOHVNVDJBSVZPSWtKZGM5WXI3d25NYnBmU2JnT3Z0eXRueVVIa0RYOA?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797994384000,
+   "time": "2026-12-23 10:53",
+   "title": "三重重陽籃球場整修工程完工開放打造優質河濱運動空間- 政府消息新聞",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYi1lTXpESmxjdExoR0xvczk3ZFJrZWlyRTFrU0FaaE13Tk1yRUNRZVl6em40UnhOcWJob3VfV2w3bE1wZnczX1NnU2VLZ3NmbG9iLXNQSVAyc3FTOUN0UmxxZm82QWR2a0V0am5TdDZzRWxNRUx0MHBPcktuSG1LemkyaVlQc3lscFJiaw?oc=5",
+   "query": "新北 場地 開放租借",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797994080000,
+   "time": "2026-12-23 10:48",
+   "title": "「毛孩生活故事卡」導入AI助攻送養！全台19個公立收容站點上線 讓收容犬被看見",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOOUdJLTR4TUFvVk1YakFHQXVkVVRFM016a3dSSVdhMXA1N3JWdDIxLUVyQTBSQjZzMENXQ3VwcEJ0cC1DR2JzVUJtQVdTUjVfaUpzaTZCXzQ1VkttcjNCRmVqdmVKUGp4TTd2XzFuX0ZtY2t5Q1oxeTNZVWVxWkZHc2RYb3dxZkNHYnVWRUhKZXZMaUtibGNQdzZ5OHNoY04tekhPQjVzV01OQWxjOGMweU1kYmZmclU4YURYZkxGdWN1MEdvQUtLLTY0Ry04a18xdlZ1bVFPN25wWG9KajJQTmtraGljTTVRajVUbmgxNVQ4eDBqbjFfbURTYklKaWpLRmxuMEFBenhhRks3Y0otcjI4MExmSGh5WWhON3F5aElSSnpCeVV5cnlVb1NGNVRnUkhMQkE0VnE1czg5dm9Mdlh4RGxCRllqdWZ4dGFwOUctdzhia3BIdDR3LXJBYjJjVnloRXd2QWVNV2JCdjFR?oc=5",
+   "query": "台北 文創園區 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797993591000,
+   "time": "2026-12-23 10:39",
+   "title": "新北市十三行博物館耶誕連假推出跨文化音樂會與綠時尚貝飾體驗",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxOS0pMcGcxRU5aUmFXckRHOHJWLUhKYW02VGxRVXdfWF81c0FOSmdGM2pEM3F2ajBNbUQ5YUw2cC16TjFZd1ZVLVJJRVVNWWF5TFpvb3ctUkxqbTRSbDhCUFdRT3VmdmZmS2FTYi1uVnczZXVLeXBWV1JzQXRoX3YyQzJOajR2WGxESGo2emZId3BOdW5INHlMV1Y1NXo1RDRuU3VPSFJDVVFKMV9kcGh1YTlHQnNjMkhUQzJFd1pxc1RnSU5ZX0xmZVp0aVFjVTEyYVJRVEh3cUtZVjRNbEhJWUNzTXhZeXQ4UDVwUUg4NlpwRHhDTHV2dW1VU3l3cURvMGtLZ3lfUlNiTGgzdEVYWFRkbElmdDd3b0lJTlpUSzlyRUFwV2VDajF5dUVyLVNzNGdSZnFNUGNRQWJCVzJaTjM0WUh4N29kNFR3NUF3NUE4MFVnM1l5ZHdCUTJFRS1WYTdOSlZaR0NyTjQyTU15TkV5RlVob0VNQlZFY3VQYVdOeGlOZGZUdTYwUDd4cXpGWlkxdUJTRTNiTFdnS2xyN1lFYw?oc=5",
+   "query": "新北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797993120000,
+   "time": "2026-12-23 10:32",
+   "title": "500萬保證金恐不夠？揭包租代管信任危機 專家提4大建議強化保障",
+   "source": "緯來新聞網",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHVDSlI5Z2RPbTZpRUFMVWlacDZZMVI1UnZlYVVMdlRwbjU5OE1NZGNHZU51dWRLN0JKSkowTWJDN0Q5bXdic1FiWm1pYkhTb1l6NGpiQnhkMHlPR1pCTXVXRVZIbFoxVGFUUk5TRXEyUnZhVFdnRVRZTHNHVFdXRVFSdGowUQ?oc=5",
+   "query": "新北 場地出租",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797993005000,
+   "time": "2026-12-23 10:30",
+   "title": "2026 第十屆台北金鵰微電影展 成大榮獲「永續微電影獎」2 金獎",
+   "source": "國立成功大學 National Cheng Kung University",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01c3AwRENqbFJwQkZtYkwtR0R3TU02T1VDX1FackdYUG9vVmRLUkdqSEZKT2ZQOWlOWTl6UjVIOU1MbFpSNEwyUXRmM0tHY0o4bW8yTUdFU3gwd1NfaG9IcTQ4aG91UEJ6UXJsLWs0UQ?oc=5",
+   "query": "台北 會議中心",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797992886000,
+   "time": "2026-12-23 10:28",
+   "title": "TAID邀請近70位會員走訪第38 屆台北國際建材展到場支持61家參展會員廠商- 好生活",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVUhabXpJX0xXZnp4R29NbzBHVHVIb3lMOGFkZ3phZC1TSTJ6TVhkaWgyLXNMSUstRGJpUERwUERGRXNlZ0xwVDV6TnBjelYza29xS1FjNlBqZWNaRmI0Q2ItbHU5MFQwenJaZndtTFlIWkM2QldkTXZocG1XVm5IeW56aWphQmVNSTBTLQ?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797992837000,
+   "time": "2026-12-23 10:27",
+   "title": "台北南港1月9日開逛！六福萬怡進駐算命市集 推限定特調與萬元住宿券抽獎",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxNRk9FN2dLSmhaZlhURW16UlNtUWlLZVozaThhUlp0WjJ2Qzl5SERkVGJ0UFE1bG9Kb0Z1UTVJN2ZCU29SQmxVZHRLOVBxUDRnUTV3YTRkSjFUd3BxdThBWDF6VUtBWUExaUlOSi1VeFUtTDk4a1V0ZXBhREU5VzlCeHA0UmduTUhNQ095WTRFRVl3UGZITmtJdDdlNzZ3eGxCTngteTNXZ1oweEFOc0NZYjVjc09zMExya09NeTRCMTk5QkZpUGIzVE13MGl6V1hKZlU2bDliZHF1TWhhWUN1YjNVWDZZbTBlWDN4b2RZbmtQSzk5cEI1MURlSkxLZjBNSnUyX3VsZUJyS2k2S0t0UGRnRXlpejhYaHNWRUhWMmdSV0Y5ZFRzM3hPZjdYOUVZQXBtbnhFZzFkd1BpeXV1cFUyZ3RkeEJTdUd1RUlrT1BteVNEMHpjMm9OSjY1T0pxWFV6UGFhQXV5c1dfVHVHY3ZRUC1RbVgzWGNjTkdxMWhJQnp2?oc=5",
+   "query": "(\"瓶蓋工廠台北製造所\" OR \"瓶蓋工廠\" OR \"花漾展演空間\" OR \"花漾Hana\" OR \"統創NUZONE\" OR \"NUZONE\")",
+   "group": "competitor",
+   "reason": "飯店新聞但與場地租用無關"
+  },
+  {
+   "ts": 1797992463000,
+   "time": "2026-12-23 10:21",
+   "title": "侯友宜：卸任後續關心新北　藍白合尊重黨團自主",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5seTBJcjN5d0RrZ1A2SFlhVUJla2hTcDFBS3VZckZPZ21QOXN5czJZZjZrS3BSNVcxVF9PandHb2s1Z2ZGRk1UdU5zT0YzRndyckZQVktTRlIwR3pYVkNQck9XWEFzc0g20gFuQVVfeXFMTUZ2ZFBIOG92Ti1HTkFDTkhTc1VWdF9JLWdRM0xkUlpZaGhTdGR2dmxsSjJuZ2R5R1dyS2pvcTRLWDVlSzQ5MFhVLWoycGxlN0ZrbHVXS095LU04emRMbGFrdVczOEZaU3hneHVUMVE?oc=5",
+   "query": "新北 會議中心",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797992424000,
+   "time": "2026-12-23 10:20",
+   "title": "任內最後一次市政會議 侯友宜：卸任後持續關心新北、關心台灣",
+   "source": "udn",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9MRGRBTi1IajMwQkpjOHRwdS1tdEVPeVRpd2lsOEI1dUFtNUNCc1RWNmFpbnc2UURoU29PaVltYjNndUJidTlkTGx4MlU5ajg00gFWQVVfeXFMTjZIYi1tM0t0bUVQbGktZnU0Q1FMMWdNNzlscWQ0OW14dEowQ1IxQnU2b2VpQlNyY1h2VGdJWFVQTVFwMmwwWHFLT2p4THFwOTFWOFowckE?oc=5",
+   "query": "新北 會議中心",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797991483000,
+   "time": "2026-12-23 10:04",
+   "title": "新北三重重陽籃球場整修完工 12座場地全面開放使用",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxPZWVBUE9sRkJkWDJRRERJaTQ5dWJxdmFtQkdQTHlXTGMyQmZoTWJHRl9vNnlfZmNCZ2d4eTJXTmxITGxGMzBoY0ZpNXI3N2M5Mjhld3FYWEtBeE1VUWZUTzdsRjhGZmExYzFhN2M5cGR1NEJJaVNKUmpEWllpWVdCQTg2cmVmaFBsQVpjVjRiVmNPZUdIUDE1OVFhbjFyU09lWlpZNVZ3OTlXQ1FDQ09BM1hOUzE5OFcwVnF1Mno5ZG01OE11VEI5ZWRYLVV3VDJ0ZDgydDhfZWgwNWJMYUV1WEZrcm94ZWVBY2lGRFI3bWlxeUhwbllqamVaVDRDMFkzcTAzVXViT2p2clpRRFhXeEkzWnNqNTFMRTQ4T0ptZkk5LThrZ3lES1BOU3lsMTZkZEx4REo0TDloLXI3ZEVIbFVNVUFPcEI2VTZvNjlWZ0llcEE?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797989923000,
+   "time": "2026-12-23 09:38",
+   "title": "重陽籃球場整修完工 新北市提供更優質運動空間",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zWi1NaUtIRmdxRGs4Z21wVmxKN1QzRG9uTnRJZW9RekRpV2VNSGFFeWFJbjg3VGROWVNabEhybWZqVTQzQXFkMjBCc05QUEF4TXc?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797989902000,
+   "time": "2026-12-23 09:38",
+   "title": "月租3萬慘賠50萬呆帳！台北驚爆惡劣租霸「人間蒸發」　雙北租服公會急喊修法 | 財經 | CTWANT",
+   "source": "CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kODZDMXJnbWdZLTlobXVHdGNDQUh4VVR1ZmhKRENISlN3a2ZuRXQtRXBHYTVxMWRHMzRIN0Q1bkZ3TFMyUS1GU3l5elZuWG_SAVRBVV95cUxPN0g5STBuZzBCWElSZWp4WnFTLUJBczdESkViU3gzYWh2Z3FrRUdpWkl1RGVGX3FmNS00NWdPQ3E0LU9qV0hucGtJZjZEUDQxUk5UUno?oc=5",
+   "query": "台北 新場地 租借",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797989636000,
+   "time": "2026-12-23 09:33",
+   "title": "重陽籃球場整修完工 新北市提供更優質運動空間",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPUWltbm83YUwzVjgtVG1VZGdXaElTdDZaTFd4bnFwN3hRV2REbWp5VG9KWEpJU0MxWnFsWmVya1BQdWctQVo0QVhPVGw5QWg2MmdYV0lLaEVKRzhyRUgxRnR6T2pJam5fRzhDYks4SjNrSjlLZ3oxamZCa05mWkJZYXl0bkcxeXItYUZGLUZLdGxsV0R1MFZFZVJIYzkxQ0RIVjJuMmxNWU0tMmhvQm1hRnVnWXJTVENXTlYxYUh4REg0NlBvSGJhellkeGQ3SEtIWUlxT3ZzNW9uckFqQmNackloVXpmcE4wUDhiT29pNnNHVXpJZWpsbjRhTnlNbTlXZlNLYloxeHZxcXRmNW51cDc4akNtaEl0cEZwb0RjZDlRTXpUM25zOHRaWFVFZGE1SlNfQU4tQUhRejVzZTBVUHZiVks?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797989400000,
+   "time": "2026-12-23 09:30",
+   "title": "「舊塔身」變身瞭望臺 安平燈塔再添打卡新地標",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQVzlfY2NTSmEtbld4MFJjT2R3bVQ5bUlrdFZxNUVIR1ozVTVnYkRYdGNJNVVTV21ral9KcnhSeEg4bFF3NnV4THdtd2lhdVpBYjUxajBXTjFPM0xrNHkzQ0pnWHJxNVNvM1FyNmw5V0MtYmNYZnJ3M2tFLUg2SG9CelpQOWtWTVRtU3dEOVdVNnUzWEQtQWZFYVZmeF9yajdaY0J1QkVMY1BVbHRWQUVIV2Z1dGlYZW5xbEg1Ync4WC1fZjM2Ym5xRW1kSnpnUmFzbXBNRDdkdDA1RkZHT1FxYTctMzZsMFNBVzBJMFRQN0d0ME1QWFNjU29kLTJ1aVF3N0c1OVkwQ2JRczF4SlFiT0hyclBFSlBmdU41MmgtUHZ1ODF6bzVoRGhPVzNBQQ?oc=5",
+   "query": "台北 文創園區 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797988622000,
+   "time": "2026-12-23 09:17",
+   "title": "莊敬職訓中心深耕24年 榮獲國家人才發展獎團體獎",
+   "source": "中華新聞雲／中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02amh2anM4Z2JZVlYzZlRLXzlULUtyT2F0M3ZmZ21laEt1TWVvLTdBcGtfTk8wZzljVHZodXdNR2NhanJQaEFHejJ1YW9TTHJNcUE?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797986880000,
+   "time": "2026-12-23 08:48",
+   "title": "勞力士遭駭！ 急發信示警客戶「隱私細節」恐遭存取| ET Fashion",
+   "source": "ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KcVpFdm9yU0tpcXBkM001STA4d1p0a29oS3dEdmNjaEZyc3gzN1pvZWhMaUVRU0xqdy0xR3NOV2dNc2xhcnZkOVZxQm8wOUJsTUtXSlExV3lnUXdDd2c?oc=5",
+   "query": "(勞力士 OR 百達翡麗 OR 江詩丹頓 OR 積家 OR 萬國錶 OR 歐米茄 OR 萬寶龍 OR 沛納海) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
+   "group": "luxury",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797984200000,
+   "time": "2026-12-23 08:03",
+   "title": "新北動物之家招募多元專長志工 邀請民眾協助毛寶貝找家",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQbVJMam5iZm5RekhFem5pYjlhMU5FSTZzODk2ZG8tUktHdjAxTm9ScVFqd01SQm0wbHZfS0NoTlV5bDB2MEdPVF8waW9GRjZTOGxzSFZKeWpLdk9CaUFMNnJEQXVjYWxXMjNqYTllbVEyVmpBYTA4Q0dfV0gzMG5YUjNHLWV1VzNkWG9fMWJpcDlDbWxqdjI0cjBudllZYUFuUzNkckRYYUFZMjhjdjVQWlRnSVNTeW5uUjAxSUM3aDhZYm5SNXpLWldCVlZYRjNlYnZaSTJxV1FISVZ2V2wwa2ZUeWpybHJVNEJpMzdCMkZ1dzRDbXV4cHBzck53TklzQk9NVklxLTVYaVdPdVdjWmoyNFNfZ3VnWVgxM21nNjY3RnU1bHg3WmFRSS1VX3BfOXJ6WlhMZmtlR2EyQjlvdWZzdTAya29XWE5vbkZ5TDJ5TkZZZnlEcWQ2UWN5TnVFZnZNUzFEUktsOFpIS3h2RXdDU3M?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797984038000,
+   "time": "2026-12-23 08:00",
+   "title": "企鵝散步再登場！北市動物園12月加開3場「保母講古」 限額160人近距離觀察黑腳企鵝",
+   "source": "享新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1YWjhHTlU0U1YwRmNYajJWdWoxZkdCUkhmRjd2Z2JuUXhSWllxSlluUnpIRU1JUXRxOF8yLXFYQ2NjeVpBMkFobVdDSVA2UQ?oc=5",
+   "query": "台北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797984000000,
+   "time": "2026-12-23 08:00",
+   "title": "台北W飯店領軍推羊年年菜 君悅同步搶攻春節送禮商機",
+   "source": "壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWE1ISERFSjZWM25KdHYxXzJBSmNKc0hxZGhiNW1qa1JkelB2LU9tMzNncVhqTkdkdEo4d2d5dzZtMDRORmZaa0l5UjhyZzF5MzVUSm90YzZsbUZ1eHF3TGNNNnNyVnhkZHZ3ZXFBNDEzYW9FNGVSU3BxQlJyRHptSGNEcS0?oc=5",
+   "query": "台北 宴會廳",
+   "group": "venue",
+   "reason": "飯店新聞但與場地租用無關"
+  },
+  {
+   "ts": 1797983863000,
+   "time": "2026-12-23 07:57",
+   "title": "新北泰山鐵皮家具行凌晨惡火！火勢狂燒波及4戶 7地區居民快關窗",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMihANBVV95cUxQa1ZsdFhscGkxUUJXR3cyM042ZjlBQVVLQWNxZFZYWTRPS3cwVk9oMG0xeW5OVGtFbTZ2WVpITTdGamFIQmwtdmtORURnNGF0Z1pEekItc2YxLUlYVTFMUEhUNzR6QXhHV1NIT1Y5aFNfMWNDUnYtcGF3cDhxOE9weGNoc3hRVTRaaUxaT3VzU1kyaFVobEtoN01kSG14QktFSUJaNVNYY3ZFSDl2cllKZENUYzg1MFF0TExQak1XbXc0NC1HWFpIbHNSam9DelpyQWZYZEZXS2JiU2VkN0RPWDRIWTExUWZHbWdDeXEzVE5nbW1kMWY4blVvYm5fa0VLR21wTlNEeEFTRi14bUtRSjlmVkNEZjNibG9fdURMaHl2a3lfYjI4ZHRySll3MWlCMXFlb0JTczVKNkZGb19KZThuNVV4YVRRSk1uT01BTGk3ajI5UnprUDJkZ25UNjc3X0xYM2xaZ0JpS3RQZ3o2N2xHZGtwc2ZWMFBKVEw4RE9xMW56?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797981720000,
+   "time": "2026-12-23 07:22",
+   "title": "新北泰山家具行凌晨大火延燒3間！5000平方公尺陷火海 7區關窗戴口罩",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOYy16eFcyVmFnNkVnOWtzTXVYVE43RHVRNXlfdnliOEJBUmpUODNLdmxad3lTenVfUjVvTTdyaUhzN2RYVUJXREU5UTRPUmVTa3JacUg5ZnpRRzZ3OTByWF9Da2QxWTlsbzBRNUp0VWZDVFZKTHVFYnc4bW5NNVFha0ZabEFBYUVVYUsyaHlwSGVYMTNDbERHTjlUa1ZPcW13YlNHdDl1eWJJRXczTTZOeG53UjhURHk5Z1JlVkVNV240MXc1X0JiVVdDa245UUFuMC1xSkRDMTE4MjE2Z0tweFd4TEVaRlZLZDRHS3lxaDV4ekF6YlU3a1FqMy1WQkxIb2hBeUxpVVMxVGUwdlotV29FaDFfQ2Z6QnB0Y2k1ZnJSVnhtV21rLWxtZlFyYjZsX3RmT2wzUG1lbTYzTlVQMThIMUZ4UXhNZ3F1SDlYNVRJYWRBMW1NU0Fn?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797981396000,
+   "time": "2026-12-23 07:16",
+   "title": "影/新北重大火警災難！「加油站旁大規模燃燒」濃煙竄20樓高",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNOW12RmdyNmNOVU9LWXEwUzNpaExvTDIyck9OUmdyZmtzVXVpd1VQYWtOTHFic0lUMWFDNUdvc05za0FwdDVCRHpKQUpzRGVMQ3RQY2JkQnVrMHN2bFNlZU0weDU1UnlHZDhvLUdqaHZSVWJWZEtoalNYOWpvSnpRdDF2MUVoSG1pU0JaMGVVZUYwMHl6cjZZLUE3bGV4MEpmNUJDVFpIOHJBalFqMnUzNVJ5MWwxMHF5ckJOMDgtYjdoWGN2bzQtLVktX3V5RHUza1VKQTU4Z2RORGVSY3BiR2F6bzBnRV9DYXJ0N3FVdUJ2cGlzOTJWaG1oLVBTUmtacmE1ZVV3Sm15UnRId1BTMW5qbDFCLTVoMDZEZWVZRDI3eUZpVkhtUS04MlAwZUd2Wnl0ZGs3NHNsa21MVDEwOFpfckRFVktaMjVzOHVqSXBzOFc4dkZXRVd6WGNpX2VD?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797969540000,
+   "time": "2026-12-23 03:59",
+   "title": "北車耶誕市集限時開幕 京站跨年YA回饋10%",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY1VtNWstQ2VtV0F2R3pkdy0tcUp1TXcwQ3VHbW1BQ1BGajY0V2Y1dU9yYU5ZR2xTdFdOMFFYSEplcW1tZVZnN09UZzY5cTZtMXllVGdINW42RkZjcjVNVkE2ZUVpbXlGaW0tenNJcVZOYmhDUE85eEphQW1rRXptRGU0eE5nZmZn?oc=5",
+   "query": "台北 新 活動場地 開幕",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797967255000,
+   "time": "2026-12-23 03:20",
+   "title": "2027年菜推薦！「冷凍宅配、飯店外帶年菜組」預購時間、早鳥優惠總整理",
+   "source": "Harper's BAZAAR",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMThNdnYtcVZqaEtpTURwQkhoNWdxU2tSSnVpblNldUpJVlhWbHVoTkZzRU4xa1RwcTBfVmVSTGdWQTdOcWs0RENHd21NaDRhRU1JSHE4enVMRTRNUExacVB4aG9pbDVCU2VDdkwtSHVXeXpqMzBCUjVSdXE2bklmYW5BdnFKZjI5WGFn?oc=5",
+   "query": "(\"台北萬豪酒店\" OR \"台北喜來登大飯店\" OR \"台北福華大飯店\" OR \"台北美福大飯店\" OR \"台北文華東方酒店\" OR \"台北六福萬怡酒店\")",
+   "group": "competitor",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797964612000,
+   "time": "2026-12-23 02:36",
+   "title": "歲末酒駕零容忍！竹縣警全年取締826件 尾牙期間加強攔檢",
+   "source": "勢傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1zZno5NGt6SlBack00OVd2R00tT2d1cUtlU1MydG01ZkoxMy1nZ2JzSDJUd1JsZEpVLWlTdWpJdWU4VWhfRloydDVRYTNENlczZWc?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797959390000,
+   "time": "2026-12-23 01:09",
+   "title": "臺北藝文活動獲肯定 文化局等奪設計與活動大獎",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZGR2MUJhZnE3TU5SQ0pMRHpkV1A1Z2ZnUkd6SUdLRWZwem9ncUZWYTdtSVhzc3VzR0FWRlQ1c2JNWXRQV0V6WURmR1k3RjBVZlZpcXFkbHJhYVhUbkRMVDVEYmFzclB5bHl3aGxaVE5KTGFxa0pRUGZuQnRaU0Nsems2d2g?oc=5",
+   "query": "台北 展演空間",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797957411000,
+   "time": "2026-12-23 00:36",
+   "title": "侯友宜出席新北蘆洲長安立體停車場啟用典禮 宣布試營運一個月免費停車",
+   "source": "勢傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwSDNrSWpUUWtOVDdyd0lvdjJMYlJCXy1HZjhHd0EyV1pVbFAxVDJiUDVHWTBVYUhqUzQ4SWV4V2F4VUlnU3lGanhhd3U1Vk5EdWc?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797957411000,
+   "time": "2026-12-23 00:36",
+   "title": "115年行憲紀念日連假 新北部分醫院維持門診與急診正常服務",
+   "source": "勢傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RZDFFTkN2Z2d3T19nbkVkakxjd2luVEpnZHVQOWJKMTdaU2ctMEtDQ2wycFdVbnFTZEtfdExndl9FWmNsQ0JGOWpyVVFvRVdRdFE?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797956451000,
+   "time": "2026-12-23 00:20",
+   "title": "2027 台北電玩展首波陣容公開！任天堂連5年參展、Ubisoft回歸，340款獨立遊戲一次看！",
+   "source": "JUKSY 街星",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XRGozaVNnYXdaSFRJcUd5a0NKSUJUNXRsVjBLeUJXWU56SXRKYm9rTnViNDY0ZnVYZHJOZ3BqWF9JXzhZQ2tYWVgwUmU?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797953766000,
+   "time": "2026-12-22 23:36",
+   "title": "蘆洲長安停車場啟用 汽車位增至382格、試營運免費1個月",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52eFZDSVZLcmpZTHQzRFd5ajJRMWt2dnhqUU1UXzBlR3BoLUE4dmhwM1hpVjhEZHpRZEJHS3ppcVhrRVY1bzdtdmxrS3pPRDFhRnc?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797953498000,
+   "time": "2026-12-22 23:31",
+   "title": "鶯歌鳳鳴公園啟用寵物運動區 新北市寵物公園增至23處",
+   "source": "新頭條",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zbk9xWE8wWXd6d3ZTMlc2OFBLRHFqWTJ4NEh4S1hIU3NSMmNvaHdJSXdjTUVOdzhYUTJmNy1jR2FBaTFNc2I4S1UtQUI4SDV6VzZnUA?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797953498000,
+   "time": "2026-12-22 23:31",
+   "title": "鶯歌鳳鳴公園啟用寵物運動區 新北市寵物公園增至23處",
+   "source": "睿傳媒 Rightmedia",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5STktjbkFfTW9UUWR0eEFTNWxac1BrbUNxX0pIT1AwVTRKbk5PZTZFRERUZHRiY2psaHY4SjQ5N0ttNTVUSzN5bWZEQmNLX3NHZ3FFclBuaw?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797953301000,
+   "time": "2026-12-22 23:28",
+   "title": "新北市城鄉發展局榮獲金鵰微電影獎 展現全齡友善居住與永續願景",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyempNMEF4bVhOdmRwNWQ1UHVoaUllaFVJRmdKV1pXMTNMdDQ4MWxOMllNWXdEaFBwLWREWHFrODgwZU5EazVpaUFFV3pKbkhzR0E?oc=5",
+   "query": "新北 會議中心",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797952595000,
+   "time": "2026-12-22 23:16",
+   "title": "新北市青年局舉辦名人講座 邀金鐘主持陳明珠與網紅黑龍分享職涯心法",
+   "source": "睿傳媒 Rightmedia",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8tbUktYnNZQUluYUFlOHlGOUdPS3Z5ZzRfWUFzSV84eTVxblBpajl4MXJ2NDdYS05GWW16UGtnVE9GLUNLekRnYXdPT0YxZWlLdkp1ckR1RQ?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797952050000,
+   "time": "2026-12-22 23:07",
+   "title": "新北市坪林茶業博物館推全新特展「山海菁－茶山故事特展」 結合四大靈獸探索茶山故事",
+   "source": "睿傳媒 Rightmedia",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2WGZsZWh6OG16OGU3LXdXYVdjRHd6Yjg0VkJaZEk4NGl3cGIxMTlBaEFLQk1RZ1kwWnhSUDhHYWRUN2lidTJLaWtkNGQ2M28zRnF6YnR6cw?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797952020000,
+   "time": "2026-12-22 23:07",
+   "title": "宇宙人2027巡演版圖再擴大！東京Zepp Haneda開唱 背30首歌直呼「閉上眼睛都是五月天」",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPX0oyZExFUG40enVZaFNZaGUzcnJmbHhRZTJUQzBfYkozamlEVlZzSWpseUwtc18wQjRCMXhmN1p1ZmlQbUxqeEFMaDdVcWh4TUY2SzdpMHpkZV96SzNiSVYyOFoteWpLTUxjcnpfV3FVQTlCVmdOVnlIaTNVcXd0RDFFSTFKT1FEUnlzd29OeHFOaDh0QzA1aDF3bWpXRkYzQ0tpMk1YLXpMay1DN29kMkZaZFEyUDgxdG9WWkwwb0FZWlVMNGd6TVNYbEgzczZGdXh3UlQ4RjAyRS13Q3ZHdVFUdlBXbTRtb29jbmhsMlB3QW96ZkZkOGt0SmRzN2pyTExWQQ?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797951792000,
+   "time": "2026-12-22 23:03",
+   "title": "2026年全台10大最美聖誕樹盤點，新光三越20米高「香檳金耶誕樹」、台南奇美博物館「幸福聖誕樹」",
+   "source": "Cosmopolitan",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ0dpc3M1c0pmMWtmaXpPbG1JZVl2clVrb285QzVNeFlTbHBscm51aGZwWmpZcnpUN3JiVkp1SmdqZGJXUVRVeXlCejdkV3djNWlwbVM3WGFfRlFFSzBMcGZPSDh3Tk9jelVuNjVVUXYzeThPRVQzLTdJQ00zZ0JiaWFaMG9sUXByNEZfNW93?oc=5",
+   "query": "(LV OR 路易威登 OR 愛馬仕 OR 香奈兒 OR Dior OR Gucci OR Prada) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
+   "group": "luxury",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797948240000,
+   "time": "2026-12-22 22:04",
+   "title": "獨家／月花18萬租天母豪宅！租客控蟑螂滿屋爬 母咳不停「肺部」纖維化",
+   "source": "TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBIVlg1V3NhTzdFaW1yZ05IN0VxX2VYWnViaXlZemoyNnNmTkJLYVZ3bjdWbnlmYmRSa1ktSW9HU1JUcHZtZlN5dG43M1BDYUU?oc=5",
+   "query": "台北 場租",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797946872000,
+   "time": "2026-12-22 21:41",
+   "title": "開啟羊年團圓食光！台北W飯店迎新春除夕推出「外帶年菜套餐、10人桌菜盛宴」",
+   "source": "Zeek玩家誌",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IcnpPZkM2V19fVDh6cVpweFVoM0dhdzJnZ1pJV2ZjOW5ZOWVvTkFOalYxX21KYU1mY3ozaU5UM2FhQjFqalZIVlRrUmhUblpid0E?oc=5",
+   "query": "台北 新開幕 宴會廳",
+   "group": "newvenue",
+   "reason": "飯店新聞但與場地租用無關"
+  },
+  {
+   "ts": 1797946481000,
+   "time": "2026-12-22 21:34",
+   "title": "2027台北電玩展陣容搶先看！新作上場、熱門遊戲齊聚 產業大師論壇登台",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNbW5kTTNMb1ZJNzE0MXVoVW9ia1gwUVlicVVuVEZROTRETHN2NUVVcjRLMjZrX09JcXctZGV5WlJMaDdlVTV4TVhVOF9IM2VSOGZyMDlaWXdNdUZLV3pBNVI2T1Z1eW9IUkJnVE1nWmxzczBFWHVtWmxJYjlJMGxkOUhWZUpteWpDU2hXc01YT0lBRlBUbUxfcXFUTlh1aW5DVzVUbjU5UlJFc24wUzVyXzh2S3lfRjlwNzdUc2FiQ1EwdC0zLWV6cm9jaW1lVzNkcXRoSlA2NFVkTzVrYi1GczgzQXBsM1pmU2pTWEZ5dy0ybGxOUFBIUlg2ZkFuQmppanpVYmpXOFh3NExFLUtZaEdIWDhreHl4Wks2MThRTjMwY3NOOUZzcklKa1FrUjVyYzF6VVRQcVQwVlhidTRrYzUzV1dLcmxUaGxaTmtZWVlOVVF6YTZRUXhzcTJGVWdLREg4RA?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797944079000,
+   "time": "2026-12-22 20:54",
+   "title": "淡水新地標！15億打造捷運「淡水行政中心站」共構案　預計2032年完工",
+   "source": "富房網",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nY0RMYWV2dTM2Tjc5NDdLbXcxSmtTQ0lBUTBDZ201R2ZvOVFnNElOYld4VngzZm0zcTRtSFppVXg0U2dtNzVfZm5wdmJ3QdIBX0FVX3lxTE96NFFRMGo1VmgzbmZqSWJROWw4LUc2Rm1BYjB2bDVKcDB4TFNzNW8zeEJ0QWdQLS16Y1o4V2RENHBrY2RITkFfdEFiR01fWkdvVk0yS3lWdC1LaHEtNGRV?oc=5",
+   "query": "新北 新場地 租借",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797943891000,
+   "time": "2026-12-22 20:51",
+   "title": "為青年引路！金鐘主持陳明珠、網紅黑龍明年1、2月新北開講",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IT3U4LU1JQ3ZXbXhIU0ZGNG9KeGxEdVRIbi1ZRGFVN0JoMzg5UGxEdUM5aTVKSEZIbS03SzJ1MGZaRFJtX1hRNUFGVElQcExuQkdMWk5ZM3dnSkp1OGExTFZTSG5pTG1qSFFFZHMyYTLSAXBBVV95cUxOSE91OC1NSUN2V214SFNGRjRvSnhsRHVUSG4tWURhVTdCaDM4OVBsRHVDOWk1SkhGSG0tN0sydTBmWkRSbV9YUTVBRlRJUHBMbkJHTFpOWTN3Z0pKdThhMUxWU0huaUxtakhRRWRzMmEy?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797943187000,
+   "time": "2026-12-22 20:39",
+   "title": "鶯歌鳳鳴公園 添毛孩休憩去處",
+   "source": "中華新聞雲／中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oQk51WFE1Vm4yaTBJaFV2V0pmRHdyNW5RSXJ0X0cxWVMwZDJWRFljeDl1Y3MxQ0VUYk9SLTFWN1ZXSmJpMzFDQkEwOVBVZ0g1b2c?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797941520000,
+   "time": "2026-12-22 20:12",
+   "title": "24米聖誕樹！凱基聖誕星光之夜掀歲末高潮",
+   "source": "鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16WnlYS2VQd21IbnBhWU92MV9QV2JnZzIweUZMMm5Kd1FBTjdwVFoxZVJCOXBQRTFmMkFCSUJQYjBMSXUwZDV0dVduM0gxU3Z2dGozZjZ3SG5jdXhH?oc=5",
+   "query": "(Fendi OR Loewe OR CELINE OR Bottega OR Burberry OR Balenciaga OR Valentino OR Delvaux OR Longchamp) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
+   "group": "luxury",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797941001000,
+   "time": "2026-12-22 20:03",
+   "title": "新北蘆洲長安立體停車場12月22日啟用 即日起免費停車1個月",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxNNXpzVjhOWThqSXBsd2xPSFN0eWh1T1RDbkJ2RTRVcENxNDFZWXJ4cUpJMUY3UW0wZ0ZTSElUSmtPaWIxQVdvRkw0SmpTN0VWdG5sMHk5ZTdjUDQxUFh4S254dzFqaXVRd0ZDYUs5bzFJN1lHZEI1bjE1OFNraXFzZE1xME1KTEdFd1FtV25ucVllRGxNUS1lTFk0SlQtUGstSUhoMU1lcklDYk5OdS1PSjFXZjZpT2JETzEtTWk5NVY1NEFZUEo1YlBMNTl3S1llQ295SFgtN2kyNjVZcDBWYjJaV0dyUTZXNzBZTGdwUlpXVWNBUjVFX3ZxY3RrTEdqRmY5bHQ1dnVJVlBFcURQWGp2cW11X3BnT2E1bVdiVHNieGJva2hFcWRoU3BLMWFxT29BR0djSWViMzVaWTREM1liNjN4c3VPLU1jNXlGeTlyd2xVTDZDZE4wc3I0Ylh6VjIzaXpnM2s0TWZ4Qng4?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797937620000,
+   "time": "2026-12-22 19:07",
+   "title": "台北東門「青禾蘊」老屋餐廳：結合和洋料理與文化走讀，為80年歷史「劉青和故居」注入新生",
+   "source": "La Vie | 設計美學",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KLUF6c3JFZU9LSHphaFB0elN4YjllUzM2TnhvMVJZcHNtRGN3LVk5NUM0NC0zcUNEZE94RlVYTW5wUkk1anlzb2wwWl9QSUdmTF9QMg?oc=5",
+   "query": "台北 展演空間",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797937020000,
+   "time": "2026-12-22 18:57",
+   "title": "宇宙人尾牙春酒邀約暴增3倍 卻無奈自曝「現在是最窮的時候」",
+   "source": "壹蘋新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWnk4a1lyME90cEdEV1ZGNTd1NG9iSzdzbkl6WFZEcFFYbzZGTjdqWUFGNzJqMmE4azJNU2Y4MVAtQWpYQkZnSlF6WXhkcjhFNlVMcTVFdFBfUE4wMnRFUGdKSHhTcHZ2akl4LV82eUF1OUpibEtBT2FTV1NBSWlLWGlwSTNSZVdVdlE?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797935880000,
+   "time": "2026-12-22 18:38",
+   "title": "2027新北跨年》1314跨河煙火時間！卡司、直播、10大觀賞點與交管整理",
+   "source": "TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XY2JNWWNjQTFjRUNQS01BbTdfQXFuNzY0cnNaaWxMeV9pWEUyZkI5LXlCVnQ1MTE3dTZKRGpOMUtCTy1RU2wtOGdSNjlHdw?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797935809000,
+   "time": "2026-12-22 18:36",
+   "title": "宇宙人阿奎寵妻出招！霸氣送0050 笑曝當爸後崩潰日常",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMnFnUURyU0VHaEt4NjRJSWFrWThVVDRDOWM2MDNYZDZmRUVad2EzdTBDQVJIc2ZnWWhLZnk0T1YtZEw3a3ROUTBmUHdiam1mNXJaZEpqLUk4Z3FCU3VqVEFZam1CLU1sV3p0cUFULTlGbzZzWTkyZlY1TU11Nl8yQktEZndSSnpYM29KSXBBS21JYll1U0QxTlhCbWJpWmxrLW5qVUN3bFkzejNxcF84aXVLMFJGLUZxUW9LMFFIZEE5MzA2T2FVNWl2bU5pdGNtMVRlZmt3SlF5T0x4d1V0bFFJb3dxaTVjSTA1YUxoVHNnemVKNVJVWnpfYkRWRmEwc00zcEo4ZWpwZ2dFOVdjV1UxU3RRMkRpcmhEY0h3UGp2bmNfendSM2ttX2xFQ1QzU2VmWWNya2ZRQWZEVFlmeDhDSkQtM01EZ0tB?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797935431000,
+   "time": "2026-12-22 18:30",
+   "title": "新北第23座寵物公園 鶯歌鳳鳴公園毛寶貝奔跑新天地",
+   "source": "報新聞 Mega News",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPTU90UUxISDdCQVJtcXdRR2ZneHJyTTNxVGdfZkF1N0FONnZ6U2cxN29sSVZ2RDRaS29pVFVYWjR0THZCc2stQm5wNy1ZaXl6dHl3NG4yOTkzbmUyaEY2NDh2dFIxeDRLNDYtNnpoWFlKNWhEX2pIUUxuNUd3WEVQc2hXbmN2NkZVMUlnQ0N0QXFiOERfT1d1MXRlT3pkX1c3U0JBeHdtSGxFVHRlZk5HMDQzS2NUay1GVmNZbWk4NkZ3ZWxYV2xITTgyNVF2ZmszWkpwcGFaemxsQWdfVF83WjV1enNhODdKdnVsdE92NzRuSTBtUmsxSWpYRTk1cnpaMGUyMmRRbHJGTHI2TmpnTHNJTGtEQ2oyOTFQRmx2akhiRzNRekFNdnk1WUNXX3ZQSzExeXhYVDJrTm5HZktpZHk5a0RfQkNJakJCRkIyU0ZoT2FWN2FSMVVzUk9ySDVTQ2FUMkVxaGc4dw?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797935004000,
+   "time": "2026-12-22 18:23",
+   "title": "新北蘆洲長安立體停車場啟用 試營運免費停車一個月",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNVlJJZW15dUdiaFNvYnlVaERYZV82SnM1cVVhQWFUTDhJZ3VoYXdKMjNqYXBnZjBMSEFISzBpRlJBazdmQ2tObi1yMFZDRW13MVdYQ1dNaHNRYzJHTU44V002Qk9pUFdwdktGM2xkM3Z6dW9UZDBoc2NYMkRaM1RMQnQtTU5tZjRMbFp2TmtWRjBhdmNXSTkyWlRXZUEway1TcVBWaFNaU29OREJvYlBVSWxDREd0ZDhwdV9ESkRlU3BIU1JuV0xacTRuWS1abXJ5eGlLaVNzWjFoazVpUlg1MV9pVVcwNnRxNWpFWWt6VURWM0JVNGxlRm0tSDhTeUM4UTUyNkJhV1RteHJnYmFtbDFoM2Y1UW5qNlQ2ZXFKbW1TSkFBbXZhQlB6YWFDa0JSYW9ud1EwYzZPdWhIaFBhT3NFY0d1SnlGRXhOa1BydGd6X3lMS21pOS1KLTM?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797934290000,
+   "time": "2026-12-22 18:11",
+   "title": "【TpGS 27】2027 台北電玩展公開首波陣容！任天堂、CAPCOM、萬代南夢宮、Ubisoft 、台哥大等共襄盛舉",
+   "source": "GNN 新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HMFZqRktUVzZsRGRQSi1OcFJ4STJELS00aUpSbHBqVzdxaVFuSUptejhHRHpPWDc1VVpUZWVqMnVIMkRmTTAxV2M5TFE0X2tod0pPeGdHYzc?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797934145000,
+   "time": "2026-12-22 18:09",
+   "title": "日本2大人氣品牌插旗信義區！graniph台灣二號店、坂口健太郎同款TATRAS快閃店必逛",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNa095RkVBR0JwLUxWTHFPRWgtT21hOHNYLWR3bmU1TklGYmNJeFRPa1BFSkJjY1NpY1djU1RibkV3aVNLT2M0aGhoLXVzSXZfYktHeFNTTGZOUlRDNmhxMHNoQzR0eUdoQXFycWJyMXpNYnFMSkNqcmZoQmloZFBDTFFjU3RkdEpuU1E?oc=5",
+   "query": "精品 台北 快閃",
+   "group": "luxury",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797933836000,
+   "time": "2026-12-22 18:03",
+   "title": "新北淡水115年12月22日捷運開發案簽約 侯友宜指2032年完工",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOZVhmckpySmZJb0tCV3dna0FBNUZxLWx6UXNELVRFVXR4ZU9yRTVkc1VnYzF6VW1XVlczSFNoYlEydXFPS21sNWtRUkZ4R2doX2hGdW4wOHlfdVdJS1RHQ2NHVW8tOWVJc0tmczhPLXR6eGtBRWY3Q3ZrNDZHRV9wU0VBT1F1SmhqZ0daOGdoZThlWnZ5VjVnYlRFZzJCdGlCSmp2bExfSkE5TG1FNE1Ja2lLQWk0anh0OXV5ZHZTcUZ1LURkTmNuZ2xSTGxIbUFocjBJU3VlQURJNmh5YVlweG1vMEhHYWVuRGwwNkpkbmtkcHZOU2V1M3dabUlUSEk1X0tsTFRhcmphYm5UQmVmajhlUGxoUENJVGVsdUNycm1pRzE1cVd2VjZIUGRlWmc?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797933720000,
+   "time": "2026-12-22 18:02",
+   "title": "宇宙人尾牙暴增3倍！　小玉認「想買房了」阿奎霸氣送0050寵妻",
+   "source": "ETtoday星光雲| ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QbjJ5OURETVkzTzZKb3NyNFNWX1EtVDhBXzJhVUxCNHhvS3N3SDFieWpyeURueTZqdXVzaDdtellGVmwwTUhsc2x4X1pHUdIBTEFVX3lxTFBXVTNyNGpwVkMxMG55eFNVX0pBT2FUbFBsc1lwd2w0SERQYnBxMmNiZFB5Z3dKLVhpVlVGRVFsS0ZlM2hwOFhnNGlwWTY?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797932110000,
+   "time": "2026-12-22 17:35",
+   "title": "新北市城鄉局榮獲金鵰微電影獎 傳遞全齡友善居住理念",
+   "source": "勁報",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xbkFjclV4NDhsUHRjUnV4bmUxWkRELVFkOGlmSVRLcl84MU4tZWhzVUxaVUFzMl9rVE5jck1kRmx1ZTlpRnJ4VmRSSWlhNGtrbUoxNnB5bjM0RXpNekM0eA?oc=5",
+   "query": "新北 會議中心",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797931000000,
+   "time": "2026-12-22 17:16",
+   "title": "新北鶯歌鳳鳴公園啟用寵物運動區增至23處 擴大友善設施滿足居民需求",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kMXNPQzdJTVFHM0JDYXBCQmx5OEFvWEpGaC1HNE9QN3ZBVmtfSUN0YzJMMjQtUVhyMTJBNGQ4OVRWUHBGN0w3ZHRJX0xtTG9RV1E?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797929941000,
+   "time": "2026-12-22 16:59",
+   "title": "吊車吊臂勾落電纜線 新北汐止2騎士閃電纜犁田擦挫傷",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPUTdkQUJTbmh5OTRfeW5tOWtERXJqZS1rLTlJQTBEZVlEbUxQVlREZ1ExYjdvaERBTXlTUkxGZE54TlUwWkl4a3BQVXpuci0wOVZhcWRtaVNlT2FBbXdsNTBzUlZFanNKVEplVUEyb3p5aWtOVDRUYW9GZ2E0YV9VN2VBYkJfN1pOaHhudVBvUUxjRFAtQUtGWnBlZE9PMVoxNllLOUFBLWZSNHJYX1ZRV2JNM1I1bldFcnpWaWxxbVBtWjhOQ2lYVGhHS0NtcWd3ckEyMF9JcXRVSEZha0xtYmtpczVYc1ZNZ08wMjhjV1R6S0Y1cVlrRm41b0NMWkZ6cGhlaU9ueGYwbE9xamJobHlGeUxOMlNfRU53ZDluRUlXMXA0WDBXVS1qYWJkVC1lX2JUUF9iZ0dBcUtiVmdIckZiMVpqUEZMRmIzTjhId1NBNGVWTHJLakRNWmp1QQ?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797929847000,
+   "time": "2026-12-22 16:57",
+   "title": "台北成人展「襲胸女模」！色男花2800包廂互動　偷摸一下賠20萬",
+   "source": "娛樂星聞",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9udllNWW1obVpBZlU2Uk1WWlhCaV9IUWNjSHR5UTZfdUlUeDRLOWVEWXpYMzZFWDZEMHU0cVdsWXg2eFNINGhpWW530gFfQVVfeXFMTldLM1d0SEhrXzlxcEx0Mi1EeGZ5dXhlalByNVlJTXR5T3Flc0pYbmJWRDNPcnNzaC1OOGN6UW5wWWg5TUVobGgzdFc2QTlXNEJVa1pEZXg1QWlYc3hGUUE?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797929763000,
+   "time": "2026-12-22 16:56",
+   "title": "特斯拉Cybertruck最後亮相！Global Mall新北中和掀歲末朝聖熱潮",
+   "source": "中華新聞雲／中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DRGVvYWI4c3VaUkRLX05LVUVHTEQ4Tkl0Nmt2LWx6V1hoUWJYNmV3cFd4RmN5MEZJNWs2WC1DWTBqNTlYZlFSemZQSzFXWmhUY2c?oc=5",
+   "query": "精品 新北 快閃",
+   "group": "luxury",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797929159000,
+   "time": "2026-12-22 16:45",
+   "title": "台北核心戰區再添新勢力！Skoda內湖全新展示暨服務中心盛大開幕",
+   "source": "Yahoo - 汽機車",
+   "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxNMGdXUTExVVZuNWNQTFNlUTRUYmhZUHphOEJUeXExY3RJSDYxcUNmVFFuQTVmYTdvWjlQcmxTMVAyaWdMWXowSTZyWWIybnZUMl81R1hJdGU1ZzhlOXgtVkdzQk9JOFoxcEdvOGpsMzVPdFVHUWJiU3V4dElKdVljUkU3ZjUzZ2Z5dnJia2hEU2k3Y2pRM09QdVFkNXVlaXVldmkxRkltam1odklpSUlkbEJidm5fRzdpdnBJWnBHb0hWNi1fTGhEUnE2M0NRd0tHVnFiYTk1dUhqbGtBUk1nTHAzMVBWdk9OQWVWRl9BVk9FNTNPZDNEcFRiN200NlItdGRncy0zSUwxSjZmY1d0dDVfbEJwbVhRR04wYmd6Yl9ST1BYenVvR3c0WERoRnowc1Y5eFIySU9JbUVRaE9ZT3BxZ3JHLTNYQW9mdDU4Y0F3bDJoY0F5ekV6cm9FTXpEQlB6RDdfLTNZMmt0M3lCRkxmLXMwMjg3WDdmemJ0dFhEQWlQZl9MZnE2eTVub2QtT0lnUw?oc=5",
+   "query": "台北 新開幕 會議中心",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797928980000,
+   "time": "2026-12-22 16:43",
+   "title": "2027台北國際電玩展1月南港開展 票價、Riot與大作亮點一次看",
+   "source": "www.wownews.tw",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SaTNlSTdMQWNzbmRGdVRZalU4MlhKNnk1ekVENlQ5cWhXUDc2WXhRcFhhbFpxUFZGc2JpZ0ROcEZaaDlTcjhsdnhHMFBWZ3pwY3h0ZnVCOVVhdw?oc=5",
+   "query": "精品 台北 展覽",
+   "group": "luxury",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797928599000,
+   "time": "2026-12-22 16:36",
+   "title": "宇宙人尾牙邀約暴漲3倍　卻自爆「現在是最窮的時候」 | 娛樂 | CTWANT",
+   "source": "CTWANT",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jRkhhVU1aM1VCRmZSa3hxQzdxT19BNDVxRTEwa3M0OExoSkR1UE1FYmh2dDNCRFFxQ3hKQlM5T1hqZEZYN2V3clBFeDdNZk3SAVRBVV95cUxOM180WWtpY2Nya3ZzWUFoWE0tMUgtV1h1Q2JiMnhFUDVvdVlTa2pLemxoLTg5Q1BZeDduWTA5WHQzQzg0V0FweEpKS3NPQW1PVC14QlE?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797928440000,
+   "time": "2026-12-22 16:34",
+   "title": "【雲品國際酒店FY2026 Q3 法說會】前三季EPS 1.23元、年增11%，明年新據點完整貢獻營收，股利配發「沒什麼問題」",
+   "source": "BigGo 財經",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZWkJhR3JNUVptNDBQMFRtR3N0Y0tfTUhBNUNlOHhudE8tVmRYeU5NMlVPNU04RlIwaEZ6cmx2RDJjelc5clF0dEZlMGlpVkNaeWRDMnUyR21pMTl6aVZYV3UyUUh5dw?oc=5",
+   "query": "台北 新開幕 宴會廳",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797927856000,
+   "time": "2026-12-22 16:24",
+   "title": "新北坪林茶業博物館30週年 推出山海菁特展與免門票文化商店",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQRDdoNEZwYVBuTk05Q3dxdkpsVHNMeFdFNmFSdTdVdnFCT2NiNlc3X09CUl90M2NySVE0aWk3OFdsQW40WlhPWmMzeTdpNEZRU3RqT3htUXNVM1JJOVhfVndWRFlyZGVhSkNGbm4xTnVqZUs1cm8zVWdRejRma0dmaGlJanJ6Y3NaT1ZXU0U2dF9zSnJ6OEhKbDZNV2ZiVGJJaVVWV1pIOEZQSGtfOHlySjFKelRRVWZXVTRsbzFnNFFHMEsyZDNMUlR4S2E4Q29wczFSWVdIM2pBNFJlQVAtbnpRUUJfejhoV05uSmJXdi04TmVBMHkxZXljU3QwUHFTMGROMkhERjBkZjZ0XzBBVjU1LXhUSWVSMS0xYTI1NTdzc3J5dzF2V3NfeFpwenotekNELXdrdkF6bEozNUMxdEI3akZqWU5IODVQTUExU3Qyc004cFJoU0lhS3ZNdGtZTmFtMHRMd1ZZV0M1SGFKN0JERGwyWkJldHdvSm1feEl0Zlk?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797926725000,
+   "time": "2026-12-22 16:05",
+   "title": "2027台北電玩展首波陣容公開！任天堂、卡普空齊聚 Ubisoft回歸 | 遊戲 | 電玩",
+   "source": "NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jMDMtRUpFeWFTU2tMZlNEeV9rNHFXM0RKS0VCZXp4SkpocnY2dlhpT0cxaGtMaGdCNXpEMHkyWWdSSGY4TTVCZm54ZE0?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797926565000,
+   "time": "2026-12-22 16:02",
+   "title": "新北青年局名人講座登場 陳明珠、黑龍分享職涯攻略",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOV2lfQ1IyZWNXVkNrS3R6NkZ1NlNrWXdKTDg4N25jNklYbHZaSjlGaTdGQkVqcFFGZ3dVYlNBT1IzWWN1R0FhRnM0RGJhZzJLTjBWZ0FiMXF5NlJDblJRTEY5dmc3anBHUk9JOXBqSlg0SFBieHBfYUUtUUI4dlVhUUh0SEZEMk1OZzlzNmthcUlnbnNSWTVvaC1ETWNNcjRDSnlVdTdhNjJEMkt1ZjNQV0hiWDB2Z2hnRWNzWHJwWWcxQ1ppc0ItbHdhNklvTUFJSkxmNTlkRm1LSnRmSjJ4Wkg2RTE3QWlscjBiZEdSMVBZX2cxdUdvMWtqMmQ0LTZYdTh1ZmZ4SDdqMHIxTFlCem41dVlwQUdIbkYxWFFZN3JfdlJpREl3aGhCeE5ORkdfWk5BOUtMTE5tQTlVUlJpUEVuY2FTanc1cTFnRlQ4REpCUQ?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797926271000,
+   "time": "2026-12-22 15:57",
+   "title": "新北青年局名人講座！陳明珠、黑龍分享職涯轉折",
+   "source": "中華新聞雲／中華日報",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxWm1oY3ZibENUaHd6bHdwbmdvWlVZdk9ISFVEOVJfWGh0ZUc4U0RDRzdKeDRBQ2VBb3kwMVN2Umd1UmkyOWh4b0lTSXZBUktNQ2c?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797925740000,
+   "time": "2026-12-22 15:49",
+   "title": "宇宙人吸金功力大爆發！方Q買台積電竟按錯單 阿奎送老婆0050",
+   "source": "鉅聞天下",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hWC05cXpMY3J6THU5eWhGX0d1SlBFTGNoaGhxSmZxVlluU2t3d3BEUVFtX3ZpNExFd0xqODNneWNXQ2NWSWMxQWQ2Tmk5cXBVM0VGdmdWWE9aQ3JiSmc?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797925368000,
+   "time": "2026-12-22 15:42",
+   "title": "臺北藝文活動傳捷報 展現創意與能量 | 青年日報",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00YzdTXzlVQ0dKNHdfNndUUW5fVGM2Ny0zUjBsWmZROERvVjRVOXNIQjFLUzZRbGNvTGhnSWExb2FPN21wQlY3M0VBc0FtQmNyQlFDakp3?oc=5",
+   "query": "台北 展演空間",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797925305000,
+   "time": "2026-12-22 15:41",
+   "title": "看見百年茶藝故事！坪林茶業博物館「山海菁」特展登場",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54U21KeURpaDFUX3hGNGhUeHVUYk9nTU5GSVFBSlVsTDBXallJQVBfLXg2M2o3SVVtRHZmdHdxUFFDOVA1a0dBeWdGQ0NxTW03U2c?oc=5",
+   "query": "新北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797925229000,
+   "time": "2026-12-22 15:40",
+   "title": "宇宙人窮了2個月翻身！唱紅《欠婚》主題曲 尾牙邀約暴漲3倍 | 音樂 | 娛樂",
+   "source": "NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5nVmQybk9BbWdIMWNxYm9JTkF3VjNZdlV6N3FXRzRsQ1FuUGs3cXdzNFY5elZueTVQRE1GUHJXaUtKRk5YbHVLeVFua1A?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797925055000,
+   "time": "2026-12-22 15:37",
+   "title": "宇宙人冬至報喜尾牙激增3倍 小玉動念買房阿奎送0050慰勞老婆",
+   "source": "自由娛樂",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vUWJYS1QtUTNkbGZhdzg2ZnJhNWFOanVsSkdfNE1YdFAxRXdwNGJaV1hFZVY4M25EMm9CblhRdWZhaTU4ajUxMXBzR2hoVXQwMWFBM1J5aTFuVjlH0gFiQVVfeXFMUFV1YllLWFhlY2k3TGFUNXp1VmwzaUZUR2RFVTMySzNvb2p3Z3o3WTVjZ19hYmxxNHdSRFFEX1RYWUVuWHB1M1FaNDVrQ2dSd3A1OVRNc29FdkM2WXVCUTBmU0E?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797924464000,
+   "time": "2026-12-22 15:27",
+   "title": "台北成人展男客對互動女模襲胸性騷 摸一下慘賠20萬",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hZlA5UDQzZER3X01yVU5KbUxuRWRDbDh5S2ZxaFI4dl83QkFrbEFMbnB4WWZnVVBwcm5nY3N4d2paR05QaXUwTU5rZVdSRFh6c0dPRWRVSEFHa0pwMVZTZ2hxb1FpWndw0gFuQVVfeXFMTXRiLVhibE4tUHV3QXhmUnZwVzhENW8zS0dHLTQyU1FWY0tLZUpaQ2ZJQVhvNVZqRlFFMmI1VFhIZTVScC1QaXpiekQ0UUVrRkFHaXkyMU5mU3A4T1lIQVN2TExmQ0l0OEFKS1ZNZ2c?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797923880000,
+   "time": "2026-12-22 15:18",
+   "title": "新北耶誕城8大燈區房市出爐　「兩大燈區」單坪29萬甜甜價",
+   "source": "好房網News",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oekRQQ0dDNklLeEFieUUwNFJscXhlRjF5WktOWmQyaGc0R1BXaHBQLWQwNXE5cmZFc3V5R2I5MjQyTDMxTERYS0ZlS0VkanRLbkxrSjgzVE83d05famlrTnBOcFJlZFd4WU1V0gFwQVVfeXFMTTN6WG56N2VpNkNMUFdTck4xNXEyUDlwNFdBMGxINFZXTjlMMjZPOVk4Tk4xdDB3QWdfYkJtTEozc1RmR1QtSU8wdFlJelJLS19lbU95OTdtWjI1a3ZJRl9JeEhNV1FyWGgyME5GaGRabw?oc=5",
+   "query": "新北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797923348000,
+   "time": "2026-12-22 15:09",
+   "title": "坪林茶業博物館30週年特展「山海菁」開幕",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rcGtuT0VGMDVYaWZKVG5zem5DZzNtVDlPUHNzV2didzZKdVJZYThNamdXSTZwZlUwV0pWcExaei1VNk1mcVk1Rkx5TVVDTkx5U0E?oc=5",
+   "query": "新北 新 活動場地 開幕",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797923340000,
+   "time": "2026-12-22 15:09",
+   "title": "公寓惡火租客竟想\"衝回火場\"! 透天厝燒光\"婦命喪火窟\"│中視新聞 20261222",
+   "source": "中視全球資訊網",
+   "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQYWhqcml6VUZOZmJEdWt6WjQ2UVk5a21hSUJPUlYyMzZqYnVqanFUNlB5dGpaWE9DLTlta0p2dzFrQXMtRDBLTlNZaktzcU9LNl9VOEs4R0w2OXhzYm9xdUVLZnAyLWxTUTFpbTlHNDU2U1hRaUxIRUF2b1lKcTZ1emR6R3JRT0dlbTV0RncxalRUcl9UdjhwTkFoUzNWWTQwVVBBR0hsU1o3WDdiRVNYYm01NEpQVHRSaVZ4a00zZVVjSkpodXFlSVh4dWNIRW1PdVRVbW50d3hYaXJwaVEtNElCalJmTkVsYjRNY2U5VEJjQlZXQXJTWURLMkpxb0hSM3FzSzlqZHZ0Q0UyTkx3YzlTcjE2bFNHOUl2ckx4MnFLTGEweFA0Q19xTnp6bVI3bHk0QnkxcjZXdnljVDhGRVBDRUEyZDJ0c052bHR5OGhmTGdSc3Fza05vcGFSZmtxQ3Z4eDNJaEtyQkFDTWdTaUo0ZEwzZklzbFNZU2k0Q0pWbXduczEyOC1xNm1BOUU?oc=5",
+   "query": "新北 新場地 租借",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797923194000,
+   "time": "2026-12-22 15:06",
+   "title": "坪林茶業博物館年度特展「山海菁」盛大開展",
+   "source": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PXzZkRl84eVpQUTdKOFRteTN5cXMwM056Qk1XMkVfdGVWYXpRNkM1YjFmdXVycEpTMHhSWTJCeHVUQ2w0NEV5T3pWX1h3VnQyWWx0VlF3?oc=5",
+   "query": "新北 新 活動場地 開幕",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797923115000,
+   "time": "2026-12-22 15:05",
+   "title": "一首歌唱紅尾牙暴增3倍！宇宙人買台積電、寵妻送0050 還準備要買房了",
+   "source": "噓！星聞",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkdnhzS2RwMUVhYTRCcHhrWjBwR3lDTW9QblFrVHR4dkdGUXJBc25Qb09SdW9lQ0Jnb1JqVGg3MmJwWUR3N3BmQTdNLTUxVVRhamFjWV9MS09VZm9NeFBv0gFfQVVfeXFMUGR2eHNLZHAxRWFhNEJweGtaMHBHeUNNb1BuUWtUdHh2R0ZRckFzblBvT1J1b2VDQmdvUmpUaDcyYnBZRHc3cGZBN00tNTFVVGFqYWNZX0xLT1Vmb014UG8?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797922547000,
+   "time": "2026-12-22 14:55",
+   "title": "直擊／SJ藝聲現身台北滑冰場！認了超害怕孤單...最難維持的1習慣曝光",
+   "source": "娛樂星聞",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9iTWxFb21KQmN3cWZQcV91RlFzUG1JNk5NcFlteHNIaFhxSDUxY3d0UGE2QUtLeFhmZHRrUjF2QzlORHRfd1cycGl30gFfQVVfeXFMT2dlV0lqTXNNcE04UUdOOExTU2hOUzZGVk1SSnVzZWE3aVZBYk9HYjk1MVZ0eEctNGpnNW14aEJOTkFQNGZoODRfdFdrZU5CQWZqMWlSb2pVSWhNT1k2OGM?oc=5",
+   "query": "台北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797920400000,
+   "time": "2026-12-22 14:20",
+   "title": "聯徵中心表揚績優會員機構 54家機構獲獎、深化金融風險管理",
+   "source": "Taiwan News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JYmpYSnloMXRpRFFQVGMyVHB1WkZpdC14a0JpdnFaMjVtVFlVeDJ1cXBrNW1Na0hoMm8wTDk2bjBqYmNKVnc1eFJfZEZIckRyLTdCNUNFMTg?oc=5",
+   "query": "(\"台北洲際\" OR \"臺北洲際\" OR \"台大醫院國際會議中心\" OR \"張榮發基金會國際會議中心\" OR \"公務人力發展學院\" OR \"華山1914文化創意產業園區\")",
+   "group": "competitor",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797919478000,
+   "time": "2026-12-22 14:04",
+   "title": "新北板橋1月16日、2月13日名人講座登場 即日起免費報名",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNV1hFaFBsRXBnQXFJbEVNMklRU3h4VUdtWGI1aDFxY2pOcERxdGExTDRpRWw1TmpFcFN0bEtfQi14bFJQc2ZvcFRCTDBQY2RYQ0NxZGNTUWVXbnczaVNwQ1RwVFk3SERJVUJnQjNIN3JiN0pfdWxJVUZFaHVWVEVkQVNZaHFQUjBvbDdNakZPc19uWlNCZ2tLeW42UHhKcUtwaVFRZWRGdERxd1lZOXVORjQ1eUtfUFVuWUxsMkZTaTN5NXkzd2xZXzl3ekkzdzVhSTdkQ0RyU0F5Q28zemhUbTVPSktqSFlTeWM1T2JXUTh0RF9OM0s0RWhEcURaNXE0Zmw0SF9ZYi1famFiWXpaSUJVaFkweXRrLVE4bGQ2ZmdseV9NdWx1WlZFNWszUmZ0RzlyZVBRQVdQTDZBSF9jUllOaGllS3JmeGtKYkVn?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797917835000,
+   "time": "2026-12-22 13:37",
+   "title": "台北士林HOLA聖誕節重新開幕！400坪新門市開跑 推三件九折與滿額贈優惠",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOSEhjeGJkVEM4OU4zV0dCZDE5ZHNjbGltYUs4NjB6bFAyV3Z5LVhKa0RZd05kTmdlTkozZFJ0Q014dEt0UzhpSmtmVVZqMVZkeVhycHFrZEsxLWtPczlrdW1YclNnNmZTa0J3Z01RYlBpYnB1Q0docS1ualE2YzQ3c0VMc2lzQ3dQVEZ5Y3lqcmJQTm1aLXZQSkpyLWxjME1vNEZGa1NoRjJrVjZEMmU0Nndpd3VOV3gwMkFIbFRhTE42ZTdSZEVZemdCQ2ZoeFB3UVBxWm5yTkp0WGQxUkRqSVU1VGJPTENObGIwVmRnRTY1ZEVjZXlxUnE3X29HdU9NQ2s4MmJRTHlRNkhYczZ4OFlwa2t5amdOSW5ORl9ueGJuX2VqdWt2ZE9BZUZuZUllVWFnc0o2aHdQYTRtVXdYUmZrVWhyYWl0c3QwZnVsSQ?oc=5",
+   "query": "台北 新 活動場地 開幕",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797917056000,
+   "time": "2026-12-22 13:24",
+   "title": "籲政府「租霸條款」速修法　台北租服公會：應保障人民財產權！",
+   "source": "富房網",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yZjR5Q1hHUEpoOVFhVGlWR3hHSkpUVENtVXJJUzJyWGRVVnYxR1ZrX0JXNnFEZUwxZU1jVF9qRzR1QWxIQVNXempOZHduUdIBX0FVX3lxTE5tQzZDZThDSllScjhXajRWcjY1bTZYV2QwaHpkRlppWmgwaXU0Qi13ekNMS3YyWVcyT0ctYjlLWG54WFhjenFjVk5NWUIyamhpWkd0SldKLU1rblZMQ1E4?oc=5",
+   "query": "台北 場租",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797915903000,
+   "time": "2026-12-22 13:05",
+   "title": "2027 新北公寓大廈修繕補助最高 20 萬元！1/1 開放申請，外牆磁磚補助範圍擴大",
+   "source": "果仁家",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5qVGhMcklQay02YTNMTFl0Z1VPRzRTbHB2RFNWSHVPUDZYRmswRUdTbFBfa2xNZ2hYWU1MRFR1VlVodENSRUU5SmNHdTREU3c2MFBz?oc=5",
+   "query": "新北 場地 開放租借",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797914739000,
+   "time": "2026-12-22 12:45",
+   "title": "全台最多！台北租服公會會員衝499家盼2027完成租霸專法修法| 房產新訊",
+   "source": "udn房地產",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13ZnZ0a1FDMDZfVnI3dFpzenFHQWU1TTAtWXo0ZHEwclg5MDdqTzBMWDZuU0Itd242N2pOWmFxQzNqVks2TllpVTZWbnFVbXBxRW52R2RNQ1Z6TUdr?oc=5",
+   "query": "台北 場租",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
    "ts": 1797913393000,
    "time": "2026-12-22 12:23",
    "title": "新北行憲紀念日與元旦出勤規定 勞工局提醒加班費加倍發給",
    "source": "LIFE 生活網",
    "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxOYzQ4bnBaYVVDUXFpdFhfSjN5WGVqbC1kX1J5cmJFb216bUppTGhKMlprTll2T1FsRWNLanA2N0RkYTF0aEJsZ1JTX0FfSWg1ajUtcVdqdEQzZVdLNzVmX3JCUGtmMnRYOWFDVHphRktuZ005UFF2cWJ6cWhiTmJoS0VoSVZDajRfcGNrSl9kdDRTNFIya2UxOHg3LVVSY1VnNlpUOFJOSEJmWlh3b0VJMTVEclAxaVB3OVZaNG9scDN2UTVPdDJOTF94eXRJOV9BR19wdElyaVp3RVpZTldLRkF6U1lMWkllOENwQkRZZXYwZnZFY2dWX2JmRHZOZWJYLVlIZ3diVjdDaFZjdTkwOVNIa1FYTjhjUnhNM3E4S0tLVUtJMGxSNElRRFhEMDQwQlI3b293cGFpaExjSVdmelpNWVF3bDlTdUsxckw2dVo2TDlmeGphdm04b3lXSnNLSGZiODZ2TzhILXVaN25GYzlOaHZBbkVFcHB5V1lnTWg?oc=5",
    "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797912512000,
+   "time": "2026-12-22 12:08",
+   "title": "從坂本龍一到街頭巨象！ 台北5大藝文活動獲獎展現城市文化創意",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NbXplOER4Z3h4RF9LMUo5QllxZ0tFLTl6c3I3b0FyYWluckxFQ1Zuaks0SFhyY2RERTZSaGJsZ1ZLaU5EWERTM2RRTnFXTzE4Smc?oc=5",
+   "query": "台北 展演空間",
    "group": "venue",
    "reason": "沒有場地名稱"
   },
@@ -31,6 +931,26 @@
    "reason": "沒有場地名稱"
   },
   {
+   "ts": 1797912000000,
+   "time": "2026-12-22 12:00",
+   "title": "跨年煙火哪裡放最久？義大999秒奪冠，新北、六福村、劍湖山施放時間與入場方式一次看",
+   "source": "未來商務",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fX2l6Q0JGQmFFNW92YXV4VVM4VWJ2STZMUWdIWjdwdWs4ZVFaZVdWbmEtR3NjM1hzMm1vQzh1ZXctNUE4dEhTdVZ3b1JxZTZCQkh5TA?oc=5",
+   "query": "新北 展演空間",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797908471000,
+   "time": "2026-12-22 11:01",
+   "title": "藍晒圖迎來新篇章！台南經典打卡地標回歸 夜景更有層次！",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPNklycWhQRVViWFBTczJ0SzRxSnVwREpvTTdjOVAwT1psVmhOeGxjbEpaTlc3WUdDZWFfUC1JdTljeF9OaHRxTERpb1FqWkE2dVM2ME5qUVh1a1FzcHBpajU2LUs4SVJ0TWk3RzRyVzhIek5sRmxuQWVkWEh2aTdKc3JpYWNuNDV3bThLQzJCVVJRM19ZcU1yZklLVXVSUHI2Y1ZUcWR2NUl0QUV6ZmtrTTlIZl9RX1V3emFVUjdycEFXYV9sUlNoWF9ySTdYdTRTZDV3RDJ4QXQxUTRReWZoaEMzbFNpT0ZTb0F5eld1MGtiMkpMNXEyTkJlYlZod1lKWjdEX3pkaVRzNzdzZ2daSUNXYVl3MmVTYUtoaE1pQi1IcURaVUYycW5XY2Vvb3F5U2dUazBQYm5FdmRUU2ZDaEl0dUZWTE1XOWl2VzFvbWYxV1lteHRJQzdJYTFrVTNDYmV1MWhZcXE4dw?oc=5",
+   "query": "台北 文創園區 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
    "ts": 1797907990000,
    "time": "2026-12-22 10:53",
    "title": "聖誕禮盒推薦 瑞士頂級巧克力 Läderach 進駐台中漢神洲際 期間限定禮盒登場",
@@ -47,6 +967,26 @@
    "source": "LIFE 生活網",
    "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQVW1KZl9CXzFwVzRFeEczM1p6UHFUTE1HWjdYcFZobG91SU9uazFaZnM5TTU0RzgzaUdfYTI3dl9PanQtOFE3akhnc2hjSTEwaU9PZTI0X3htNUlMc09vUDAzWF93bmNRRjJwSmhJQVlHOG9pc2VPTXZsT1Z5NzFJN0FWR3JZcE5NVk9aNVh6QmtDQ3ZsdENSMjBmUHlQWm5wZWtXSkt4M0FjSzFaNWNzbHBzbWVCTWpkaXFTbl9LSThNVlA3bWtJN0JzMlFzYWx2cEpZeTRtSUJSNjl5M1VSckg2TExmTFktd09YMXJmOFp1TFdXeHVoRDZiYWdYWnp1aW5kTXdzalpFMVpfSVdJdFY2a1ZTYUdJb1UydXdCUnhyaEpKVDVaa2x0LU8xcGd3TEdrU3B4cmE?oc=5",
    "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797904657000,
+   "time": "2026-12-22 09:57",
+   "title": "金融科技展聚焦 AI 賦能 130 家新創共創智慧金融",
+   "source": "CIO Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1peUFLbm05M0c1eHFMSXZtMklabHdEX0ppZnNpdW9aNUNhTXRQc0NXa3BpaWstNHhqWjZSZFlzS3Q0dW1y?oc=5",
+   "query": "(\"台北世貿一館\" OR \"花博公園爭艷館\" OR \"圓山花博公園\" OR \"新北工商展覽中心\" OR \"台北流行音樂中心\" OR \"Legacy Taipei\")",
+   "group": "competitor",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797904620000,
+   "time": "2026-12-22 09:57",
+   "title": "2027臺北跨年搭捷運、不開車！散場搭綠線2站免費",
+   "source": "TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiUkt0bHRyY0hSaEdqZEt6b3ZONERZMGR4TzZCNThtcWF6dEN2NUhnSU93UGlCSUJiLTY3bVdQOG1kSEVTRVZ0cVp0VThOdw?oc=5",
+   "query": "台北 活動場地",
    "group": "venue",
    "reason": "沒有場地名稱"
   },
@@ -101,6 +1041,16 @@
    "reason": "沒有場地名稱"
   },
   {
+   "ts": 1797903295000,
+   "time": "2026-12-22 09:34",
+   "title": "聖誕禮盒推薦 瑞士頂級巧克力 Läderach 進駐台中漢神洲際 期間限定禮盒登場",
+   "source": "17news民生好報",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TVW5jYXdzNnVRUnVyMzQyY1RMSlRSenJhTXFWTFRVQlpiLUtyT1UwMFNETWFndXBoem1jbU5lTGpGSlN5d1R4UFBR?oc=5",
+   "query": "台北 展演空間",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
    "ts": 1797902355000,
    "time": "2026-12-22 09:19",
    "title": "一青窈睽違 14 年台北專場開唱！曝媽媽心聲、獻唱未發行新曲",
@@ -118,6 +1068,16 @@
    "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQVWtwTnlGUUtUNG5ZNVBoX1FSOUZqcFY2cnE5TEJ1LTJudzZRVFpNOHB5NENEa3ZTN3ZZQ0JkNnplOTBkQkRaXzcxdVoyUVdXZHJoOFo1YzJtS1VKMGgtTDRPZElaY0o0TkQ2U3c5QVEzUlpJdGZHeU82VE1tX0h6aWl3OTRvR0dkalRiTS1FR2pjdUlhbDFLU1NueHZ4T2FxNzEzUjFkLUg2V3lJS0xWdWpOYXlUbHZZamhWU2NEWW4tTWJya3FHYmpoLVpMNnpuel9vVGN0Q2daYXdnZXhOdXRaaFQzQ2VWYmc4WkNrM2lhYmdzMGFhS2RUelVzamo3c1p3VHdnQ3BoNTZoRV90NHFjWFh6U3BtQm01WVliLThab1FYZDhhOVJQX3dJWWxrNWQzX1dONUpheGRzVnZxczVxRzBvc1V1MFhweFZRVUVfdWxTQVV6d3VIWDBpa2hMTlp6eHR2ZjFnWmhu?oc=5",
    "query": "新北 新場地 租借",
    "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797897801000,
+   "time": "2026-12-22 08:03",
+   "title": "新北鶯歌鳳鳴公園寵物運動區啟用 毛寶貝有了全新活動空間",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMigANBVV95cUxOaE5YOGFIVXRubzBzdi1LQS1wUENPZjAxNE9laU9IWVFhanAyUVF6dWJxV1IxYnJQeUVtai1fNl9wSDU1NmN3azJQektRTk13UlB0UEVOTExKRXF4ME0tbjFkLWh5bmN6Q1FuaWJ5QnVfVjFFTU1nZFZNQ29zaU9SMDcySzBaaGloZEVKcHM2T0V2aG8ycnl2cDRqNDZyamtaZWw3VkRrcWpoNWdBX3RMZ2dIQ2tPME5PcGpfMmV1MjlmTFlKWk9xdHppNE9KOUhaOXJNNmxITVBTdGpzVHlhZFNqTXNaQlNVLVI3Y1JYTjMtbFpvYWJvRzhic2FTUFNyTnAxVWRxbElXUHFCemxpak1wS2UyS1loaDJHRk5DNzVaVG1DNmhxXzlJRmdRakY1S3dveWNYNlRPSE9ZNzN1TEFTdTI2UW5RclhHeXIzSHREUzNDQXR4YTM0bnY4SDJCaFBVNnF3TXFvWktlS0s0Ukl2a2h5YlRObGo3RlJoZWg?oc=5",
+   "query": "新北 展演空間",
+   "group": "venue",
    "reason": "沒有場地名稱"
   },
   {
@@ -148,6 +1108,16 @@
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9uUFNPR1FaMnRld1ZtTzg0WHJlMkx2SU1FWW8xUU44OGw1Rjk3OUhENW9jTWxTYndyVzRmb1pMTzdfcnBTZDUzYUVHOXQ?oc=5",
    "query": "精品 台北 快閃",
    "group": "luxury",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797888600000,
+   "time": "2026-12-22 05:30",
+   "title": "板橋光復運動中心試營運 兩週免費",
+   "source": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QTWZiNVBEVjlUQTZtV21odGF1c29BV0FmUE9sWjVNcDNtZTQ4dlBmeXRJYnRpaURIOFgybEFuVUxWNjRKZS1UdzJjX1djaGZnQjhYa0JFUDNuM2MtTC1rSGJ30gFnQVVfeXFMUFA2ZzJkY1R3b3B6RE9obUpPUERNbkFTQ2s1NUgzaXE2bjg2a0ZlSmVKN0RkLU8wdzVDN082d3JSZ3J2cElBakJLSXZaMEZkTnNDOHBVYzFzdS0tTHZLQ1hBR1RvZ2xxWQ?oc=5",
+   "query": "新北 場館 啟用 租借",
+   "group": "newvenue",
    "reason": "沒有場地名稱"
   },
   {
@@ -191,6 +1161,26 @@
    "reason": "沒有場地名稱"
   },
   {
+   "ts": 1797868800000,
+   "time": "2026-12-22 00:00",
+   "title": "串聯胡適故居 中研院「學者之路」遊程審過",
+   "source": "udn",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5NVIzUjRoSi1jcjdNOERVMENDUjdObjJCN25HYm93SllFTWhSRFVfakZUSVpmQkZPVnNRUG9QQ1p2UnBHSVFlQXlZcDByMU4t0gFWQVVfeXFMT0NlQlVIdURXRENCMmJtcDdSTU9LdUxOYTgwUW1DUkZ5bGZqV2M5bWQ2QUlDME5Lc0NHaDYwZmZ4Qkh1X2VWSGFYTFdNb2dtTDhja1IyNXc?oc=5",
+   "query": "台北 場租",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797868800000,
+   "time": "2026-12-22 00:00",
+   "title": "一個租霸逃租，包租代管業者損失超過50萬 台北租服公會呼籲政府儘速修「租霸條款」",
+   "source": "商傳媒 - SUN MEDIA",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSmZ2Y1ZETVA5ZlBGRmQwU25MendfSFV6b09pWjBMMEtveFlrU3Q0MzJkcnd5UC1odlN4MGVTZC1kMWN5aHFHd0VjdERrZGRpU0Y1Ym5ZQUt2cWE3UkRndl9LUkRwTTcxaGxuX0RObGNwQUlGR0lMcGxtT0wzUHlFTzhXd1B1M2NPVjBvLWtjOXUwaWpEVUNxZk1zQjY0Y290QVlVNGkyZUlIWGZmUVIwMDZLc1dTMmZlQmZCQk1hWGdOQmc1djhUejJhd0NFMnFhZzhHU3RVWGhuZw?oc=5",
+   "query": "台北 場租",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
    "ts": 1797868691000,
    "time": "2026-12-21 23:58",
    "title": "新北治水八年有成 六水治理打造永續水環境",
@@ -198,6 +1188,16 @@
    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNSmtua1hBdkItT0hpX2x6Y2Z2SEpYN3daVzdaeE40LUN3UzNPRFl3Y2dwQXRXTEhicnZaZ1ZzVjF5M3FTRDR2RURNV1NZNlVBcVc4NlNRdi14WUtyaERUV0xJMTlWbGh3SDVXYlJfckpkdE1NQzVFaW5DbGZDV3hZZnJILUxhaDF1LXBWcHplMTdPZjlqdVNzRm0zRmdFN0NfSTVfaWZGUXowTDBsTFdLOXpIRUVXWDFXaHhhZzN6ZEFHTWdPX0ZDeG1GVXEtYmUxaXVFYm02Q2ZvUk82bXBBR0t1Qlg0STAzUmx0dlRLajM2NG9vSldPNGFMbkpOcmJuNlMwV0Yya05aMVdXbUNHUEFMLXBfUmd6NGliMFlZZlhhdFhFY285ZDc5VW8?oc=5",
    "query": "新北 尾牙 場地",
    "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797866460000,
+   "time": "2026-12-21 23:21",
+   "title": "板橋「光復國民運動中心」啟用！免費體驗2週 設施亮點一次看",
+   "source": "TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fdjBZVTRGeTVlVEIzZG9BRm1mWmVHLVpyc1lJUjNsNGdOZWtVRWJBT0RkNkhFcE1mVVNiVVdqaEtaNXRlQlB1dTZCeTUwdw?oc=5",
+   "query": "新北 場館 啟用 租借",
+   "group": "newvenue",
    "reason": "沒有場地名稱"
   },
   {
@@ -209,6 +1209,16 @@
    "query": "台北 場地出租",
    "group": "venue",
    "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797862871000,
+   "time": "2026-12-21 22:21",
+   "title": "台北萬豪 Marks Teppanyaki 11週年慶 推出「三國和牛宴」",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUzN5NGF6VElQNDJGTS1QX0NTZGRtdWxXSmlNUS1vV1lkTHd1VkJCN2tkTE40ZXQtQ3B2UzNueURlQ0VkS2RWZmtVOG9ZT21fOXd3NFd0WWcyM0FNSndlWmZDWGdLS3hwZEI0MUlHTlJsQUszdEZVaGNpTk1UaW5BOUNHbl9qVlBIN2FB?oc=5",
+   "query": "(\"台北萬豪酒店\" OR \"台北喜來登大飯店\" OR \"台北福華大飯店\" OR \"台北美福大飯店\" OR \"台北文華東方酒店\" OR \"台北六福萬怡酒店\")",
+   "group": "competitor",
+   "reason": "飯店新聞但與場地租用無關"
   },
   {
    "ts": 1797862868000,
@@ -251,6 +1261,16 @@
    "reason": "沒有場地名稱"
   },
   {
+   "ts": 1797857205000,
+   "time": "2026-12-21 20:46",
+   "title": "《原子少年2》人氣男團太寵粉！8帥祭出「8對1合照」 新年限定福利全公開",
+   "source": "鏡報",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aQlhBYndidnoyRWotN3JNbXNJOWdVSHktZEFGaXRqY1RtdzZCTW5PQzJSd055WENsNW9wNTFzZThzdUlQNkxQd2dsaXU1UmNDZEI0?oc=5",
+   "query": "(\"瓶蓋工廠台北製造所\" OR \"瓶蓋工廠\" OR \"花漾展演空間\" OR \"花漾Hana\" OR \"統創NUZONE\" OR \"NUZONE\")",
+   "group": "competitor",
+   "reason": "沒有場地名稱"
+  },
+  {
    "ts": 1797856753000,
    "time": "2026-12-21 20:39",
    "title": "Burberry史上規模最大的展覽免費參觀！用英式幽默說出經典風衣與格紋的故事170年歷史一次看過癮",
@@ -258,6 +1278,26 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjZWFQdkVya1hjNE5GYndGSDJDeWxtOVlTZDJLbnRFLWhwVXYtNmR1TlFkOVdtQzJXU3ZXR0JtVUJtT0dMYWRWZVE0eVJVTjVqLWRVOFJhUU1oUGxnRWFDbzhkMHNMZXh3Z2JFU1lR?oc=5",
    "query": "(Fendi OR Loewe OR CELINE OR Bottega OR Burberry OR Balenciaga OR Valentino OR Delvaux OR Longchamp) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
    "group": "luxury",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797854630000,
+   "time": "2026-12-21 20:03",
+   "title": "新北板橋光復運動中心12月21日起試營運 全館免費體驗",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxONEhWdmhDTkpaSWhucjNqMWI4S3NJUEE0aEw2SXBidW82N21mU3VfSkJJamM2UkxyRUw3dGxuc2w2TE12XzNRNXNqemdMUENnVE5DQ3R0b1dRdE9vdEZLMV9ERG1jVE5WejBsSVp0bnhQdWUtUDgzazdJZW5LOWRIcU1BN2JSc0dZNHRBaFBWbXVHR3hFTVFrV1BTUzA5b3JlR0NlNFcwRkJXZ1k1ODd4dWdfanRRTUFtWFBXbHdTSTBjdzNRVm5mT0haUHNVeWE4cGZmbFhlVjJnWWtaMXNkOWhqNFYzZkFuQTdWb2E0amNVWWR2WEpBdXhWUnZiNFBWRHNzeEZnWG95andLbjRMYU1yODZQVDZYdDNWMmpkWlZHZGlOSDN1d3Yzbm14MVZMNWkwajFKU0lSemVydnNBQ3loSGNuTG5iT2dOZUkwTUx3bmc1OFE?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797848830000,
+   "time": "2026-12-21 18:27",
+   "title": "防標租蟑螂！國有地現狀標租 投標保證金門檻變貴20倍",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOYkZLZmZaUzI4WUtiOENkX2R3djBWbDFVLWZWSjdadkJFV3hNV0hRNjlHcjh2a1l1SW4ydDRMak1QMGdCV0dLZHdqNWg5bF92emNYOGlxcEJYd0E4ZzRqMXppYkNtaWVHYzFFV0VPNHdwMFdZc2xkY0VUcldVR1NneTFPMjhrVjZwLVNmRG5zR3BjV0VITDQtTjB2TW1KWHZORElSb3FhN1NiU3lhRGZMZ0VSQWNObXBXdFVXR3FmLTBia3FKWWo1MDhTNFo0NTZzOHhGV3VLVWVEV2ZhdHR1ZFpUazRkWkNVNlpSWUJ6Z3pHOGVJajhCbVB6RU52ZEFtanBTREtvWVVtQ3hLTGtyMkVQTFpUNEkwS1RORGlVRlR2NE1WdUFLVkgzcmpsMUt2RzBUQ1ZBNC1RV3lTakE4QlIxNXhRMHNPdGg0cG9nc2hfa0FTSkVWRFBIM1lKZ1A4?oc=5",
+   "query": "台北 標租 場館",
+   "group": "venue",
    "reason": "沒有場地名稱"
   },
   {
@@ -331,6 +1371,16 @@
    "reason": "沒有場地名稱"
   },
   {
+   "ts": 1797845331000,
+   "time": "2026-12-21 17:28",
+   "title": "平安夜限定「超級滿月」！「最大滿月」亮度高出30%，天文館加碼限定快閃活動",
+   "source": "Harper's BAZAAR",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTU4ycktXQ3VNVWgwb2JEYjJuUE44Q0h2dG1LcXc3WUlKbWx5SWs2YzZBa1JRYjE2Tl9ydm55X2EtbHJNV05na1ZkWlBHdm1aeEdIYW96ZWhlZHlXb1FHaktuX2lZcGRtMDFnaWl0d2d4Q0RFd0hpRGZPU1JaSmR2RVFZMzRPeE1lZ1E2OC1ZYkZuMzI4?oc=5",
+   "query": "精品 台北 快閃",
+   "group": "luxury",
+   "reason": "沒有場地名稱"
+  },
+  {
    "ts": 1797845322000,
    "time": "2026-12-21 17:28",
    "title": "2026台北新酒吧推薦！2間質感酒吧，黑膠音樂酒吧、下午3點就開門的無酒精酒吧",
@@ -338,6 +1388,16 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tRmJ1ZmZFYm9HbXFZQVp6RlVHTENwYXNhZzV6VTNsMGNuVXBGR1hXd0d3ck5wNHVvamxaT0sxQnFrRUVxRVlVaHpMaTRkNHI4TDNWaVJoelpkS3Ns0gFiQVVfeXFMTnZnM0RDdjRBajc1SGUtaGt0d3d3SUNtVG1tY1gzNXdxMkIxX1IxVzh5a2JYVWVVYVVadW04OXJ6WVM0YTdHemdEak9hWTFQSzZOaVlLamdGY0pTWERxeFVKbnc?oc=5",
    "query": "台北 新開幕 展演空間",
    "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797845040000,
+   "time": "2026-12-21 17:24",
+   "title": "教父牛排101旗艦店12/24試營運　首推28天乾式熟成老饕牛排",
+   "source": "ETtoday旅遊雲",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtTG1IYkZfRlBpVDRWMkpPUHJyLWJkWmtna05OQ2taQXN3OVlYSGZHQ3ktOUpZRm11UFBzZE9aY2Y3cHEzQlNTY2VUTEJlY3hTY3ZJa2N5MVZGZ9IBT0FVX3lxTFBlUWFmbkZfa0J2NXY3SmQ0N3BGTm5BZWhiV0hWcENYb3RrWGdNTFhrajk5anl1ZFhKblRyXzhLRDJIYmtFLXB5eHRGWVk3ZVk?oc=5",
+   "query": "台北 宴會廳",
+   "group": "venue",
    "reason": "沒有場地名稱"
   },
   {
@@ -378,6 +1438,16 @@
    "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPTUJYOV9uczk3SXdUa1pha1pnd2VNY01mazFmUFZOVHducVRWZklZS1E3M3g2TDlJLVFoMmpwUlJiMGJ1SERBVzJRd19hTmlrSjI1ZXhldmpxcWRjM0VxTzJwOGx2b3pyY0FIM2FYNDZxYnFGYzFYLV9vUEo4YkVTQXg2YzJYNDhNYTAxTzdYOXZSRXRjb0hfVnIyeUtxRVBCYkMxQ2ZVbkc2UjJ1N1cycEVOSXE2aTlMYmU5OW4tQ2JFWjE3T1VsYjZVVG5XZFNJbElqZndkamFhNDF1MDNvYVZpc3R5bV85LWU1Ni1FeUFrMDd1WEdBa0IwdjlMN2F5VHRPYTBGblFwemR5TzItWVotbkhadlpCNkUzdXNIUEZOVTRKTmd1STBWRUlsQ1plSGI0MVROY0I1QzJzNDY3TEpGM3V2UWsyLXJwbTVoNk9rNUxLMWFacEJoVjNzNERWMjBMOW9idl9TRG5SMVV3YkFVcDRaY1otNU1sTG1LelpCWVRTNnBqZjRpLU5CRGxKOWRPMkhoSmV5dw?oc=5",
    "query": "新北 尾牙 場地",
    "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797840646000,
+   "time": "2026-12-21 16:10",
+   "title": "Škoda 內湖展示暨服務中心盛大開幕，年服務量能達 6,600 台次｜CARNEWS",
+   "source": "www.carnews.com",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1OWE9GdXNIRmRvUTg1dkdYb0lZYy1xUDhsUnhrQUdSdEV0ZVBUN0tseHF1a1dsRnptRDltU0twMGx1MTBRNVMyaVBHM29jalRLT3U5RWhtQQ?oc=5",
+   "query": "台北 新開幕 會議中心",
+   "group": "newvenue",
    "reason": "沒有場地名稱"
   },
   {
@@ -437,6 +1507,36 @@
    "source": "女人我最大",
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YRHp1U01PaXhYcGdGSDdPejF2eWF3ZmtEcjNoclVLVm1FM3pDR1UxOXhiaVZGci05c3Vra1VMakpWS0RvQXNEbm9PWGdJOWpJ?oc=5",
    "query": "台北 文創園區 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797836442000,
+   "time": "2026-12-21 15:00",
+   "title": "《棕色塵埃 2》3.5 週年冬季快閃店於買動漫台北旗艦店登場 多款紀念周邊今起開放線上預購",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2JPVVBtRWRYNWlFaVdfdHZDanIzWVNhNnN0eEtac2dWT2FkenJacUg5VmJzZFlFbUc0am1sZlVsZzRza2dKOW9RLUFCT1BSMzF2d0VaUWJuOHUySzg5aUJPcmc2Z0M3RTBjTWo3azA2RFpKQ002bTlfNUZZMXkwdDNUQWk?oc=5",
+   "query": "台北 新 活動場地 開幕",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797836187000,
+   "time": "2026-12-21 14:56",
+   "title": "羅東林場場長宿舍好美…日式歷史建築標租掀熱潮 再創文青新地標",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Sd2otSVpNQ01RbVZ4eTVqY3d1M0szOVNONTJTTFRGWEh0ZE1GYXk5RlBLdnBhS1pwM2NVZENmaG1RZUZMQXI4X21nSXBlODY20gFWQVVfeXFMTzVPUktjZ1A5WTQtdDhBN2t4T1ctWEg2OUFnUlBRem9ldVJvWWFnbzR0N0pvaURFTWhOMUpidlVGMmR0c2xvdlFYUkxYNmRBalctUG9DeVE?oc=5",
+   "query": "台北 文創園區 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797834130000,
+   "time": "2026-12-21 14:22",
+   "title": "台北車站大廳移工席地而坐引民眾抗議 台鐵回應黑白格大廳可坐不可躺",
+   "source": "天天上新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2UzhXX3FnaHdhNGtHSi14M1ZCNldGUDN0SFlQWVpuRFl6cHNyWnB2QzJyc0ttMm9DRUtHeVc4OGtoYnE4SFhQU1FySVRLZHM?oc=5",
+   "query": "台北 展演空間",
    "group": "venue",
    "reason": "沒有場地名稱"
   },
@@ -571,6 +1671,16 @@
    "reason": "沒有場地名稱"
   },
   {
+   "ts": 1797825914000,
+   "time": "2026-12-21 12:05",
+   "title": "歲末最暖鉅獻！",
+   "source": "翻爆",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QWmYzd3Q5NTlkMkNqZWs4Zl9aSG1xSXA5cmxKTXZuM1gyc1ZKNTIwWTJ0ZmN4VXpRanVESS1SMGxIMHFaMndlemNSUE1sYjA0dTRULWlobEhnTlU?oc=5",
+   "query": "台北 會議中心",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
    "ts": 1797825900000,
    "time": "2026-12-21 12:05",
    "title": "Lisa杜拜晚宴佩戴寶格麗207克拉鑽石項鍊！席琳狄翁也曾戴過，6.20克拉主鑽超驚艷",
@@ -598,6 +1708,16 @@
    "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQSVpZcVRmMFlGTzE2OFRlSTJXUUFzYVRWZWNCVWJEcEhHeHpiQ2doallqZkVRSUctT0pJQjl3Y1pidHpRb0sxTDgyLUt6Ti1FRG40dnF2MGZIYjhFNzFmZXR6MGN0SUIwdmYyLS1oSEI3QlRPQko2MG44UnBGNnNrR0V4TVE5WlYxRlhjTVJlRUZPR09mbElUSkFaQlFGS19IeTN6c0xrNDJTVl9LV1FMLW9USDlsRzRvQURmUmpoMHpvQXdoTDAtRWZBT3Z6MlR3dENFSktieUJhYngycEVvS1RCWU1kai1SNW9rZGZobHdFRWFZV2E5ODNURk9FQWFBUWNCYzgwR3pfUXNHb0dYYUhzQzhaNGhEcVdZcWVKQ0w3RXZiOU9JRFJ1bnZpV1h6VEpKTkx1NEVJUUlYT09fRUlxUmhiLWU4RkRwQmpPbERUdW1HVjduTno4SmxDNzVoN2pfYWFhb3pGVDEtTDFUTXVtYURDWFdPRlNJTFRDLWlGbGZ5T2RYOUxNYmRIZng1RDU2N1NTbEwyaXlrd21EYnEzQQ?oc=5",
    "query": "台北 場館 啟用 租借",
    "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797824735000,
+   "time": "2026-12-21 11:45",
+   "title": "淡水國小創校130年迎新校舍 新北打造山海美學校園",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPaFBtR0xadk1qQnZmSFhmOFRFdkY2LWp2WGxXTnFubjNYb1QxRnNJdmZMcTBfZHd4VXdUOW9yZjNfVG9FOE9EZFNHWWxuT25xVXZyRG9JQnlyaU8tOUxHWUZoMlI5LVhyeEhmSi1RcWI5V3FSVDJwbFNhLTd1YV9Nc04yRmFad25mZTdnNkE4Z29HRWRDT1N4NWg0YmlkemhHejB3T3BkYVRieWJqdE94RzNTY2tfZl9fT0RKdTkzQ3BMTEJIRWZfdHhodnZpdW9JLTZoTlBxRFV6TEgzbVRxbml1UjlOWXg4ZHJzTzVod1NhOVhTdlhTaDBVMlFlU0dITTlOb2J4VENMUlFNR1VkQkxkNmtDQW5KMjIxS19qYWRUNGRsMy1IaTNET2t4c3VWUWN6Q1hHR05OQ19LVEtXejZtdkViZWlN?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
    "reason": "沒有場地名稱"
   },
   {
@@ -689,6 +1809,16 @@
    "query": "(\"台北國賓大飯店\" OR \"台北遠東香格里拉\" OR \"君品酒店\" OR \"維多麗亞酒店\" OR \"台北國泰萬怡酒店\" OR \"大直典華\")",
    "group": "competitor",
    "reason": "飯店新聞但與場地租用無關"
+  },
+  {
+   "ts": 1797818040000,
+   "time": "2026-12-21 09:54",
+   "title": "搶佔「閃耀新北1314跨河煙火」第一排. 將捷金鬱金香酒店成為跨年賞景新選擇",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMmw1akxGTVU5Tzl4anRzbWdicFhUNUdUd0Z2RlV1Q0RMNnFCZklLdkFVYXJ0YUYxWU40MUdpOEV2ckZUTjdyOVVVR1lXcVBVbGVCVEFvUnJVWU5NN256NWRRdHJWcEF0eWhtVUVsYzdSVG1TdVU0UHVpTGJlTncyWGtDZF90TGtzR1Nvc2h3?oc=5",
+   "query": "新北 展演空間",
+   "group": "venue",
+   "reason": "沒有場地名稱"
   },
   {
    "ts": 1797816258000,
@@ -841,6 +1971,16 @@
    "reason": "沒有場地名稱"
   },
   {
+   "ts": 1797797400000,
+   "time": "2026-12-21 04:10",
+   "title": "新北耶誕平安晚會 侯率詩班報佳音",
+   "source": "中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40NHl0NUlsMXZiMFFCTF91R3dENU9RT0VRSmM5bkI3eHRMTG5xYndVcVA0bnZuVUlVS3c2aEFORmxRNlh2QkNtTjVzeno3RFEyNnF6X0w1VkhBUXBWSXRvMEc4RjZYZE1vWmk0?oc=5",
+   "query": "新北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
    "ts": 1797783224000,
    "time": "2026-12-21 00:13",
    "title": "KlassiC. 首度舉辦展覽《BLUE IS》！集結 100 種藍色的模樣，限定 T 恤、免費周邊兌換一次看！",
@@ -931,6 +2071,16 @@
    "reason": "沒有場地名稱"
   },
   {
+   "ts": 1797765480000,
+   "time": "2026-12-20 19:18",
+   "title": "7年前和茄子蛋...如今只剩他　黃奇斌重返同場地開唱：男兒有淚不輕彈",
+   "source": "ETtoday星光雲| ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tX2M0eFBkMTY0TGR0M3ZwTTZFRWhJQVhjdkFLY0hwWWZsdTZVLUR4T2pnNzRsUWp2dTdrMmVPOUJLdDNTV2FXN2p2UzByQdIBTEFVX3lxTE5od2MyTTREZ3VvTkFYRjVnTnkwVlRfRWRPME1yaUw0czJBUWt3dVZtUmd2RjM5WE5OdkZUVXBxcmE3dEtJVlJvZzZQUDQ?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
    "ts": 1797761760000,
    "time": "2026-12-20 18:16",
    "title": "黃奇斌睽違7年開唱！台上「豪送6億」歌迷嗨翻　當爸3個月吐育兒日常",
@@ -983,6 +2133,26 @@
   {
    "ts": 1797753600000,
    "time": "2026-12-20 16:00",
+   "title": "敬老卡、愛心卡新制上路！65歲以上長輩換二代卡，舊卡還能用嗎？使用範圍、3種申請方式一次看",
+   "source": "今周刊",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNXNWRnFzZmtHUEdsOTA5dnFRYjMySmplNWs0VnFsVWZ4YzNWZmpPNHBhVFR5eGg1M1NtbjRoMk9GckxUeU5sRFRpZzBTek83S1VXbVJIVUpVVTdYYlJ5S3BobDJpajFiYmw5bGtHNzk2YjRMcmR5M2JwVVhHb3RuQg?oc=5",
+   "query": "台北 新場地 租借",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797753600000,
+   "time": "2026-12-20 16:00",
+   "title": "打造聖誕金色記憶球！2026全台聖誕節活動25+推薦：哥吉拉聖誕樹、聖誕市集資訊",
+   "source": "Harper's BAZAAR",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMklhc01QdnpFelUxTmRoaDBNdWFiX2ZWWlVnVzVKZzZQTXdlVjcxZ3h3My1VVTJZMjRkd2w2d3NlXzFDQWNWWXJycTdYeks1bHF5akJnbUFKTGZkc3daTkh1SUtxU3VJdWhFOUxTYW50MVVvU0R0M21mUHUzeGIxME4zN0FhREtUWmZZ?oc=5",
+   "query": "新北 展覽館",
+   "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797753600000,
+   "time": "2026-12-20 16:00",
    "title": "動漫歌姬KEIKO首訪台南被蚵仔酥很有感！驚喜宣布明年登台開唱",
    "source": "壹蘋新聞網",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR1BUNFRPdXNRYURCdjhnT1JaUVhuX05QU0NJV2RlbjBjQjJDQlk0YUpMazdhUmVuSlJIQk1qcUFSaFVJbnp5U2JtNnZ3VGRpV21iUklNY25BdlFUTFlKNXFtU0hCMURiU05Oa1hMVllLeTNQSUIxa3JNSGpORDdLSHZ6SEtBREtaSUE?oc=5",
@@ -998,6 +2168,16 @@
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX0lXeW1DNVVzdVMwNEVlZ2xQbHFUU1g1RFhEQTRWZVFQbVlIVjJrX2hvaFIxRGIxLVNTbWZXSW5tUEpqM2VtdWg1YS1HUExnLUdGbTBldkxZdjlLci1lLVhFOVoxdnlna2x5UTlyVGRwR1FyZ0YyUkRFRDZfSGd0UDMzTVBXQQ?oc=5",
    "query": "(\"台北世貿一館\" OR \"花博公園爭艷館\" OR \"圓山花博公園\" OR \"新北工商展覽中心\" OR \"台北流行音樂中心\" OR \"Legacy Taipei\")",
    "group": "competitor",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797747496000,
+   "time": "2026-12-20 14:18",
+   "title": "強化大台北地區服務網絡！Skoda全新內湖展示暨服務中心開幕",
+   "source": "Yahoo - 汽機車",
+   "link": "https://news.google.com/rss/articles/CBMigwNBVV95cUxNRDRLWjNad2tiR2R6dks4R3J5Qi1ubnBVbTBfajBkaFhobUc3cXdpOVd4aDdjamN4VzVzNjNwUWlYZFpUbjRTbld5aFlVYXp0b19odDNlR1pBd0ZsbnB0QUxpeDRIZkIyMU5XYTJNR3VyZ3RHcEE1dXl5MW1zMGZVOVFkYk9GWlE2SXEyeGtVME41WVRockxsT01yWDNYTzhTdkJydkFzc1VwZ0kwZEl1TERHTDFiYVREdG8yZm83ZzYycEI3eWVXanRCNi1HNk9ENjgtMDZ0TDUtbHBLNl9veWYtSVJTSGRaaklVQkRoSFZrVF92SGJ2SmhhdE5rdzBNdVlTYUNUa2VOZmxQWFJ6SEs3ZXZRdl9JWTVnTFBNNXc1Skp4R25wNXpoOG1hX0x0Y3F0LUNULS1JdXk2LU5QWHl6OWZ0aUw4V2R3X3kzLUFDQlB5WEo5TWt2WDVfWkoyOUdPVUloSUlPUXAxQnlZVW9YcTlfcHBCUTJfWjBiUmtFSWc?oc=5",
+   "query": "台北 新開幕 會議中心",
+   "group": "newvenue",
    "reason": "沒有場地名稱"
   },
   {
@@ -1051,6 +2231,16 @@
    "reason": "沒有場地名稱"
   },
   {
+   "ts": 1797737627000,
+   "time": "2026-12-20 11:33",
+   "title": "Škoda 內湖展示暨服務中心正式開幕 佔地 560 坪強化大台北服務網絡",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xWHY3THVZSTk3bUVYSmd2bTRQYVVaUU1sekY3ZEdZSUt5amp2Q3kxWVJIX0Zfb3BScDBucTRhN3VGNF81RGNxakliRWdJUGZvTzhHRzlEcloxZ9IBX0FVX3lxTFBORmktSEFDTHVlbFdQc1Q3SnlMQXdMTlZSVDR3SmdOMC02MjN5dHlMY2pQajh6X3RVWWNLdHhqX2EwUWZXbjdVdVNQQTVoNjhPaF94cUFMaENxdi1RdVV3?oc=5",
+   "query": "台北 新 活動場地 開幕",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
    "ts": 1797736860000,
    "time": "2026-12-20 11:21",
    "title": "14度飄雨天照跑！温貞菱「台北馬全馬42K」完賽　素顏舉獎牌美爆",
@@ -1088,6 +2278,16 @@
    "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQcmNERWtLckQwU25ValAwSHJJVDZzQUZXbUJmazFzYkNqZkp4al83TGgxYTd5Q3htWUlDeXNzSVQxemNPZF85a1Nyd2xRdFNOOEVRNllFZHJDNGdHa1ZQY1d2QV92RW80Vk5OblRnRWVRQTdwbG5MR2M4UUJPNkRpQ2sta2dtUEx0UVBpcWprUjN5bjYyQVlKS1BXdEZ4aTBKSHpyNEpXZlRfX0dCaHE5ZF84bnNVek1yYTdpVmxVempHUlZzQ0kwaGkzeEd6RHljMlhjUUVUWXhwcjhoY21vLXNPa1RSWmpkbzFxMTN6ekp1WXVXMEpFdlp6YzJnQlZHcmE2cEVZMGJVVEpxMGtuNnYwbTkwSXhmMi0ySHduUTk5eHYzdDJUdlVYb1FzUjNPUHp2d1JYVjZxaWhRYXMxRHBRUV92RGROM3JmVlVacUFUZ0tWYTIwczdHNkttdnBNandTUlZZNkhvZUVYc3k1N1NLSFNHLS1tR050Qzdid0FuQlhiUEtlcTZWbTdlWER3a25HQWRDekNrUQ?oc=5",
    "query": "新北 尾牙 場地",
    "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797735232000,
+   "time": "2026-12-20 10:53",
+   "title": "Burberry 170週年上海大展開幕 以劇場為題展出1917年風衣",
+   "source": "品傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15YnRSNDRTR1h3REZKenA0Y2JNSUJBOFd5UXUtM1I2Z0hzX01RcjFQZzZFampuTHRVdTZqNGpYdDFiUVczYlJVMzdKN1NoUlk?oc=5",
+   "query": "(Fendi OR Loewe OR CELINE OR Bottega OR Burberry OR Balenciaga OR Valentino OR Delvaux OR Longchamp) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
+   "group": "luxury",
    "reason": "沒有場地名稱"
   },
   {
@@ -1451,6 +2651,16 @@
    "reason": "沒有場地名稱"
   },
   {
+   "ts": 1797670875000,
+   "time": "2026-12-19 17:01",
+   "title": "全台最早跨年！台北兒童新樂園放2場煙火 666元套票限量300組",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNbWo4dW9jS3ZYRDlqN3hCODRtVEF5VkZrYnBScXI0MHk1OFZsNXlLdktzSDdNV09HNVNiM3drODR1NEx5MEFjS19MMThhTkZFVHk0Vm1FM2lJb1JQMnEyOGFGSDhzUkJuay1nLUVMMzNBYXQ4UUNrQUNyVEozM0xpQ1dwdDBFQWNDNWZfZ19oNkZGdVFDbDBhYlp3SnBoZVdqNmY0NVZMdldvZDl6TnBxbGU1QWpBWk1oSnlWYmlXWVVUWlVza0Z6X0Ffay1JVTNTQTNZNENKYmlTVWpIUkRqdVF1WkFObHg1SVc4WHRwcE9kY0Q0ajhoODBFdU5PUUdGVXJaS2RibjYxT1J1ZmtPV0RpdFExY050ZmlYd0lpcFcxUGh6cVcwZHY2eXBJOWU3RmRwTW56SE5CN3pVX0szSjFjWl84TVZfYkhVMUlraE80SEx2RkprQ3V6eWJGdTk4cUpvU0tXME10M2hXVEV5YVVBNA?oc=5",
+   "query": "台北 新場地 租借",
+   "group": "newvenue",
+   "reason": "沒有場地名稱"
+  },
+  {
    "ts": 1797670111000,
    "time": "2026-12-19 16:48",
    "title": "玻璃章魚、摺紙蝠鱝太魔幻！江詩丹頓打造手上的微形動物王國| 流行消費| 生活",
@@ -1503,6 +2713,26 @@
   {
    "ts": 1797667200000,
    "time": "2026-12-19 16:00",
+   "title": "Atarayo ASIA TOUR 2026『夕立が去ったその後で』in TAIPEI",
+   "source": "https://www.tmc.taipei/",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZeEJZQm1tcHdaOFpRT1pSZkZPaWtJZ2VMWGw0dzJtWW5YY3hMeWpFdUV3b0wzazRZVkprZnF4Snh4aURLdmc2eFZacjJWYzNHbVBBN3FQSk9fSjA?oc=5",
+   "query": "(\"台北世貿一館\" OR \"花博公園爭艷館\" OR \"圓山花博公園\" OR \"新北工商展覽中心\" OR \"台北流行音樂中心\" OR \"Legacy Taipei\")",
+   "group": "competitor",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797667200000,
+   "time": "2026-12-19 16:00",
+   "title": "讓音樂點亮城市夜色！A|X Armani Exchange以歲末派對連結新世代",
+   "source": "BeautiMode 創意生活風格網",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JTm5jbUpBYktvSlg2U09VX2V6MlhhQzZIWXJBYl9sODZFVmlETW1wN3ozOHhqVmltdmtqY0tBWmdHMWZlZjJhMXIwZ3J5TVlMamFSaDNFdHdVenV1NGc?oc=5",
+   "query": "(LV OR 路易威登 OR 愛馬仕 OR 香奈兒 OR Dior OR Gucci OR Prada) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
+   "group": "luxury",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797667200000,
+   "time": "2026-12-19 16:00",
    "title": "【台北好去處2026】一日遊、一個人散心及好逛地方！台北景點60推薦附交通捷運出口",
    "source": "U Travel",
    "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxQSjlkeEsyN0JVZHpsSDVENFhmRHhYRWkwUFk2RVJlUWtzc2hXcThOZXIxYlN3MFp5YVl5NVdwdlpNaE1kZ1I1aThrb21xTzc5T3RNeDdIUXpFdE50Q3FoWmJfdjVkWGVELXRmUHNqN3R3SHZibzQzcl9jcmh6NEVkUVFHbEZaYXF0ZlFVS2tBT0s3ZS01MFAyb1ZsTjBZRDNBSHYtWVBhei1EYndvWkNfQlZuOU1sbXIxRXUxaEs1Wm9ZeC1pUEZpS09ZekVTcmJ2NmVZQnhsSEw1TEJCVzl2U1ZTeGNwMnNuWFp4emhUMzVLRVpKUFhWMmRPLXlYTEFfRWg2NnM3WlhFQjAtbjMxR1Ryb0w0eWk1Z1dZaExycklNalB4UGJyS21aaVhucjhiWVh2akR1Z1haUkROOGFEVEdqRFI3NEtIZmEzTlg3UDc0U0dXdXROTmdnMzQwM29SWmtOMlMtbl9UYWh0N18wejBvdkRMX2RHNnNPYXI3cHY4b1d3a0M0ck5IcEZ3c2V6N0xIZTFyLVdaTXpjZW5uOEU0S09KQ1lM?oc=5",
@@ -1528,6 +2758,16 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN3lRODFTMk9CcWd2c25mbEtqZ0JqaTFKbVU5UEY3bDQ2dy1nb0ZxRE93MExXbzZnNkhnaG5QclFMNTdLRFZXNkg4Z3UySU1Td056WU9WRkJKd2VQckxtaHI4MzRpWEJ6WU1NZEg1MVM1UGtNN1Jwd3VuU09KZjFWS1U0MV8wbDhJbndtYUZaWHpQd1U?oc=5",
    "query": "台北 展覽館",
    "group": "venue",
+   "reason": "沒有場地名稱"
+  },
+  {
+   "ts": 1797666414000,
+   "time": "2026-12-19 15:46",
+   "title": "愛玩車／台北再添新勢力 Škoda內湖據點開幕",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcG1DTzY1cURvejY2emVSdFJpOENuT0dhTGJOY3VmVHV5bXNDNDF5c3oyak5zNEFJQ1hudHJXRlowSlZnNDgtN2Uxc0JPeDN4T3ZfZ28yTzJ4aFhLdlJpZ0JRRXE4NE1za2JqNUNFTmM1Ym9WWXhYMjJRZzBxcmQ5TDJfMV9zcEt0NDB2VC1NMVZTZ3FTN0pfNFkwMWFHMGtBYllXcExuUGg4SDQzY1o2M0FUY3k5SlRleUNSTV8wSjFSZzdES2tfZ3R6cFMwdEpOa2tDSVlJbDUyalJZb0lSX254UmpiN1daMkdZTEI4ZXBWSGM2SXhXQkNMYlFjcVd2aFk5SVhHUGgyMEs0d1ZicGNyQldBZWJ3TExv?oc=5",
+   "query": "台北 新開幕 會議中心",
+   "group": "newvenue",
    "reason": "沒有場地名稱"
   },
   {
@@ -1759,1247 +2999,7 @@
    "query": "台北 文創園區 場地",
    "group": "venue",
    "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797643500000,
-   "time": "2026-12-19 09:25",
-   "title": "台灣最新百貨公司要來了！「1.3萬坪超大商場、捷運就能到」吃飯逛街方便， 開幕地點時間曝",
-   "source": "風傳媒",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HZGZfdGJkdmZtN2FhcVprWTJlWG83SktsRWVOc1FRcEJJLUVkM243MDRETHo3ZmJUdWlxaks0YXl1MFQ0cDQ3SFJaeWdhM0FG?oc=5",
-   "query": "台北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797641024000,
-   "time": "2026-12-19 08:43",
-   "title": "台北民宅惡火疑女租客縱火後逃逸| 社會焦點",
-   "source": "太報 TaiSounds",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBISnBYVXY3X1ZCS1VEYW9xLUxCTm9BOTFqX0pJR3l0UXMzNGNIS1luS2ZSbFhwX2Rwcmp3aVRKd3VleGpFOWVhZXdXZzU3OG00M3MzaXFWamEzQzcx?oc=5",
-   "query": "台北 場租",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797640080000,
-   "time": "2026-12-19 08:28",
-   "title": "台北中正區凌晨民宅火警！22輛消防車馳援 疑女租客縱火警方追查",
-   "source": "newsdaily.tw",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TY1N1czJvLWNaaGhUN2Fkb1VlSzlaVndGQk5heFlNVkNFWVJDeEd3RWJsdHZuMUlITUlacTN0NG5XaTdONXZDek81bDVLZw?oc=5",
-   "query": "台北 場租",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797639720000,
-   "time": "2026-12-19 08:22",
-   "title": "電子廠尾牙華碩20日領軍開跑 網傳邀請日籍女星出席演唱、鴻海已澄清非事實",
-   "source": "知新聞",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YV2NFZFphUWdmTE8wOXJqNnMxZWg3MkFxVmtwMzFEV1ZJSmd3OHo5cVk5STVIVGZmOEM0dDVyYy1KRXRLV2pkZGpValRlMm5yRFJ5Ri1OVW9wYWJfZFRSQWV3a3NIdUtJYXZESjhpMA?oc=5",
-   "query": "台北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797638600000,
-   "time": "2026-12-19 08:03",
-   "title": "新北新莊IKEA 12月20日舉辦認養會 邀民眾前往互動",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNMDd2WUhtNF9ueXV5cXhLMVVYTFV2bzhjZHBFU0RFV0xSeEhJNmNWeG1ITjlTVVNDWGo1T1NDYWgwcjFmNXk0SElieXozWkpqM0ZaTHJuTWFHQVdQMDlMcVIwclJWaGp1VFVmd2Z1amVSX21yRzVRMUZxcTVZZlktUmpaM2hjdE45WVZmemlsN3c3VExQcHpsNDdDUWl0T0U2b0tFWjVFNEVXWGJYMG5RUHRkMS0xTlNrbGEtbk5taU1EZkdNck9OMmtGVWxwTk8xNEhxV0x0Rk8wbUlsWldPZDhhZG5Ha3daSjZaaGttZnZvcm1wSTZjT011RmhrZGRTQkIwNVZaUERpRGREUEJsNHplMVVITkZXalNIdzF4RUtVTTdJYWdxZnJFZEY?oc=5",
-   "query": "新北 活動場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797638400000,
-   "time": "2026-12-19 08:00",
-   "title": "晶華推12款五星年菜 攜手光之藝廊打造新春藝術禮盒",
-   "source": "壹蘋新聞網",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb3REX3dhaGgxME90Tjd6dU1mcldFUG1fODdQclJqcC1KTFQ1RzhzX1hiM0ctRk93LWFOTWhXNEdXWDVkZlMwUXBDa0NoWlk4YlJTb2pXaDN5S3piSFVnVEtFWWo1c1FqcFZ2Qnl0VHBNMUNkQVU5OGpzcWE3VEhUV201NFQ?oc=5",
-   "query": "台北 宴會廳",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797637153000,
-   "time": "2026-12-19 07:39",
-   "title": "從衛教到AI科技，寵物知識平台「PetTalk：說寵物」打造全方位寵物健康生態系",
-   "source": "www.yesmedia.com.tw",
-   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNbW1ldVQ2Y2I1X3ZnelVKay14clhhekdjdFpNTnZvU2g4ZkNqNlNWTTJSTVdxZWk4amtncXMxUEM1ay1pc2Y0bWpMbzV3ZVhCV2RETmJHOVU5Y1JRR1FiX3d3QUd1TEN3NXVpRFN5QzEyTlRYQTJzX2w3NTQzU05Ecnhkd3hTaV9va1NEVEFoeVVSVXlOeXdWUWxyV0I2cUZTc3dwMG1qSHZjX2ZlMjRtM0YxWlVWRnJ6RjJCQXJPSlh1MVc1UWJjWWVJYmhWOHA5WkNKQnBuSGE0dHVBRV96UjltOFQtalJhdmYxNkpqdDc4Z1JkTTRkNGdIVFE5ZERqakN1cnlkZ1BLbWNqN2xzNnRUVXl0Q09ITVFLckRCSFQtdllOOTNEOG1fa1ItaFNKWFIxV3pFYnFlWDNCeDdNQWpQeFA2TFBLaDFB?oc=5",
-   "query": "台北 活動場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797636686000,
-   "time": "2026-12-19 07:31",
-   "title": "台北市民宅凌晨火警…疑女租客縱火逃逸 警追緝中",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lWVpmaEtwN2VjeEcxSnVlV0tORDJ4S2NrMW1xWnkySEZzMlJOQmNrLW9aeWZfQjcwNGNQNXFqMEJObmhZSHdzZzZ4REdjOTBC0gFWQVVfeXFMT2o3b3RfQzRhenNwOWx1cTV0TExVaUg5QUV1U1NZeThSXzNIUEMzY2g0RHptdkVjSkRMSHdCd0ZLOGxXaFF2c0pRcVRTendZWjVQT0NTR3c?oc=5",
-   "query": "台北 場租",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797636686000,
-   "time": "2026-12-19 07:31",
-   "title": "台北市民宅凌晨火警 疑女租客縱火逃逸 警追緝中",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CWHU3TEdUT18teHdwRWZyZzlHWnMxWVZQdkU0dHhnQmVyYjU4UTNJNHJGQ25HSVBwWjVJUUhPX3BtQ19YczhUaDFValNXbERNc0JPdXdxVEFrOGxQSWRadWtjX2RRVFlkSDdkUUd4X1lzZ9IBVkFVX3lxTE9qN290X0M0YXpzcDlsdXE1dExMVWlIOUFFdVNTWXk4Ul8zSFBDM2NoNER6bXZFY0pETEh3QndGSzhsV2hRdnNKUXFUU3p3WVo1UE9DU0d3?oc=5",
-   "query": "台北 場租",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797629760000,
-   "time": "2026-12-19 05:36",
-   "title": "香檳蕾絲敦南旗艦店插旗台北仁愛圓環 網羅全球頂尖高訂婚紗 實現新娘夢幻嫁衣想像",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ycmdoVFlMWTl5N250bFVMVU42LXpER3NpWXp6VGszUGxMMENtUmxDSWc1a3VmT3Rwd1VwVHBIeG05WUtBYTBGbks2NkJRMzVl0gFWQVVfeXFMUE51UUhQRF9xbmw2WXVzZk9FeFZfZmdaNkw1X203N2Ftb1RCZ2g2QmhvZlJLQ0hYV1p6Zld4VHhJR2FFcHVTbEY3T1czc19IVXZmR3JqSUE?oc=5",
-   "query": "精品 台北 快閃",
-   "group": "luxury",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797626516000,
-   "time": "2026-12-19 04:41",
-   "title": "冬遊北台灣玩到跨年 新北18大活動遊山海",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMEozcUJXNDZ3bW42WHl6YWYtSkdwa0Z3VTE0VWVSbFJwQlhuTi1qSXpWSnktR0Jvb2xIeUkybHNXMk9PUmg5VDBra0htN3FlQXZ4ZUtrTndyYVFPSzFlcXpNMnhUNXVUdlI0YWd6Z1ViZUtJWGJoeE9rX0Z5YjcxYjhIc0FfZUU?oc=5",
-   "query": "新北 活動場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797626516000,
-   "time": "2026-12-19 04:41",
-   "title": "冬遊北台灣玩到跨年 新北18大活動遍山海",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zTm50MkRybkZrb0xjc29YVElBcXFma096UkRNTURXa1lxMWE0dll1aXdjeEY5WV9NaGh2YXhCNWN6dXdISnV6cU1Hcm56VzZ6c3c?oc=5",
-   "query": "新北 展演空間",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797624216000,
-   "time": "2026-12-19 04:03",
-   "title": "美出口管制黑名單驚見智邦英文名！華運遭列管 智邦去年拍板4.54億元租倉案",
-   "source": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pXzdmd2YyU0dwLU5fcENYX21hd2ZhUUR5OVFOMzdTV000MFVqVjlCdkhaalgyYlNIcTZRUW1Ea0I2MjhTN1FyRWtlU3dNaUk?oc=5",
-   "query": "台北 場租",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797620305000,
-   "time": "2026-12-19 02:58",
-   "title": "《絕區零》西門地下市快閃落幕！羅斯凱利法多張現場照公開！",
-   "source": "JUKSY 街星",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE11X05fWURiUkZUQVdZemtMREV0bjlYU0U3bkFiUk5oS1dydjU2NTBNVTlsRURuU19scmV2c3UzNUgxbEluazBhalQ2N1Y?oc=5",
-   "query": "精品 台北 快閃",
-   "group": "luxury",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797619693000,
-   "time": "2026-12-19 02:48",
-   "title": "討論牆 | 米其林綠星餐廳「陽明春天」進駐圓山大飯店！推出限定蔬食套餐，台灣茶席體驗一次看",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iM0NqTy1QVWRwdGxNV3FjR1lrdjFudWlzVHROQXhlMF9iQktHRC1GQkduam1IREJCT0djZEVaajM5dnFScjNFRE1rMWR4YkhLZEwwQXJ6TkJrUkkxa3EzWEZwUHI?oc=5",
-   "query": "(\"Zepp New Taipei\" OR \"圓山大飯店\" OR \"台北君悅酒店\" OR \"台北晶華酒店\" OR \"台北W飯店\" OR \"台北寒舍艾美酒店\")",
-   "group": "competitor",
-   "reason": "飯店新聞但與場地租用無關"
-  },
-  {
-   "ts": 1797618299000,
-   "time": "2026-12-19 02:24",
-   "title": "智寶擴大IP線下布局 3大人氣動畫IP進駐華山",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUXU1d0pqSFF2NTZtVDdxa0tNUEJ5RU5mLW1tdHVjYW5qQjgyVlY4eDB2NnMyOU9VczBnN18xbFlsWWd4ODlIREhKMFFodUVDY0V5VWwwZEtOQWhIajhfcEk2RDBzNEtnT1ZWOVM2cERDbEFFcXNfLThJbkJXcHJrVnZKNDRCQQ?oc=5",
-   "query": "(\"台北洲際\" OR \"臺北洲際\" OR \"台大醫院國際會議中心\" OR \"張榮發基金會國際會議中心\" OR \"公務人力發展學院\" OR \"華山1914文化創意產業園區\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797613021000,
-   "time": "2026-12-19 00:57",
-   "title": "2026台灣智慧建築協會成果發表會匯聚年度研究成果擘劃智慧建築未來發展- 好生活",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcWo1cGxXdFRoS0RTVGl3aENOTWZvdkhnWTZMdzZ5aWR5dktxTGRVVzJXT08zZDZqMEotQVlyU3Q0X1FCalZxUHhqTjRpLXZLWGFsWFF5NmxGWXlkaDFyQWJRR2IzSUR2Q2xWNDBZT1Z0TGNCeHM3aVBfVTdXRW9mZEZFOXEwRjc1RTJOSQ?oc=5",
-   "query": "(\"IEAT會議中心\" OR \"IEAT會議\" OR \"德事商務中心\" OR \"德事商務\" OR \"集思台大會議中心\" OR \"集思台大\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797612865000,
-   "time": "2026-12-19 00:54",
-   "title": "從衛教到AI科技，打造毛孩健康新生態",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTW1UcnJxOFEzOUFZNzlublJFNnZOR2lpYkoxbTdZQnNXMGNMUU94Rk9jNzM5Q0RKU2dRektkMm1BVFJ5LWdHSGJFLW00a2t0bVIwOGV1NHFQQ003UWZEX2Y4andhS3drR0VOX0kxREZyTTh1bENDNUJCTUE2eHFsUThpYkl5ejBrVUE?oc=5",
-   "query": "台北 活動場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797610391000,
-   "time": "2026-12-19 00:13",
-   "title": "討論牆| 新春圍爐送禮一次到位！台北文華東方酒店「雅閣」中餐廳推出限量佛跳牆與手工年糕禮盒",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZUlh4MnNGajh1X3RUc1FkcE1wRUpUTXE4b2lJWVFNcWMzWFB5NnFLMG5mS05aRGNPZG1NOXVxN1p2WGhDNjZvS1liYVV3dG5HUUV4TDNMM3dyZ1QxQzVocFpuTmc?oc=5",
-   "query": "(\"台北萬豪酒店\" OR \"台北喜來登大飯店\" OR \"台北福華大飯店\" OR \"台北美福大飯店\" OR \"台北文華東方酒店\" OR \"台北六福萬怡酒店\")",
-   "group": "competitor",
-   "reason": "飯店新聞但與場地租用無關"
-  },
-  {
-   "ts": 1797608400000,
-   "time": "2026-12-18 23:40",
-   "title": "無劇透指南《藥師少女的獨語》「宮廷的試煉」沉浸體驗展12/19登陸華山",
-   "source": "4Gamers",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVFZuQXU0bVJBMUdWWHdhUkNOU0l0ZkNQZGVMbnQ5eFZseGc2Wm5CdHY0SHdtZFJTNWhKU3QxSFVIN1VxTUxVU2EwYjFDaFExb29iUmJNV1V4MzdCNmszQlQwQ0JZYjlOUFFGdFBlSEs0VUZIazFOSE96dURoeExuSlRzYmdmbDdZWmU4d1YwNDU3ckFmR0FuejFuSE1Fak1vWDZwb09peDRtX3J3TEF4WkJoY2FOaHlvUU5VODFneWI3UGlEcmtZ?oc=5",
-   "query": "(\"台北洲際\" OR \"臺北洲際\" OR \"台大醫院國際會議中心\" OR \"張榮發基金會國際會議中心\" OR \"公務人力發展學院\" OR \"華山1914文化創意產業園區\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797608353000,
-   "time": "2026-12-18 23:39",
-   "title": "從衛教到AI科技，寵物知識平台「PetTalk：說寵物」打造全方位寵物健康生態系",
-   "source": "樂聯網",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBKeTAwa0xRNEc1ZTdCa2hHRGJ4bjJZWm50dlRZbGJpc2IxbzEtV1FiMFE5SVNheS1FcGZiNU9rVndUb3QwVHo0bXg3dw?oc=5",
-   "query": "台北 活動場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797607925000,
-   "time": "2026-12-18 23:32",
-   "title": "Y22站開發案簽約！斥資113億打造蘆洲新地標 估2033年完工",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOeFVpaHdIWnB6ZWlONGdaZnZYenA4SkNGRzl0X2kzcDktUTg1M1ZFZENSbUdPdVNtMTFqcFhUUjdaNk1OckNUMmlHZzRWTWlIdl9nTjM4T3otSkN4Wk9GaUptRHRnRG1kQnJwakFteUJlQXRYeWpkTU44OEJ5NEExZFhiVm5nemkyWUw4YTQwX0o1OVRwZUxqUEN4dW9PTHltcFRjeEFtdi1oYmhfamxDSFVNZjJoMzdialNWYlczV1FlUWtoSzhRSHhzRlBHS1FINnhCNzYxTFhzUlNpd09rMlI1UHZCR3lQdXRNN0tkX2c4eGpnOC1aeVpIUDNubU95dnctVGRXUXhCMk9NaHFId1F5RUxrSXlZTk9vdGs0UlBYVlozd2s1Vzl6bkdybEU?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797603840000,
-   "time": "2026-12-18 22:24",
-   "title": "台灣宗教文化創新論壇登場 劉世芳：以民主自由傳承信仰",
-   "source": "大紀元",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nU3dQd2x6Y3NsODJ3M0paQ0NtVUh4djJodVRMckhpMm5hTDE3cE9ESzY5YTJ4WGw2VUFVODQ3c1F2UFhVRTdKd0c3dHp4RWktWmMtWFl0ZnhJOXZLUDU0ZU5R0gFnQVVfeXFMT20yVTRhMGs0WUlyYzFUbUtiYVloSVYyUVd0OWNULW0wVHdPeDRsSFNmMnZPSmx5Q2J6Z3Ftd295ZnFkWEg2RXR3eHBrRWxEUENoRnBPcEhDM205X0JkcTNxNkttSl9pUQ?oc=5",
-   "query": "台北 新開幕 會議中心",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797603628000,
-   "time": "2026-12-18 22:20",
-   "title": "台北動物園部分熱帶雨林區暫停開放 馬來虎暫別遊客",
-   "source": "放言Fount Media",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QVDhsdzJWX1pMb3NhWWdrLWdaQ010OGJIb3lpUmE1eWtfd1EwNmFqNFQ5Y2pKeElEREZhZURCX3lqNTBfckRxM2JNMHl1WG5Yb2c?oc=5",
-   "query": "台北 活動場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797602186000,
-   "time": "2026-12-18 21:56",
-   "title": "新春圍爐送禮一次到位！台北文華東方酒店「雅閣」中餐廳推出限量佛跳牆與手工年糕禮盒",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeW5lc01ZZk41T0JZVnN0SVlMRWlVV25nOG0yS2VMd2ttNVNnX3ZHOEpGNl9UN2lPV0NvbG11eHZ5eTZWRmNNWFZpUUl4dC1fQXR4Nnp0dTM1NVJiY196NzFZVC0yc3BtRG9ncElvNjVDd09EYThEM0pVSGxFaW5xVy1zc1FHX1VraGZseTFKVkxEbnM?oc=5",
-   "query": "(\"台北萬豪酒店\" OR \"台北喜來登大飯店\" OR \"台北福華大飯店\" OR \"台北美福大飯店\" OR \"台北文華東方酒店\" OR \"台北六福萬怡酒店\")",
-   "group": "competitor",
-   "reason": "飯店新聞但與場地租用無關"
-  },
-  {
-   "ts": 1797602186000,
-   "time": "2026-12-18 21:56",
-   "title": "新春圍爐送禮一次到位！台北文華東方酒店「雅閣」中餐廳推出限量佛跳牆與手工年糕禮盒",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5BYldrOUZ3dTJodlg2VHdiSklvb2UxVWxpclRsaWt5cC0tdWY3T1B2YlltMWttTkI0WjI1anhFQjEyVDRPMS1DT3pLM01BZHBrNnc?oc=5",
-   "query": "(\"台北萬豪酒店\" OR \"台北喜來登大飯店\" OR \"台北福華大飯店\" OR \"台北美福大飯店\" OR \"台北文華東方酒店\" OR \"台北六福萬怡酒店\")",
-   "group": "competitor",
-   "reason": "飯店新聞但與場地租用無關"
-  },
-  {
-   "ts": 1797600142000,
-   "time": "2026-12-18 21:22",
-   "title": "常溫年菜熱銷台北凱達年菜外帶12/31前享早鳥85折 「福羊迎春年菜套組」8人份海陸盛宴早鳥價10,105元",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQVVlsT1BwTGl2dXItN1RWOGRYLXBFdnJzVXZJYVNEb0kzS0wyYS1QMEIyLTRGOU5zeEtjZnRpUHRnajNqQWhYcGVMZUxEOFREaFpDMGhVcWl5NS1ONjFTYTV3QkF0MVVKSDIwbWdxNGh6dXEzX19YWkFfVTZEOE9DMy1Eem9TNEFiRGdrRjd3cVd6dFFqYXpseXZMVUgxdXJkQjhsVDZqYlRadTZBLVN6dGlBelBGdTQtWk5qU2NDRU1mMU9TTDZoaEhlakZUWnFfYXpFY2Vpc2c1bGcwTk1LeVZvT0ZIRjZLQ0VKaUpicWR5NWhSOUlwMTZzSGVHNGVqUXRrcTJhakhJckszNlhiU01oYlhwMnoybGh1MV80ZGMyZGp2VFNTOF8tb3R6VWJyeTZqY1IxNDZ0a0c0TENUSzh4cnUwYWdGcEZYRXdmWnhZZWw4RmlOSkln?oc=5",
-   "query": "台北 宴會廳",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797599710000,
-   "time": "2026-12-18 21:15",
-   "title": "匯流10年之後 探討AI 浪潮下的通訊傳播治理與新媒體轉型",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAxRFphWDZPeGYwRmZFUjc5ZVpfVVlMd2xDcjk5V3BIeHRwNjhtM3VDSnFwcTlFcXVlSzVkazU4RDJOdGUzR0daVnQtUXdrOVdoY3c?oc=5",
-   "query": "(\"IEAT會議中心\" OR \"IEAT會議\" OR \"德事商務中心\" OR \"德事商務\" OR \"集思台大會議中心\" OR \"集思台大\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797599461000,
-   "time": "2026-12-18 21:11",
-   "title": "匯流10年之後 探討AI 浪潮下的通訊傳播治理與新媒體轉型",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaVNRZzd0RFE0SFE2S3JfZ0R5aDNWN05JQUtiTHFGUXdNaGxRYmJiYVpIYW9uRGticGFtQUF6U1RyUUlqRF9YQWYzS3hYZ0J0S0dhN0R6RUgyT0locEloVTF5VXdtT1hFQ3VOVHlmdEI0MHh0RkpiSFpSWVJBaDNCN2pGUm5QcVU?oc=5",
-   "query": "(\"IEAT會議中心\" OR \"IEAT會議\" OR \"德事商務中心\" OR \"德事商務\" OR \"集思台大會議中心\" OR \"集思台大\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797599203000,
-   "time": "2026-12-18 21:06",
-   "title": "搶先一覽《死亡筆記本》沉浸式解謎展「正義的對決」12/19 台北華山開展",
-   "source": "GNN 新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hcmhoQ0JpcEV5TmJTM0VJOFVud3V2Y01sRWlHWms1SmZaLXJoYkhDaGtOQ19ScHRqZElMNmZFU29UQTkwaENPWTBLMW5WQVZMZnFWMWs5VE4?oc=5",
-   "query": "台北 文創園區 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797599077000,
-   "time": "2026-12-18 21:04",
-   "title": "台北核心戰區再添新勢力，Škoda全新內湖展示暨服務中心盛大開幕",
-   "source": "CARTURE 車勢文化",
-   "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPZ2ZnWmJ5a2tMQzVxQ0Jmdy10dS1CX0M5bWVIOXpqdC1udE05RHZoOVg5bmhHdkhrRFJYNFFobHd4Wi1lMEVqb3cxS1RySXhtdWgtaTJmUzRwQnF6eUwyMVNfOXV2eWI5cEJETGxLQ28xYjg3TnVlQk9sNTVOSmhsWnU2MktzRHhFSUY0U3pXckUyQWpGOTU5TDdzZG9HdG5INWJsWURENmxiMEdjcWc4RWFsY0lFSUtQWlNfalhMcmhyT0xFMkJmNUFFZ1M0SVBVSDNzbUFjaF8wTDlGY1hINE5XeWp3TVhWUWFkcDFBc0N0VmNWY2FRMlNCdjZKUVREdV9oRjhKTGM3LTFIaVBnZE5Za0Y3cHFleE1xSUkwS19DZ1IwSHpJaWFvRWtpcmNja3ZRNUNlQUZwZ3pVRVV5cVBycjNUcUhDd29vRHlhQUt3WmVJbnFEUXhNNjFyX3ZNdDlBbGFqVFg4OHhnRmlRQ3FPb09TRERMYllVV2h2Zl9sWXl2RkJuUC00eVFOX0N0RlNueTRYNmZZMEc1T1RyTW9YWjZNYkd3SDhF?oc=5",
-   "query": "台北 新開幕 會議中心",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797598800000,
-   "time": "2026-12-18 21:00",
-   "title": "台北聖誕親子活動！南港舊莊分館12/19、20聽故事領手圈，借1本聖誕書換2份禮物",
-   "source": "maygoddejia.com.tw",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DODNxdGdPaDRBbFlsbHZhVjBGRHZkVlpiWlRpdzJtazRaSWhCZnQweDV6QlFsVUhWSUQ0cmxnQjJmQWhJUlJvS202TEkycmc4bjF3Z3ljMGhIalVQc0ZMWlhsbnYtOVhwWTVGNDQzd042YzFEcGhUdnJR?oc=5",
-   "query": "台北 展覽館",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797597649000,
-   "time": "2026-12-18 20:40",
-   "title": "新北感溫祭串聯18項活動 耶誕跨年一路玩到平溪天燈節",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOWTVYdW9yeWZFS3UyZzFXUFNLVnRkVVZld3gwMGp1bUo2RjQyQkJOdEc3MkxENnVxV08tVVI3Y2lzcjRJUzJyTFNzaktObUFhaTNYd0xiZFl2ZjVRMmpwUExIb1A2ZDcwNlJTZ3NTejZTM3pWUUd6SlQtcXhXX3NDUjdQMkJMVlRoa05qelpidGRPVmhGTXRPbTlKU2Q0T0xJZG03anpvUHNSZmJwQ1lrcGZUY3RtR3ZWM1k3QXZ0M0Y4VlZnRlJfbTNZb0MtMjlneEs2Ty1rMHBFam5pSE80a2hsOFVpeWF1RXUxZ0FpcWhQbUFvVFRlNWN5UTRfeGRyLWFiOGliVk4zRjVJakFpMUFEUGhzZzFiOWxEWWRyRXFpRV9HOWlNMnVITkZWMndlNzFHSGNkcFZUSGZRZUhzMGQ1U0VreEhwYUdyTjZmdGF0c2Q2c2JWcUVPQm9oMTA?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797596114000,
-   "time": "2026-12-18 20:15",
-   "title": "打造休閒觀光超市 喜互惠第20家門市 羅東中山店全新開幕",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOSDZKOUgyVnlCZ3VLNVctM2VrWjhXLTFobmIxZUVfUzJqc2dBQkdkWG1kMGdGNnZHaHJTVzJhTnI4d2Y5ZU0tMDJyUXByMDBqTVZZVC03R3JGV09kV1pEaFh1cmhSeGs4cFdfSDBKMnRhelRIR2FRVmRneVJWWHZ4SzRENGRISmVNWTNfRTA4R05zMHRERk5VR0N5eGlGSGc1a1laLVBHVlFkTUpsUFV5SjJkYTE2eGtYYkZxSHJ2SE1ua0JUNUtaT1BFRklVLVY2Tm1nM2hkaDdVbGJSNnN4d0NhVkRaMlk1WFRoVm84Ukx4UmpnR3JILXBGR2pPYjRGMkNmSjJLbkVjQTNKODBSNG1GYjZjMjJPVWxpX0VuYTdnMkFnZXB5SFdPT1JfYVZWNHBSekNrazBCQ0puc0ZtSFowSHFNalZoRW9sbVAwV0hjLUxZSFlpb0JMVkE1SVp6M0RjSklFUDY0d0J1?oc=5",
-   "query": "台北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797595980000,
-   "time": "2026-12-18 20:13",
-   "title": "台北核心戰區再添新勢力Škoda內湖全新展示暨服務中心盛大開幕- 商情",
-   "source": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ORGxnWkVJaDhsMUVPa2NzeVc3SjF3RXVueDBGSmVORzNfVkZqaTJNa1pPNkFOd2dzZ2Y0Y3JlcEpXeWVHWWZkbEFjV3A5UGJ5M0NVamVYV3IyZS1ReXdv?oc=5",
-   "query": "台北 新開幕 會議中心",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797595121000,
-   "time": "2026-12-18 19:58",
-   "title": "米其林綠星餐廳「陽明春天」進駐圓山大飯店！推出限定蔬食套餐，台灣茶席體驗一次看",
-   "source": "GQ Taiwan",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8weXE4SmpMZ3ZCbURvdGREelkybzdkclp0WUZTbldFMnJrU3JIM2hQY1dzOGtWNW1tNDdxR2k5eGpHOEJJWkYwcVNXZ1NOTGR6dWo0enV0MGRCT2M1eUZIZDJ4M3pVeDlxLXdOQS13?oc=5",
-   "query": "(\"Zepp New Taipei\" OR \"圓山大飯店\" OR \"台北君悅酒店\" OR \"台北晶華酒店\" OR \"台北W飯店\" OR \"台北寒舍艾美酒店\")",
-   "group": "competitor",
-   "reason": "飯店新聞但與場地租用無關"
-  },
-  {
-   "ts": 1797594269000,
-   "time": "2026-12-18 19:44",
-   "title": "新竹縣立總圖書館正式開幕 12/20親子護眼闖關寓教於樂",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95bDhkRFFOdWppY3VDUHg3LUVPT3ZfSmNYZWJCc1ZkYTlESzl4YThiZVdDQTV4clNYWUI4b251czZjeFplcURIalpyOHB0UzZtVnc?oc=5",
-   "query": "新北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797594064000,
-   "time": "2026-12-18 19:41",
-   "title": "無印良品金典店改裝開幕 空間革新貨架增8成 | NOWNEWS今日新聞",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wZ2xsdUc2cTBwY0hxdTF4c0p0cmV2VDRJTWV3QzRfQ2tmaWxJOF9fblBNcU1qRHVvVm9hUmRUeDY5bTF6eFFRZm50cWV1Tm0xZVZmbGtB?oc=5",
-   "query": "台北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797592800000,
-   "time": "2026-12-18 19:20",
-   "title": "新北U18決賽「藍白內鬥」 藍隊挑戰9連霸",
-   "source": "鏡週刊Mirror Media",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UWUVybElFX0JVMGNjVEtiYlNlWkN2WDVYc2dtWHctbWN0cDluSGhmcW0zcGRGdVdJc0RTaEQyRHFZN040ZHBaSWVZMW1aN3R5NTFkNlZSc3JodVpj?oc=5",
-   "query": "新北 場租",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797592023000,
-   "time": "2026-12-18 19:07",
-   "title": "無印良品金典店改裝開幕 空間革新貨架增8成",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZWstZDgyZXRWSXFnMXRRYmxkdFdlWWstVEFETXQ4NFZEVl9JSEFSaXRrS0lJRWZkdnhYNUlEMWhaVzJtQW43djhDVndITUxLYThld2JxMHhpcXY4M0tzcVBGNGdpVy00bEpjZlNOVldlamRORXpHbTNVaERhWGMwMHRONzYzY2VIQ2c?oc=5",
-   "query": "新北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797590920000,
-   "time": "2026-12-18 18:48",
-   "title": "2026新北感溫祭暖冬登場！18大冬季活動接力展開 從耶誕、跨年一路玩到新春燈會",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQbHdnSkE4YjhyRm9vQ1psMUFxbUxsWV8tZVJaU29RUmIyalJkWmdMb3lvbkwtVjZfNjdqTGhuZmpMQUtsRGJfazVlUEJhd3FyaUNSX21LMHRNOGtnc3g0dHUtTEUtS1hkeGR4NDMyWUJqWDY5UUxlS09kYzdtOWJ3ci1zZzBBc2FadUhNU2ZLMFBUaFVFbjd2Y2NSejc2ZXdSU3RkZkRYc3VBN09UaF9pZ2hmNFNSZk9sOTdGZHZFOWdjd0NCWEtydmlFVDhiQXpLX0pfblFUSmxhT25qaEh6OWZ4V2dDQ05haDFCZ3FpcV9Eb3lpS3g1Q01sd1hsWkVBYVNCRUtLUlFoTEQzUmFCbzlGZlptbEJILUlTSnR4Y0JQN2ltYWNCQ0RERjBDTS12ZTBCaXM3M1o5QUVOeFZzMUwydEhobDJ3OTlWLXNn?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797590657000,
-   "time": "2026-12-18 18:44",
-   "title": "新北鶯歌12月18日辦理成果展 推蒙特梭利照顧模式讓長者展現價值",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNd0tZY3BYZGZZVThpamhJajJ0NFZHb1c2eXBFeFB5N2hzcEdqNkRlNnhYZklvV2hNV21fMTU3OGxQZTgxZDN4bENGdU5maGFlYWZ3TG9XSFAtREFPRjVRdTVTRE5nZmZJMFh1Q2ZRTWw3TzdPVlBPOVc4VVhIcXZvaUFuVE1uS0lrdVhsQllVZ2pQNXh5QmdvTzF4QWx6OUFwc1p6UjdwMVBmU3lXeTdHLTJFWXY5TkVESy1WT1VZZkFuZ3E0aVhGcDhRaW9iSkJjdmlRZnU1bFJTVkdIQ2hfTmhCVUFUN1dtQXk3T3pteVVuZFVTZ1VoQTdKdlRPcmNxekR0bnhEQTVIUG9Od2d4T1FNQkY3eG9MRjNVcHRMVHNjbkJXY3Y5Tnk1SlhkSTQyYVU0UDUtenV5YjR0LUkxWWxnbWRraE9GN2dPb3IwOTZWOGRzZC0zMFNvdV9UUXR5X3ZzX3duZ1ktd2I2MldEc1BkekY1YVB2N2c?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797590503000,
-   "time": "2026-12-18 18:41",
-   "title": "新北跨河煙火12月31日晚間8時27分施放 淡水金色水岸舞台下午4時起",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0NnBnWnA5bEZUTDlRRm0xUmV6UkhES3BRVElZeDZBVVJBSGdIVDJQOHRWM29kRHBaSG1BWnp4N2Ezc2M2U0ZaV1NCQXpaR2ZZaUE?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797589269000,
-   "time": "2026-12-18 18:21",
-   "title": "除夕圍爐免顧火台北喜來登2027「騰羊・新年」年菜開賣中粵日三廳常溫熱年菜與冷凍珍饈齊發線上指定品最低86折起",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82QUFMM3VldnFWNGZ4YlBNM3hwTFEybGpPYU9MWkctOWN4eHRNN2hHbk11ZTg4NFdxb1NEZ2VjVFpFZHZGUDBHTkJGUzg5aXp3LVE?oc=5",
-   "query": "台北 宴會廳",
-   "group": "venue",
-   "reason": "飯店新聞但與場地租用無關"
-  },
-  {
-   "ts": 1797589266000,
-   "time": "2026-12-18 18:21",
-   "title": "新竹縣立總圖書館正式開幕 12/20親子護眼闖關寓教於樂",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxORjRSZHRJMmZIdFFPZmdvbTF1SFM3TVNhWVBHaWpmNXhNYXQ4SHhkeFpicFVKVWdXUkVqRW9iZmVfY3BBTnE1bGlienVSWkp2WFVjbXlTQzhMOUtYTGg4MjZueTBjRHBkX3ZBdl9LMmJOSmQtbzNOSUlOUF90Y3hUWGlSWnFsN1YtdGdpNWxucGY3NlpiTERZWWljTWtYOG1GY2h3OHhZNjlEY2V3LXdtYXNjTjlKakF6TGFYaEh6WkJOUmU1VE5JSUV3ckwtZVhHREVkNWVreXc3RVRPS0R3TFA2SmZ4UV9iNlBneFJHWTRzMU5OTUU4S3VNb1J0eVhaZW1lSWhPam9TVlNZa0t4Qmx5d1I1eFBJX0IxLVl1Nk8tYTRDVUhVOTE0UFVIZ3dVakk5YXZ4UVZJM1dzQmdZYWVXaXdTa1J1bS1oTmw2ckhZcUlQZWc?oc=5",
-   "query": "新北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797588608000,
-   "time": "2026-12-18 18:10",
-   "title": "冬遊新北不冷場！感溫祭整合18活動 泡湯抽500萬 | 中華日報",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kaVI4MlNSSnpxV3ZFVmdFVENmTTVqOHotYmc1NGpDaGRGaEE3Qml2b2p5djk0bktPeUlQdzd4WGxGRzNMU2R0RlBEOFE5VWRzX09HejNn?oc=5",
-   "query": "新北 展演空間",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797588146000,
-   "time": "2026-12-18 18:02",
-   "title": "沉浸式展覽101開跑 知名網紅搶先體驗",
-   "source": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92bGJRTlRSOUx3Y1BFWTJLWWhfbURKNjRaYmdiTURNNkpFdU53X3RFMjVIQ1JNelJuSW5pUVdyX1dYOUpIdEZpTVMzbE45QQ?oc=5",
-   "query": "台北 展演空間",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797588060000,
-   "time": "2026-12-18 18:01",
-   "title": "迎接2027金羊年！台北喜來登推星級年菜常溫熱食、冷凍珍饈一次滿足- 商情",
-   "source": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41NjdvRmlfTmhlb01qOFRCaElSU3V3eHpwcjd1SHprcXk1RjJhQndOc3pGWVk0RXZTcmpSX2NVQVprd1FsS3otbHlleW1qdzhsMXFRd2VKZllyQnlQVENV?oc=5",
-   "query": "台北 宴會廳",
-   "group": "venue",
-   "reason": "飯店新聞但與場地租用無關"
-  },
-  {
-   "ts": 1797588000000,
-   "time": "2026-12-18 18:00",
-   "title": "把百年工坊搬進上海西岸穹頂，Burberry 迎來 170 週年史上最大典藏展",
-   "source": "VERSE雜誌",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwbmQwZWRUNjVKTVVndEFZRm8zVl9ZV3J2aDgxUDd0STNxQndMcnlxU1VjdDJNdjBEXzMzRHZldFdTeTFCY3hWeTd4dEpFTUNoV095RmRvNl9ZTndtLTJ2Y2EtQ3E?oc=5",
-   "query": "(Fendi OR Loewe OR CELINE OR Bottega OR Burberry OR Balenciaga OR Valentino OR Delvaux OR Longchamp) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
-   "group": "luxury",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797587700000,
-   "time": "2026-12-18 17:55",
-   "title": "台北動物園部分區域封閉！馬來虎、馬來貘暫別遊客，參觀動線、 搬遷位置一次看",
-   "source": "風傳媒",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zSjdqc203TTh2LURXZVRfcTZLR0R0Qy1WTW8wSDRNRUVUX01SUWxyLW9xTjE4SWdTQVRVYlZoT1VwZHRVRmMyWEQtZURjQ3JM?oc=5",
-   "query": "台北 場地 開放租借",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797586020000,
-   "time": "2026-12-18 17:27",
-   "title": "PALLAS帕拉斯推聖誕告白情歌！吉他手小葵喊「有跟沒有50/50」 鼓手大寶為追愛瘦20公斤",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNdmx2WVVzMVNyYlp3Y3VvSDBILUdvUGh4c2F0djRqekVudFB6UkFMSkxTbXE5SkdwUXdRNnVxeUdJWGF5ZjllbWZwZ182eTVhMTZEanVieGYxZEt5V2o1dGhNcHNkbTd4YmFlNFVxa2JMSUFnQXNqLXBhY0hpZkhzLTc2RFpHRFRDZXp5VHVhLXM1aF9hTW9jcFpfUnZPUDF4cExINlZCamRCN3hkOE04T3JjQkJBYnVsSjBiY2d5UnoySmZOV3E2VHpVb0VFZWdaVHVQSkVKMm9aSjBmV1UybnVYUkxrX2dlVHVlUFpUVGhzRE1aOEV0WDdSd2g4OXZxYmUyWDBYNTNHU05qd3otbzB3V0pqN0MzVldkdEFvV0JySURKT3FRY3doZmc4TkZOS0xxSUM1VkpNZEFXdmdVcHEtNDM?oc=5",
-   "query": "(LV OR 路易威登 OR 愛馬仕 OR 香奈兒 OR Dior OR Gucci OR Prada) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
-   "group": "luxury",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797585315000,
-   "time": "2026-12-18 17:15",
-   "title": "月休9至10天、生日住房優惠 台北遠東香格里拉培育飯店人才",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTVlSaW1vN1hvSlRXelRnUUs1bzVJTjNvdlVDLXlRUEZmaXI3blJFX0lxNHQzblFCMGFkZzNhQ2Q1R1VDaUpSQ3BOUC0yWkU4YWhPM2IyMlhyRkxtSThRM0dWVHR0cFptYmlWWUdQU0RRTWtMZnc1ZTRseGhkTVYtMFd4UUFySWlNTHBF?oc=5",
-   "query": "(\"台北國賓大飯店\" OR \"台北遠東香格里拉\" OR \"君品酒店\" OR \"維多麗亞酒店\" OR \"台北國泰萬怡酒店\" OR \"大直典華\")",
-   "group": "competitor",
-   "reason": "飯店新聞但與場地租用無關"
-  },
-  {
-   "ts": 1797585306000,
-   "time": "2026-12-18 17:15",
-   "title": "Maggie姐開砲賈永婕 自稱就是豪門、宣布不看101跨年煙火 | 自由電子報",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtVVNnY2w5UU5lZ3pSbHRyT2RheWJlamhfdkRJOEMyd0p1WkhISnRENkRMeDlKa0NiUkdpUzVlb0REMVNZTWJGaUNOb2JzTWdXMlpaVmt3?oc=5",
-   "query": "精品 台北 快閃",
-   "group": "luxury",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797583083000,
-   "time": "2026-12-18 16:38",
-   "title": "點亮北台北運動新地標！迪卡儂正式進駐士林串聯陽明山、天母、北士科啟動「北區運動金三角」全新篇章！",
-   "source": "商業周刊",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aRHVPRTNrOWpZVXRXU25VZk9HY3g2TEFVRDJoQjhLUE0ybVlvZ0xSQ2d1S05FRFNnNUJGS05NZDFiNklyaUpaN2I4Qk5IMDFLTUVZcGVqblRSUkRzS0FacU5YdzgwQzQ?oc=5",
-   "query": "台北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797582780000,
-   "time": "2026-12-18 16:33",
-   "title": "新北板橋消防新廳舍落成AI派遣快20秒出勤| 地方",
-   "source": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0RnJHVWNrWENodjctZ2ZER3VsR3ZuVHA5LWh6MlNNRUJWYmFYdzJyNGR5Z0xOM2hLRUJoZ3FoTk1rQ0xKSkZUVzZqT1VwXzBoUTJ4YURSQW1RLUVIcnAw?oc=5",
-   "query": "新北 展演空間",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797582573000,
-   "time": "2026-12-18 16:29",
-   "title": "刺繡工藝轉化魔幻冰晶Delvaux形塑冬日光影美| 流行消費| 生活",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50SEtFWEVZVzZKN3dyd0NybGg0U01YdE90U2l5NDh2RmtLSnUyRk8xQ2RqRWtDWVJJSkdTVFFNSElaX3UtVmZqeEJ1QjJqT2ZE?oc=5",
-   "query": "(Fendi OR Loewe OR CELINE OR Bottega OR Burberry OR Balenciaga OR Valentino OR Delvaux OR Longchamp) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
-   "group": "luxury",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797582429000,
-   "time": "2026-12-18 16:27",
-   "title": "新北職業試探教育奪第9屆政府服務獎 10年服務超過10萬人次",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQNjkyclpsWkI0bTE4MDBHdjVfQmszTDRRUDVlbDBfZ1EtRWxSSlpRN3YtLXZwRXRqQ1dkQmNVNjFTY2NFREVwU3I5WVFXbTBHMWVQZWxrdHBjcktDNTlQNGFPUFdwUk15ZUFUeFF4N3ZqbmtOSEN4VGNJWFBFeTRHenU2VnpNb29DdmxLUy1rak5iblNTR29UUGs0Q0xkM2p6S1hnMEVEY01ERlYtYnlUMFU0RjNOSGNjcktab2tuVWZSWWdpdXpWRUo5V21QS19HTmZKcVpKRERtdlJJYTBmMnBLTVNNWFBTTk03QlRlMTlIZmp5VWRJZlpIaTVMYVkxcmlONG5VUk5OcXlDRFpjYmxBTGlNMnQ3MnRHWjd5SGV1YzJBLVNNSmZBVjg1eEo1U1p6SWpIOFp1aXYyeHF6QWMxSm9FUUItU0Fpa2dsT0dzckJOQUZyS2dwTTJLREtaZ21TeURwYWNfNHJTc3d3?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797582204000,
-   "time": "2026-12-18 16:23",
-   "title": "新北三重環狀線北環段Y22站開發案簽約 預計2033年完工",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOaGtmV25RQWg2bW1ISG9xUEhwZGVNWEZGZDA1TnFSOWhUb1EtdnR5cE9STVo1ZTBDbEprQUd1QnRMb3BXdWlHd1l0cUx6WGp0M05Kd01LRWJPczIwcUcwYU9sbDlDY08xWDBTOWJMbmFlYklKY3I5Vk16dDlvckFFZXpwWDJCeTNiQTloYVNuUXVwS201LTBucEVKa25UM25nRktldUtxbVpKeV9kR2ljbkFsbklHNi14SUVQMUJuaHU5NUM3Ul9BenhWUFA1bTMyOFNVTG1Ebkg3ek54a1k3ZWFXeEtGb2E1aDNXeDBqSmVxZE5tR29RcVBpdFJJWWdIUlBtenI0SG1YcUpTQVdwdThoQ0VHbDh2elpkLWdOQk1CQTg3QXFHQTJsSjQ2THVscG5tdFpJbl9ZNnhhRWJ5M0lQcklUTzhKbjFfalR3?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797581731000,
-   "time": "2026-12-18 16:15",
-   "title": "童年的經典回來了！《真珠美人魚》快閃店華山登場七位公主一字排開超震撼反派角色首現身驚豔全場新品人魚公主周邊同步開賣！",
-   "source": "報新聞 Mega News",
-   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQbmNTN19sbEVMaUFCZkIwYS1OdzFUZFFSNWRLNUFjWkpaa2NWQTdlTkNrbmttT0U2WFRGbERiZUd0RmlZUlJ6WldjX1MtSjlUNzJVQXVONzlIVXhEaThNdktwTGxzWU5jcXFLcU9RNkdHWFNEYWlfR3poekN4SlF1WUFPSGNuM3RVcUhyS2pKZDdyS3MtUXdnaVg4bTkzU0RoVlJ1UmM5RGY4MW0wNlZtbmpVSm04Z3lMM3J5cGNWdkx4VGdYb0tZZzlNYWdQdkV1STJLT2dqRUh0TE5hOUlmN0F1am16N0RCZmt5WHM3c1BQNnN3Zmo4QVBOX3Z3RktoM2wtbnpfeW4xUEwyLWw4MkFBdDVEelF6WnkwY0Y0SG0zR1JpQmdjcTRfQXZ2SUcxcG5rMFVyTjgyYk5MZk8yczd2cThsZ0U2LTBhTnZtTU9LU19nUXhtNFV5SkJxaWE4NGt0U0RfOA?oc=5",
-   "query": "(\"台北洲際\" OR \"臺北洲際\" OR \"台大醫院國際會議中心\" OR \"張榮發基金會國際會議中心\" OR \"公務人力發展學院\" OR \"華山1914文化創意產業園區\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797581640000,
-   "time": "2026-12-18 16:14",
-   "title": "2026台北金融科技展盛大開幕 180個參展單位共創智慧金融新未來",
-   "source": "今周刊",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON1NyZ01obTNkOHVicjdpU00td04yU1JDbWxKRXg3d3d3dnVOU1d6UG9ibG5jaU5scVNUbW5hd1hYVjVfTzVCZ2VMNzc2d1gtNUk4N0E0UHpHbWVJMmt4MGtTMjBieEtSd2s2U01abXZMeFpZZXF6dVZPSGhUMVlOVQ?oc=5",
-   "query": "台北 新開幕 會議中心",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797581100000,
-   "time": "2026-12-18 16:05",
-   "title": "台北動物園熱帶雨林區「1原因」即起部分封閉！ 馬來虎、馬來貘暫別遊客",
-   "source": "鏡週刊Mirror Media",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuNFZCUHF2VXVYWnZEUFpIWDFKdThiVlFtbGVJQjVnTVJ6TEdCak5Rc0Q2YVF0WUJ4ZnlIaXdyS2NaelctREthalpUY1BrNW1CcEFYcm5uSWthVWc?oc=5",
-   "query": "台北 活動場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797580939000,
-   "time": "2026-12-18 16:02",
-   "title": "新北「職涯探索體系」獲政府服務獎 10年服務突破10萬人次",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNcExNMFRwNDdMUC1fd0Y5eXQ0eFVkQkJDWVRqam1GZC04TjFEd3VweWdJa1FQQXp5MjN1SWJlTUVzTG84SElrVnV6X3N1em1jMmo2anBYLWFTWkt3SFpCUWxfa2pDNm9udk96RTBkaEplZGZfbmJKTEN2SEFLV1hnbnNFZUFqQmdUTFdoLWtJZURjaWJIR3FUS2w5bGVVLUxWM2dKdXJQamdjVXhVRnBVMGZhaEVmQ0lCbEZaSzRmaWF1T0FUcFNoMXBfNFQ5eDhKVUpWbFk5b3l0STdJWUppNHRpV0N3YzlXeXloSUFmSjRCZU9yNlJQT2lfc2NxajNJdVIybWV6SjRScnl0ZWRuSUdXRm8zZlRGYjV1OVUxX19UQXhZaGpueDE1dFBpRUI2enc5S1Yxb1ZOSjRyRUtrdTZRbE9zem1NQTZXMVl6MUlrM09oRTZjbw?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797580927000,
-   "time": "2026-12-18 16:02",
-   "title": "2026台北尾牙餐廳 精選14間人氣聚餐餐廳，年末犒賞員工、歡樂聚餐一次搞定！",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfZTRnOHpZQ2tCR01zdTk2SFJXc19Cbi1ZZ3FoOEJFa0hYd1NVbVE5cXU0alJoMWFEVC1GazRyTE9vVlJSZTExMEhldWUwX05FSlE?oc=5",
-   "query": "台北 婚宴會館",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797580927000,
-   "time": "2026-12-18 16:02",
-   "title": "2026台北尾牙餐廳 精選14間人氣聚餐餐廳，年末犒賞員工、歡樂聚餐一次搞定！",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNX0VBdm5fV09pXzNvaG1NWUJSVVhGSUY5RHBIV2plOXZNTXU0QnpPRG05YmlEMU0zUVA4U2lMSDJHcHNfbXJram5iX2tnYWhaVzhsc0ozWHZtWmxPSE1ZLTJSdkl0b2xQN0p0d3RTSXY2S2ZIS0NrNzZub0dhZFhDcE5zRldQaU8wVHR2YW9LVU9jcE04X09hd0tiYm1GMkh2NGhYYS1UQmNUd1RpTUhGU3VCRklsVTNTZE05RTluS2ZqMnM4OXhNT1NqU2xjTVluV1RFcmczVzlvUXY1R3hqZXJoVmRZZVJhdVdlbGpydy15Yzg5UXFIRjB4MnlUbkpqZ3ZBQWNRaF9HTFRydGFScGp5ZnNVNzJBMlVRaWFVeTVONVV5TDRMM2NXUnNxeTRSZ2VoOU9fQUVLYzR5X3VhRmN2dkJ3WTZjVmdkQXVn?oc=5",
-   "query": "台北 宴會廳",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797580927000,
-   "time": "2026-12-18 16:02",
-   "title": "2026台北尾牙餐廳 精選14間人氣聚餐餐廳，年末犒賞員工、歡樂聚餐一次搞定！",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxNRlI1NF9VaFVTblV4bFg2ZWI5NmNKTGZfZmJZbTgxX1MtUnVoc2xYazBsWGprNVRBREVnclpmS1psZ0JuU2lZV2FxUHlta3liZVhwM29zdF9NOTdiS1Y5VXl6LVN6U2ZuSmF2eDRWSXBZU1dJek9pTER6Ql9CODJRUkpGNi1TX0h3TnFsajdWZlFrS3N5MTJ3MmxkZGZaZ0lZVGlBMnhDT3NHSnN4ellWX0tYMVNZdThxNFI0aGtNbnBJVE9uaEl4aXVBSTJEbkRib2hmSlhaVVZGMGxzZ2g5UkNuVkpGRVR5RXNYN1VVcU00c1JoQXM3NTRyUk13Vzh5RXBzOWFuTWhFWjg2aHlNTmxMVDNsRkRVZTB0dldQa3RTS2hoMFBfbjhpSXVKRUtpZmV2WWE3U25xdjE4bnBJaDN6alJPcnFuTmdKVlVwNnlLalNNSWxqTlVlTkN2Ry1mNkZLUWE3STl4akx2dFp3eHdiYnpRRHhPQ25IQmZxdU16b014emtRVUNIRlFGWXllYmoxZVNaX2s5NFZZLTJDV044dWNJQTZDdTRialJQeWQ?oc=5",
-   "query": "台北 婚宴會館",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797580800000,
-   "time": "2026-12-18 16:00",
-   "title": "2027演唱會時間表》全台演唱會日期、搶票時間、票價一次看－活動旅遊全攻略",
-   "source": "商周",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HRkhMLWxjQ09NeElzN3BudXB5cTNxVm9DT3d6TUtNRnlIWjFoZHBTdUJJcVJITExCOTYyUlVad1l6S1l0TC1paGEwVTc2TkpkY3phYjNSYXVnWDVDb25nSkRR?oc=5",
-   "query": "台北 會議中心",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797580800000,
-   "time": "2026-12-18 16:00",
-   "title": "TCO劇院：臺灣歌劇《姊妹》",
-   "source": "● 臺北表演藝術中心●",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pMjNBNFhpemxoTVhrR0UzdExDU2QxT0dST0x2M0dTUm5pR0F2N3ZYTUpUQ3FZNHE1ZWdvYWYySnJlU2JJMlQ3QXdLQjE?oc=5",
-   "query": "(\"臺北表演藝術中心\" OR \"北藝中心\" OR \"台北國際會議中心\" OR \"TICC\" OR \"富邦國際會議中心\" OR \"富邦會議中心\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797580800000,
-   "time": "2026-12-18 16:00",
-   "title": "2026年全台10大最美聖誕樹盤點，新光三越20米高「香檳金耶誕樹」、台南奇美博物館「幸福聖誕樹」",
-   "source": "Cosmopolitan",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONUo0bHRhcXluMFRkeXo5OUFyRUZLR0JNYmNHc2wxRWJULXZfOEFObWNiZFY0czZNelJVQkl0Z0UzQVVqUnhRa0wwbzVnUnhWNXdSemVycVV4WTQ0eUh1OG9EVFFtbkF2MUJienc1azI4Ujd2Vkdic01VTUEtTGtDemt5b20tb2EtR2hxWWdn?oc=5",
-   "query": "(LV OR 路易威登 OR 愛馬仕 OR 香奈兒 OR Dior OR Gucci OR Prada) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
-   "group": "luxury",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797580200000,
-   "time": "2026-12-18 15:50",
-   "title": "換101頭貼惹議！資深經紀人開撕賈永婕",
-   "source": "鏡週刊Mirror Media",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE91UUpHZTBjYTFaeVdIcWFWN2RxRy1OUHd3cDVIbUVmeWpVUXBiT2F0UF9xdVhHYWdubllUdHFSVXFjbGgzOVc3Y09lQTZBUTMweWw0S0Q1a2NvMzVZ?oc=5",
-   "query": "精品 台北 快閃",
-   "group": "luxury",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797580200000,
-   "time": "2026-12-18 15:50",
-   "title": "換101頭貼惹議！資深經紀人開撕賈永婕　砲轟「不正常」：拒看跨年煙火",
-   "source": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsZVlxZU1hWnlRS2RmemRqUlRiSlBCQXFOQmt0Qjdsb2ZEZ2NVQ2Y5eUF1UXlCUlBwR0tRanJiRkVmVWIzOVh3T3pZaktmSl9JdHVOUmY0MnA3akdVSTJv0gFfQVVfeXFMUGxlWXFlTWFaeVFLZGZ6ZGpSVGJKUEJBcU5Ca3RCN2xvZkRnY1VDZjl5QXVReUJSUHBHS1FqcmJGRWZVYjM5WHdPellqS2ZKX0l0dU5SZjQycDdqR1VJMm8?oc=5",
-   "query": "精品 台北 快閃",
-   "group": "luxury",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797579540000,
-   "time": "2026-12-18 15:39",
-   "title": "560坪新據點開幕！Škoda內湖展示暨服務中心進駐行忠路，9部展示車、年服務6600台次",
-   "source": "Yahoo - 汽機車",
-   "link": "https://news.google.com/rss/articles/CBMixANBVV95cUxQUm85NFhHb1YtV1NvVzBfZjJnMWxSU1VtRzZKLXM5TjFLZmNzUnMxU0lMempHUTV3TU5rZDl3SzVSZ0QxVmpUQldpc3hNNHowOURXNjhndUY1U1c3bHpzVTFfWmFGNk43c0JTLUwtbFpQMTcxaFZ6Q1B3TktvYzE3MWpTc0xJWm1KWEgwa0RTZE9QSTFIZTh4R2tnSlBya1g2QU5NOERSNHpXRHhHdk4zTVo0Qk05RUNPcGp6ZFlDdjlXUktIaTUtUXhmbmRaUU9ZWXNldENvR1kyN1F5U2hldV9HM3pvSU9nbTNEWDhyNUhaTmJlTXU3UDZ6aE5LZW1ZcWNCcWZoYUxjM0ctNTYwS3JQUEQ4NllUbXZpMDloZHZNQ1JOcTQxcTJBcTEySmVNMEtHVWU2aG9oa0hqQkJFdjgzYm1VcHFvUHdSTkgzdzQ3alZFVHFmUnM3V2JOX25NTW9wSWtJTXNoOFlRQjZPVHo2eV9GUy1BXzFmRVB6VGdmRks3YVhoM3h0S3BxTXZaNWpQcFNGUjdxZ1RidlVZZnlCczlMN0FkY2M1alNLRnJBUzVqQWt6NWdWMk5jbXU3b0tQUQ?oc=5",
-   "query": "台北 新開幕 會議中心",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797579244000,
-   "time": "2026-12-18 15:34",
-   "title": "新北環狀線北環段Y22站開發案簽約 投資113億元打造新地標",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOS3FlRDc0TVFpUC14VmJTckQyVGY4UVRzX1pSaUJfMXZTNVdJdHlTRy1rdWt1UlVfVUhkQV9acmRMaE0wcUF1cW5SUS1XRE9NZGJSVUZKUjhKSUV3bUxYaklxYVhGZHhYTnZCLWgzQ2lMaTdiWHVxdklLTzhuMU1ROHlaRE84OHcxdmRwdEdjSmNBSlk2cXFsR3pick1vVjJwWnlHQlhNclozemZaSVFJSTFGMXZqSzBaaUtDS292WjZVbDlCcHJ3QVhYN1hMeEdaRld5UmhBSTRqYmN2WTVnRjNoV29sWGxfaVFZWi16U2VWcGNmQVJYbWRvd0RqZ3lKUFlmX0VudEVES2dRaDFIc1BkX3d5NU5ENGFZSmVoYzk1dTJTNUJUUFlNMm4yeDh4WU14bjNBeHNtdl9VYkVHcGxhS2Y2VzZ6N2hmZTN0RFk4V3ZtbGtPNF9yUlRXazVpNmtncw?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797579210000,
-   "time": "2026-12-18 15:33",
-   "title": "人氣聲優歌手大橋彩香將來台舉行粉絲見面會 預定 2027 年 3 月 13 日於花漾展演舉行",
-   "source": "GNN 新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFeXo5OHMzS3NXdy1BcUx6QU9WMVhCcTFCNHNpa1MtRzBhMWRTUXQ2eVdOYjR6SW5xSC1JREYydWs2eDhzWHJDQ3M5ZUdXRzdENjFOX1cwLTY?oc=5",
-   "query": "台北 展演空間",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797579210000,
-   "time": "2026-12-18 15:33",
-   "title": "人氣聲優歌手大橋彩香將來台舉行粉絲見面會 預定 2027 年 3 月 13 日於花漾展演舉行",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTkxraVk2WDVnWFRFcXNZbnVZS0xVc0lrVk1OZElTWUJGMTlGNXVGZFdsZmRPOUFnc09hdmI1RXQ2OUFVUnktUFh3SE96anI3dzA1TUkxTkNVOVBOS2pFQ2JMV1FGN2ZuTTUzNUt3WXh2M09RZ3RFTGZIdW1VWktOeGxQNnM?oc=5",
-   "query": "(\"瓶蓋工廠台北製造所\" OR \"瓶蓋工廠\" OR \"花漾展演空間\" OR \"花漾Hana\" OR \"統創NUZONE\" OR \"NUZONE\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797578940000,
-   "time": "2026-12-18 15:29",
-   "title": "馬來虎、馬來貘暫別遊客 台北動物園熱帶雨林區即日起部分封閉",
-   "source": "TVBS新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBhQWNXUENUMmNod3JWcVFSS3R2NWN1cEl1RGZmbUVoMFBDYXZSaEljRDNnNGRXZ3NsV0t5eDlvSDRiNkw5VWgteXUtQ2hydw?oc=5",
-   "query": "台北 活動場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797578460000,
-   "time": "2026-12-18 15:21",
-   "title": "緯來電視網APP全面升級！陳謙文愛上匹克球搶約球場 曝新專輯進度",
-   "source": "緯來新聞網",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLWI1V2haaEhEUko3R3p3QmpDN2Y0WDV1d25kcDhzUHJUbmNzR0FIMW1kODJIbXhaejF5UVdXMHp2enhNZVBHYnlkSVZQcl82ME1pWEdLVDBIVkxqYWRJRkdFZzhFRG9NN1BBZjZRcDZEbmhJY1ZpNGNTUUo4Qk9hX0RMTGw3QQ?oc=5",
-   "query": "台北 新場地 租借",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797577920000,
-   "time": "2026-12-18 15:12",
-   "title": "台北動物園部分熱帶雨林區暫停開放馬來虎暫別遊客| 地方",
-   "source": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyYmEtN3A5RlVzUTcyOTdxUlktLW05akNCd2lWYnRBUWVnc0lXQkIzSmhIMS1na1YxazE5VWVOT1pXRzZISldMWXY4WjdHOVR4QVp2Ul9uVkdtbVo4NG9J?oc=5",
-   "query": "台北 場地 開放租借",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797577491000,
-   "time": "2026-12-18 15:04",
-   "title": "台北核心戰區再添新勢力！Škoda全新內湖展示暨服務中心盛大開幕",
-   "source": "kuruma-x",
-   "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOZDhOVXFLTWx0VFdrQUJITEpzSDNtc01QZ0c4RXg0VE1BVHYxSHltblRXTndhTzM3SGRDaUVxVy1ya1lJamlCNGhmODhwNklRY0NxcEtwdjJRZENiamo5VUtnT25RQjNDdHBKZXByZGtmNmNmWjhTckV3RGZXNGEtNUxVTmUxVGNYMlQ2dy1WMEpzaVZteGdQRjJKU0h3bmR2Q002X0dNTjlkWEZVTF9MdnlMTGRrdUN2aUhySjZLTnowdWIxQUFhS2N4NGtRM2VxSFJFRlpEdXhRU0FIdmdRSTZmTW1xbWVCTUpxVWIxbVVYS0JuRk5QWERURmlRYVVvemptZGZWREx6dzR3VU1Ra2pqNTVhWHR5Z1V1S1JCc2t4clVEaGRHTlFIOVEzSVptV2ZlRHB6bjg3SFpfQWpmMU5uOUttbHRtYTJ3TENmZnRRbTFJMnBaU0lKaFhWYWpGM2RjVXRrRlRsSnBzYmRrNmw4cHRqTVl1eGRxalRIRTJYWXN1TVRfWWRPaTJqZw?oc=5",
-   "query": "台北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797577396000,
-   "time": "2026-12-18 15:03",
-   "title": "拾光祭串聯東區逾70店家 2027棒球年接續帶動跨場域合作",
-   "source": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQNFRkMUM4cFhFYnAzY1JUeHNFWUVDMHk2eHczaE1OczFSQ1dIczNrMEZoRzBKMEJTSnVIY2w1VXpWdnVnTzRtLTg1Z2E5c0V4LUFTQ3N0LXBrQQ?oc=5",
-   "query": "台北 新開幕 展演空間",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797577264000,
-   "time": "2026-12-18 15:01",
-   "title": "「milet ASIA TOUR 2027」milet 亞洲巡迴台北場 即日起開放登記抽選",
-   "source": "GNN 新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yQ3FlSGREM2Q0UkVndXlvSzM3emhVa0k4bEV4YUtlYkgtT1VJUTFYTUJYS1Q2Nmw3Q1ppdFJUdHhSenpjRnVHU0RlVm44ekdDd19RcnV0ZXo?oc=5",
-   "query": "台北 活動場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797574320000,
-   "time": "2026-12-18 14:12",
-   "title": "12/19、20週末去哪玩？全台15大展覽、市集、演唱會一次看| 行走台灣",
-   "source": "newsworld.com.tw",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80WVhsWlBRbUxRbERLVnVoVmFtNzBpeUpMZUdONUQ2Wkg5UDVESzZkN0F1QkpzV194WThqN0d5Rkg5a2hFZ3FPaWg1eTdPZEM1LV8zTTgwcEhhdw?oc=5",
-   "query": "新北 展覽館",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797573895000,
-   "time": "2026-12-18 14:04",
-   "title": "新北感溫祭18大冬季活動登場 耶誕跨年至新春燈會",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOSll0TXl4X3ZGNHNPRmJhV0VKVFoyVDY5Z2hsWjdtSDR1Vks3Qmw3RmVGaGNaeWJyU1d1SlItU0JxUld6ZVJ2S29WdW9JOXhoWXM2VnZTSUtPM0xyVE05NlBWSV9tTFJERVpyQnZKc3oyLW1uVzhRYkZrcFBnMEtwOU55dV93eXZTRzF5cG1kVGMxeHpPVkJqRWUxdUJ3dXl3a1VCbGY3bU43eXVZUF9wSFJmaTVvdEc5N3VNenI4X0p6N2xrRk9lWFQyblFkcVRZSi1VLWlHNFFCTzFubFhQTnY0TnB3Sk83Zk1iaVl0OXJ3QkFNQ0NkTlpVa1EzQTJSVDQ1elNhS0NXNDgzX211bDZFSnVVSFZnMjItZDZ3anBmSGFZSU92bUNid2dLaHJUb1dLTkl0QmVaTE5sdGZTd1ZaUHlVb0E?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797573360000,
-   "time": "2026-12-18 13:56",
-   "title": "日本聲優歌手大橋彩香首次粉絲見面會明年3/13台北登場- 娛樂",
-   "source": "華視新聞網",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5SllDSWVJZERrMnhCMXFBUDRPbW5HUUVwaHdHSmFiSTJybXBGRERFMEl0TTc3QUtWandpTDZFaFBONWVsTE1SSm1rZGc3ejNrOURMWnpnQTktZHNwVTBvTlAzZlBmcmpteENzaC14S254Tjg?oc=5",
-   "query": "台北 展演空間",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797573205000,
-   "time": "2026-12-18 13:53",
-   "title": "假冒監管帳戶11月詐10億！ 金融科技展跳Tempo學識詐",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hM3pmdjQ3WmM1Xy1NOVJNQzhvZUhNVzlTRm5TQ2lBTGswTGg0Wl9tUENWdFZKcU9ZNS1uU2diUldtUXBqZXYxa01qYlZNZXMydHhEVFFjNTAySVBnLXJQeWZmQ0pzZDdp0gFuQVVfeXFMTzl0TTlxWk5UczNZMkJSUmhKYzgwYWNkaERrb3ZIaDJCZ292cmRwNXkyZE9PYjJVaDIyTTBqTWdHd1pkdXRHdnppb0h5N3hpS3M4Z3lmQmpkNTV0LUVrVUsyTm9xUFFWa0tTQTFkSGc?oc=5",
-   "query": "(\"台北世貿一館\" OR \"花博公園爭艷館\" OR \"圓山花博公園\" OR \"新北工商展覽中心\" OR \"台北流行音樂中心\" OR \"Legacy Taipei\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797572249000,
-   "time": "2026-12-18 13:37",
-   "title": "230公分革龜陶塑現身陶博館 王裔婷個展展出16件作品",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPd0NXOVFMTDlCbHQ4UGpENmgtb05DMGVzRTV6QVV1WlExQnJId0hYV29IYXpKdVRfTm9WSnFySjdqT1Bra1JRWmZJVGgwTHJHeGRDUFF6Qmd5bldlUGZpa0N1UlZVQkM2NXRubFpLSVR5d2NtSk43dW9YVDNHTUdFOWdjVlVmRXVtT1RoQVRrZ2tOQXI2V3dnT3NvYUFma3N5UXYtblJWcTU5bll5U2pkaWlVMG51OFB5QnVCam9GUWgyb1ZFemNydldrcHR3XzZYNFdFTExFb0Y1OEFFeUY3U3RBU0w5el9WaGlSeWFlbkt1R24zTWFOYTZCZE9ZY0ZGMVdNMU85bmJ2WTZuTmdEbXRKTzVSZEwyZVRXeDRFbGxPaDJleGpFZmVxRmVRZThXVFF3dU1CY0tFVjN0T1lXSlMzVnJwZ3hLM3k0?oc=5",
-   "query": "新北 展覽館",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797571792000,
-   "time": "2026-12-18 13:29",
-   "title": "新北市民有福利了！全新運動場館「開放14天免費爽用」 地點曝光",
-   "source": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOU0JVaGVKdDRHS1NqN055dHBhYWQ0MHc3Z1FabGNVQTdmdFpQMDRldi1tT2ZOZThaM2J1b0tfZWNGVk00VC1tXy0wR09ueGNDamo3YWhjQmhEYU11b1h4blRZZzdrV2VUSmctZmkzczN5a0w4MXg4d09iRHd6OEI1Zk1nRHZKMWlubHVwbTUyRlRlQXQteFJIZzFlOW5UWkFaLUc3dm1iSUpGSlRGdHNYVDRiU2lISG1JZUJzVTFkaVY3U2ViVE9oWm5MLW9LSVhTcjV2WUlsMDRKSXVxOUM1UlRUR3FIMGswczI1ZDUtUmFrMUtNbk56bTBWeXM5dE9fUUZhcGpKMVNUU1VvT0o4Tl94TzNFUnMyTDVOOHF4NEFsbzUtVF9wVGx4aU5fWm1HSnpvZlRXTDBaMG82YmJrNnF1YXNjUk8xMXNCa2pwVW1mM1hMZ05ic2VoczZkS1h1akEzWWZBS0lHZU94Y1JCTi0tU3NUTEctYzhybHpCRDN5bUxJaFE?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797571107000,
-   "time": "2026-12-18 13:18",
-   "title": "耶誕、跨河煙火到新春燈會 新北感溫祭一路熱鬧到元宵",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPQlVNbExtV3doZ25OMG1qUzBYWDRQMGtHdEpYNUhZT3c1ano2N2pnLUZBOXMydXVTNHFPVDBBU0FEY0tVRlZGZDZzWFdUbUctOEpuYWJQOXFLak1sZ0JNaWJVem5SMGg2Y3FadEdHTUJYWXdUSGhHOHZha0VtMHRqYnY1M2RSWkxSVWRtZndhYWhMSnQtcnhkV3lMb1RrUjVCR0IxT2xRSlkyelYyUERDM2ZuMUc3cGF0anRlbGZRcnh3QnczRUlfZnpJZVZzbWxmUzAwRXJlM3hsSTExUHZIRE12bER4QzJvNU1IbjhrMXVHSW1fQUdIblluX1RwX3RfS2J6SGxQeGsyQTVxMkhIV3JtQS1Ob1g2QjZJRjVzOWRYWi1FcEVxSmFiUXpQWEFHYlJzN2dhcHU4M1hoWGR5a0xsRlE5cEhrX0k5NVE3UU96ZW9ZNVdTQjFlTEI0QQ?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797570311000,
-   "time": "2026-12-18 13:05",
-   "title": "新北第一大隊消防廳舍落成 提升救災救護效能 | 青年日報",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aOEZRcS1ydzFERmFpdzNxNWNZRTROTFkxNVBzU29KZ1c2LUNsZWR5dkpOeWFfT3pSRzNYZU5Za2lFM1h3OEN5c2pfQ1E3WlA2RVU2aVpn?oc=5",
-   "query": "新北 展演空間",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797570260000,
-   "time": "2026-12-18 13:04",
-   "title": "2027 台灣演唱會總整理：日韓歐美藝人來台時間、地點與售票資訊懶人包（持續更新）",
-   "source": "MeMeOn 迷迷音",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBxdDYzd3hrVXFIMkp3UHF3SFRGeHpNeW9QUHJhMTZqX3FCX2UyWWo4aDFwRS02enBOc2lFdG9CekMxN2FUdDRTOW1rRlVENEp0LXl2RFRDY3pfcWdDeUdaYVNrQi1OWk84?oc=5",
-   "query": "台北 展演空間",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797570253000,
-   "time": "2026-12-18 13:04",
-   "title": "新北環狀線北環段Y22站捷運開發案12月18日成功簽約",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPU0I2ZC1MWkFFRzhQMmJ2bDJja2FxNHlVLVdmS2dFUk9GejBjWUZTRHRJbGZxVU9RNm5fSURhQ2MtOG81WVFKVVlaLTIwYXVKdVZIZmkwMUVMVnp6ZzU4TU90MG5reWluWnZTcXNxRzlQMGltQTJBMUtxNnNySHZaaXRvMkxacm5WVzdmVkYtckxOLW5pNjJNV3pOSkZ1WUNaYjNvNUwtZ2xCWTZSMDNsYkZMLVdIMmFGcEYySFdkNFZYbWpLNndMY0g5NllEOUVoUXZvNkJaelVFT2VIWXVwTi1OU3JySUNPYVZlQ25wbEZMUmlhU29Sc0otdDd0Vm1QRzNTQUJNSXFDNjdDalQ1OGFQMXVFaEZXMFJvMWFsUHRJak5yOFlMZExDYk9DVGNfQzBvaGxkbTAxOEl4ejVsaQ?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797570000000,
-   "time": "2026-12-18 13:00",
-   "title": "2026～2027「全台展覽＋快閃店」26選！吉伊卡哇診所、史努比英倫風、皮克斯展拍爆",
-   "source": "食尚玩家",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ReGI2UzdUU2xYTFZzRTZFVDdCOEhYSjgxS1VTQlVQSnBIVHdMa3ByVmhwVTlkM0Q2ekhnZ1FjQnpMM3RYbGFGYzlJV2M0dWpHOWdxUw?oc=5",
-   "query": "台北 文創園區 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797569340000,
-   "time": "2026-12-18 12:49",
-   "title": "獨家／前晚才散步返家 道院樓上母與4歲女雙亡",
-   "source": "東森新聞",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MMFg2ZGd3QU9xNEktMkVHWG55WUpidGQ3SGpPblplOHl2WFl6dzFWbjNGNTRYdF8xbVEzU1BqaTZ5azlSOTcyeHRycHFLN1JQM2E0YjRB?oc=5",
-   "query": "台北 場租",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797568560000,
-   "time": "2026-12-18 12:36",
-   "title": "IU演唱會2027台灣｜高雄場12/25拓元開搶！票價、搶票攻略、粉絲福利與周邊總整理",
-   "source": "TVBS新聞",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xWE4xeUxNUW0yR2tlV0NlRGdHVi1MZDk0T1RQQXNfUXlYblVtYWd0d2NPSFJrTXM1WGVwR0dINjl0WXQ2eHZsZmpSakhZTUZrOThESDRLOXMxTEdObmlUbmpKOA?oc=5",
-   "query": "台北 文創園區 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797567573000,
-   "time": "2026-12-18 12:19",
-   "title": "元旦曙光別壓線到場：阿里山觀日列車今天開放訂票，龍磐、三仙台與外澳怎麼選",
-   "source": "moonvoke.com",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPak5JVjB3RTlHSEtyS19RcDh0MWdGcU03UU1MUFp4REJxRl8td2lPbmpIa25xdG56UVFuVzBCb01FQVc0ck5FQURpcHRwVzBMTmJKcmZwWDh0TFoyQjYxU29rd28tNEtqNWRZeTFOOURnT0d1YnY4cDJpcFpaOHg4eUh3?oc=5",
-   "query": "台北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797567379000,
-   "time": "2026-12-18 12:16",
-   "title": "免上餐廳也能吃米其林！晶華軒鮑魚、燕窩入年菜 請客樓早鳥優惠最低86折 | 鏡新聞",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcGtvaWhDUWJLaDMzYmNhcUFmc0lnZ0FpNzJJa2pXZGt0MVRUc1NyUGt4NVMyREZBZVplRzV5UWNibDdNSGJwSFdiVEozTnRVdlA1UU53?oc=5",
-   "query": "台北 宴會廳",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797567177000,
-   "time": "2026-12-18 12:12",
-   "title": "免上餐廳也能吃米其林！晶華軒鮑魚、燕窩入年菜 請客樓早鳥優惠最低86折 | 鏡新聞",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IRmFzSzVBVjV1TEhla3RoY3ZaY3hMbUwydEozbGtMc252UHF4aHpsQmE0aEJYMmtMS2FlaXNNaEtNTkxTQ2tob3IyQlljSkhfNnI0SU1yQUktUkpCelJDc3hFX3BlV0gyRTR2QmtfdHRJdWdydm5CNg?oc=5",
-   "query": "(\"台北萬豪酒店\" OR \"台北喜來登大飯店\" OR \"台北福華大飯店\" OR \"台北美福大飯店\" OR \"台北文華東方酒店\" OR \"台北六福萬怡酒店\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797567120000,
-   "time": "2026-12-18 12:12",
-   "title": "LOEWE香氛蠟燭再添新作！從香蕉太妃派汲取靈感，以焦糖甜香為居家時光增添療癒氣息",
-   "source": "VERSE雜誌",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KaVRHZ190UVFkNndndVo5V3B2ZVdzVHNhLW50d0oya1JHVWl5RjVkU2pYZzFLNjM3TEs1NnlXWjd1V3g2a25zTVZIaVNjcE5oeFZiUHA1ZEptUXh5MFZRYVVQVG40b3ZwSG5xWDNYVQ?oc=5",
-   "query": "(Fendi OR Loewe OR CELINE OR Bottega OR Burberry OR Balenciaga OR Valentino OR Delvaux OR Longchamp) 台北 (快閃 OR 展覽 OR 派對 OR 發表會 OR 活動 OR 晚宴)",
-   "group": "luxury",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797566983000,
-   "time": "2026-12-18 12:09",
-   "title": "不只聽音響還能飆賽車！Devialet快閃進駐CAFEAO沉浸體驗F1極速聲浪",
-   "source": "udn",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WaDNxRWJNbjJZSVZoY2c1VFZneWRCU2pUUGRPZWFrbmtLYnJ2MFZrYmhkSG9KbmNLT205N1gzZ0hOdU0ycVpPcVk2UzAxSW5yeVItNjFobmM0SGJP?oc=5",
-   "query": "精品 台北 快閃",
-   "group": "luxury",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797566980000,
-   "time": "2026-12-18 12:09",
-   "title": "台北動物園熱帶雨林區即起暫停開放 動物們搬家大風吹",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqMlhkMlNZODd1NU9vci1jdkFsNlpZXzhCU1laaHZqMjM0NHoyUGN2N0hPN2g4clFOQ09JTmFXRGpDUzFHaVl5V01aVmxpQ0Vl0gFWQVVfeXFMTW9rNGx5SHExR3phcUdyOGFSc0JaUG9adXN5SkJWTjNmMzlrbmlZTE5CN0dQMGZIR1Bmamh1cmlGWVcwX0w4bXVZdkZCbVNHLS1CZlNCNlE?oc=5",
-   "query": "台北 活動場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797566957000,
-   "time": "2026-12-18 12:09",
-   "title": "台北跨年餐廳22選！101煙火景觀餐廳、派對資訊統整，快樂迎接2027",
-   "source": "Harper's BAZAAR",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcUtPTk5LbUpsQkFFd0psNVRrZl9Sak5PY3oxY0ZpUDZXSlhudFQxMGd4RzBqZXdyeG1XSElGeno5T3hLOGRoVGFuMC1WZEg3RFRyN1N5NjBMVy1WV1hHdUVaR0ZSX0dYTTBENEs3QVNxMGVxS09DTjdDdjFKTHFja0haVVpxVG9vQUtlVEd5RTZPdw?oc=5",
-   "query": "台北 新開幕 宴會廳",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797566660000,
-   "time": "2026-12-18 12:04",
-   "title": "新北第一大隊、海山中隊暨莒光分隊廳舍落成 提供更優質消防安全服務",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQRzBHdFhZd2V2alNiSVVDemVja3ZRLUFHbDJsa3hyV0F0STdvYi1lZTJUNUt3RFkzNnV0eDREaFEzdmw4T1F6dlJiVUc5LTBNN1dVLXVsdHdwX1htM2JzWE84VjcxSDVPQkF0M19PcE5JS3VGQzhRU1pNcGw4RS1lSlBfb2tXQmRwMmgwTkZOM0lJVkhLWDVwamdnWGs4NnVoNW05ckRpZGpYUWZ6RjdfbFo4SE5NbG9LQm1SQ1RWaGlLdEFQNXByRW1GN09yRzBTR3pneklBZ0FhYi1FQUUxS3Q4MlQ5UTBMZUFFbzlYQkt4bU0xaU05NTdEREMxcDRPektHblYtc0kzOXBXZ1c2UjFwRlRfQ256Q2J5Nl9CWU9ERHoyMU12ZjMzMGx4OXllVHY3VlFSSU9BMXpXUGVVaFhkTFhUNjc1NElrc0pGSVdoOUlwWEhadmx6TUVJNnFoUjBoY3JmbG41d2YwN2w5ZFFfUXRBOXBwR2E3bEJlR2lWZ0RFT25FS3pFMjFwcVFIempheGMzQk9pQQ?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797566520000,
-   "time": "2026-12-18 12:02",
-   "title": "除夕圍爐免顧火！台北喜來登2027年菜開賣 線上預購最低86折",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNMDM4WUJ6alFDeGhlVWRLdHlzamY4WTlwdVNEOWExWVd5d1Y1SWVEOElJZUJJMGRNUzFtdTlGbzJPUkpueWl4STE3ZTA4aE9FbE02bkFDUUtENHVWUGl3WHBHOGNJWlBzX0NTLXZMUE04SUFZZThjUWlqaktiaUJNZ2RuN0pCbWFoWWF2LWtvRXJ5N1RUQ3BENWpHWm1LRzViNmw2cGdmdlZzMDJPRHRpUDlGdEZfQVU2Y1BTR0JYU1NxajB3N3h1VUpCSjhRSldOZlF2c1VJSVFNXy1lWFZkOFEtZnZzQmIzTFN2Y3JzeDBlMF9XbFpRdC00WllDZFp4WkNzVmJxcUY1SlpZTVE3V3p0ZW1wZHJkSFhsWlJ4Zks2Z0ZYVDdpZy1Ral9WQUcxTlFiSm9uYUFFWXRfanV1SVZnTFdPRlU5YktvSmxYRnpIMlh4dGFDYXNR?oc=5",
-   "query": "台北 宴會廳",
-   "group": "venue",
-   "reason": "飯店新聞但與場地租用無關"
-  },
-  {
-   "ts": 1797566203000,
-   "time": "2026-12-18 11:56",
-   "title": "淡水古蹟博物館提前迎新！「開運羊」吸睛登場 週週市集不停歇",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOcW9TdjZLS1F6TWpWbngxZlNPaU5IaFlEbWZ2TGNraGh5ZTZFUVMwS2ROaGVoTlN0ZFprM3ZCRE9rLVNaTjBSUnlaQW50d0JqMjdkcnE2WHlpd2FldXJHUmo5X2F4OE50Vkh6VXBKWlFZcm53aHl3cGhUcEFod3p0ajdDSWRqdzItazVUOVMyY3EtbE1ERFhzd1ZyTlk0UzduVjZnUl82V2lQQ3ZjTTdtUjV1M1dHOUtIbXVtOWgzcmFrN2hEemtrd3EtTWx2dlNVUFZjMGw2OXppWGhwXzV2QUxPc0lpLWVFeWsxNlpoMHNGZHFSRDlubW5ySGRhclZtQTlrTjkyY0FaRHJITElRWmZ2bV9QRlp6OEh2RTRWb0Fpem9GQzljWEpjSHRVT0t5eVIzVHVTdTR0ZkpOd0hjZ2tWanNGT084cW5xenJFeWdVZUxRTFkxWnZORl9jMV8wUFJhZEtYZDZYQk5PbE55SUVDT2hGNXM?oc=5",
-   "query": "新北 展覽館",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797566112000,
-   "time": "2026-12-18 11:55",
-   "title": "新北智能消防基地啟用 莒光分隊升級救災提早20秒出勤 | 中華日報",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hcVdHS3N5RmdXZjVYX3lUdkpJOW94WUNUSG9zZGVPM0pjcjZTVFN5akw2cUUxV3VadDd1dHZDRDQtN3cybm5nZGVoTTZvRlV4TXAwVFF3?oc=5",
-   "query": "新北 展演空間",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797564214000,
-   "time": "2026-12-18 11:23",
-   "title": "新美館攜手國際策展人金宣廷 「無主之歌」開啟跨文化藝術對話",
-   "source": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtR0lDekFpQUp0S3JoNDRMRFllWnFyWVp5eVRDSlZ2NjgtNXJPOWZXTWpjY1FLemdhM0lTZVBqOGR6eXFXVXdqR0VxaWI1SzBoQjY0TDRn?oc=5",
-   "query": "新北 展覽館",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797564148000,
-   "time": "2026-12-18 11:22",
-   "title": "新北板橋消防廳舍啟用 第一大隊、海山中隊及莒光分隊進駐",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOZVRpUTc5NEk0cnc5VXJpRTNoRmd3TGZid1FHZEhjb3N2OFd4aFBJV0pYVi1aTm1RZUJMTTlCV2hXVHBzM2piTm1CTHh1VHVybUV0elZfaUVmNUNkRHN0Qk1RMDh5Yko0bFdlX3VrTWFpUDFmYVhEZGRoUTlyLW4wUUN2cmxLQ3ZlVFhxcXl1N1kzS3htSUhjUnVMd3RGTmtYVFhLRVVvX1JJWTlsZkVUTG9pVmNBSXQ2YU53dzcyZ3NLemRVa3phcjJmSm5PRXkxdEdwOHdLRzZPdkRXZlRzb2dodzY3SV9XeUd1WmFDek1jZUIxVEp5NkNhVUdvU085YS1LcEpxMEx6ZkxzTGNiTFEzSDJURWlxRDVOZEJoQlYzRHdwSkthSGFRSmxpUXRLdTBTX1k5SFBCSlpDQUxPVXpuNVByR0d0SElRWUVYWEo5QjBiSlZST05WZHlscGQ5S2ZqWlpkSHBqRmt3SHpGYzNRMjh0Zw?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797564060000,
-   "time": "2026-12-18 11:21",
-   "title": "新北好茶市集只剩最後2天！ 坪林冬茶、200元好茶券、滿額禮一次拿",
-   "source": "花花日報",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxS0JtRVYxU0lVSHVSaFF2MFNsMnJzSXRiRjYxdE9NbFU2c2FiR0FPRWRIeTNIczJ1VGtPVjJ6MVlXYVZ4OFdibmpfRTk0NDlNS1N3THdpX2JPYk9kSVoxTXlrN3FzRVZxR3pLZ2FXMA?oc=5",
-   "query": "新北 展覽館",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797561511000,
-   "time": "2026-12-18 10:38",
-   "title": "除夕圍爐免顧火！台北喜來登2027「騰羊・新年」年菜開賣 線上指定品最低 86 折起",
-   "source": "台灣民眾電子報",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JN2I2SXgzWjZueFhVSlhLaFFhdEpMMW1jNElaSzBQcUtfRWI5MDlQV05CdVpHRUFla05fQ3dmd0NWN2tjVTRHZg?oc=5",
-   "query": "台北 宴會廳",
-   "group": "venue",
-   "reason": "飯店新聞但與場地租用無關"
-  },
-  {
-   "ts": 1797561443000,
-   "time": "2026-12-18 10:37",
-   "title": "新北冬季系列活動登場！18大節慶接力到2027年春節",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNSGl6emI3RDlSZFAzeE93LUJfZm1OdHl6SUxCVG44cW4tVHIwZ0YxbnRsb08welFRcXNXZ21YQV9BTkp2MG1WWXNBXzRCMUU4dFlCWHpEYmtaUE5kYjhqMkxISTRzeUZ5Ums5eXhyR2ZZYldHX1poUFJRWlF0N0gtUzd5QzdSNC1Fdzh6bjZ3ZjAwWTU1ZmhuazlyZmtvRks2Rlk1UDl1WFFoZklOQ2hMX2tWRGFXLUJVdmk1U0lTUXE0UTdTRjV6SllrQ3o5TE55WnZ5a2ZhVHN4cmZuMXM0VTI3T1ZMb181bV9wMEk1eG92UWlYX3NQVEotc195ZU9ic1ZGVFBIR29MT3ZZUlNIQ0hQVVk1MU5DWUdCMmZ5MG5hYm9ZSmg4Y3RVS3h3RW1jNEUtag?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797560668000,
-   "time": "2026-12-18 10:24",
-   "title": "淡水古蹟博物館從耶誕玩到春節 「開運羊」補五行",
-   "source": "自由時報",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xNGVBZGZqc1Vpb212Q0l5SEw0X05YU0RUX21mTU0tcFhHVjEzZDJyakhVZks0aURQN0g3SFVIWHhWSWQwM1Z1RGwzdUdqa3FPVDNESDM5Z2ZBR1EzaG1zdFVRRGjSAWpBVV95cUxNbERUcGxtd3Bqa0JRa2JvXzh6aEZKb1RzMUtzQXRPUzl5dGxzcTNFUzdzU1VhUzlkSlBDeU5ONk1DdUctRlgwUGRPQXpjWGZsdUF4YmRBdFVYZmM4Vm5MLUo4aGpNdWJnUVJB?oc=5",
-   "query": "新北 展覽館",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797559588000,
-   "time": "2026-12-18 10:06",
-   "title": "新竹縣立總圖書館12月18日正式開幕 12月20日舉辦親子護眼闖關活動",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOcjhIVVNJT1NGRlZLUHVNTzR1TUR3LUVLNFZSZTZjZy10dnRGV3c1VzB2aU1iaXNiMmd2U1JvOGtGU1JacEVuNnhUMlVFWkNUeVlDOW96Zk02NzdtNUJUU3Z5d21zSWN0WWVTN3lNSU0wd3A5ckpFWlVDX2tEbnZDM1lMd0FCZF9NN0htZWVRY21RM1Q3ajJRUXNpZ3NYSnBDZFpiZmdfTTNMYXRXTW44Mm9VVlNfVFZpQURXcktRRWxRZTc2MWx0V2IwaGpnVFhtckE1cGZ3NmZPUlNING9xMHp0YVBQSTQtTzI5eGc0R2JsVFhPSWlDR2F6Tm1Va1kyMGJsTnBhTWM4dDhUSHZtQmlrakxZazF1YW9UOXpRdF9xRXBMMVh4SjhEUG5tTGVjYlgxOUxDLTg5cmpxbFd5emdVbTNxOTdNS19YWFF4Zw?oc=5",
-   "query": "新北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797559480000,
-   "time": "2026-12-18 10:04",
-   "title": "旺旺中時揪名醫教強骨 銀髮樂活",
-   "source": "中國時報- 翻爆",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOE9lN0kzLXY5azM3MkE0NUJELS1uTEZVS2RVUDJ5dVdpMmhaLXBDdjd4dEwxeEtsanhWSGpuZ05YY0NuU3UyNENzdGlLWW9ERWFYb21UQmxEdU8yMjczLVlxcWxvd2hoQTA4YXE0OWVHamxDUndCWS1BOWhWU19jR2tZOVdvQQ?oc=5",
-   "query": "(\"台北洲際\" OR \"臺北洲際\" OR \"台大醫院國際會議中心\" OR \"張榮發基金會國際會議中心\" OR \"公務人力發展學院\" OR \"華山1914文化創意產業園區\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797559419000,
-   "time": "2026-12-18 10:03",
-   "title": "2027 新北跨年煙火交通攻略：12/31 淡水、八里交通管制、捷運公車、渡船與停車資訊",
-   "source": "果仁家",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RUWZXNjJTZERDVGN0UHdoRUVoVFdJS2xsamY4c1FlOE5XRDdZN2pkWGVfX21QQ3dhODcwazFZWjA0cVJyMVdSaWdUekE2NGlDN1ln?oc=5",
-   "query": "新北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797559403000,
-   "time": "2026-12-18 10:03",
-   "title": "新北淡水12月20日至24日夜間道路銑鋪 關渡大橋匝道交管",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOVGdHeHFwV2RUVTZPSDQxRWFpWGtOSFhkallacDBHaW5EX0psUmpzNXVSeW9tZUl5djY0YkdVZ0dNMXNYYkVmQkhxOWFULXpGWXdVeVFBb292QWdPY25zQ0VMYU1INmU3M3NtUFZfVkFWRWt1S1RHUEIxS2RRTFFzZWVGNjMwa3BUWG01eXhWQ21iZzVxNXRsRGxLaWlyQnV2aWFzZUdYblhnTDZTcFNBa20wMU5IYkRFMXA0azhObWt1ZXJlX09CN2ItVmUxblNSOVlHY2hYN0c4THY5STdGY3VuUEM0UXI0WFBEcDdDZlhuc2VKcUlDYUJ0bDZwekg2Zl9NRWlYY0t3NUVnVXZKR0xJWmJXRXd5RVNpMzY1bEdzcUVCWHVFRWNTLXl2YkNfemJnUjhkNUx0SFpKUnZHcWJSSURMTXZtSFpaVzBKRF9DdXgycVRrOA?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797558750000,
-   "time": "2026-12-18 09:52",
-   "title": "雙城論壇晚宴紅豆鬆糕成亮點",
-   "source": "中國時報- 翻爆",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTDJRVzk2OVFmZ1ltLW0wYUh3R0w0d2JFZmhYdHcxLTJKOTgzdjJyZGJYN1pIN0ZmcC1aTjZkS1A0ZjhKWDBZQWY2d080ZlBnUHlrYkNvNTlEb2lqeGlPdXlfOTdHa0dJQkc5US1fRjl4RHBrcElhdmRZVEg3T2dnX0RTWGRZUQ?oc=5",
-   "query": "台北 宴會廳",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797557373000,
-   "time": "2026-12-18 09:29",
-   "title": "新竹縣立總圖書館正式開幕 引入多元親子活動與閱讀空間",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPYkJsNDJPVWo3WUdDdUNJU2l3QkRJV1pCNlZaNDFUVHQ4TU1sb1hEamtJbk5HeExYOEphRE12OVRSV19qLVNMLThULVhrVFNDY2w2Y3BGcGszb1F6a1ctTFVDNjY5NDNaTmltb085amFHVDRsY3R5bXpDWFpoZVFTWHcweC1NUkxKN0VBdmtaamxmYmp5Qk5MVnQzZXkwTmtjX0Z5cnlPWWRPYnFHbk9xYTRXUmh2WElDeno1b0t5eXJQQk11V1F0TkhZaHFYSndiRHk5aVQ5QzBheEFYSnJWNmhYTUxxcUxPUlFSVkdrUUNzdEVGZ25Hbk9ZQkVqLTZVdkJNMDhwYVhEZGlRc2wxZU9NZV8zNGpxMDN5UFZMTUFHSV95OG9BX3JOVFBCVjNPQWtPSHJyV0ZLZi1QdVpVQmhJLVBPQUozOGhPTkZraG9LMGo3Y0stV18tUHlKY3NILVQxRTFhOG15WTNLRHJwVW1jckk?oc=5",
-   "query": "台北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797555600000,
-   "time": "2026-12-18 09:00",
-   "title": "InnoPad Taipei｜從南港出發，讓新創走進產業、走向海外",
-   "source": "Meet創業小聚",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLbEREbVBiY1g5Q1FjeXhGSk40aWwtVlJVNHVrZEtMYXBYeVJJSnM4MkJuelhuSlFpSlgyaWU1aFMtS0FQYllUcnc1bDl3UGdSVWxfUk5tTVQ?oc=5",
-   "query": "台北 新場地 租借",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797555600000,
-   "time": "2026-12-18 09:00",
-   "title": "InnoPad Taipei｜從南港出發，讓新創走進產業、走向海外",
-   "source": "數位時代",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQX2hHVFFEOV9QTmZCVWJlVF8yVm5IQ1U3bDJWVDlZRkU0VE1NZ2RkNzFYZ2pCYXcxYjVYcktBS04wdlM4dDdaTGJFYXNjWmdaVVYxdmdfUUE2UQ?oc=5",
-   "query": "台北 新場地 租借",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797554700000,
-   "time": "2026-12-18 08:45",
-   "title": "十三行博物館特展奪國際三金 兒童語音導覽登場",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOZE9xY3FmNER1NVhqYTRxUGJXdGpUVVl0S0tJSVU1dUdrNkRDWFFoalNyMktRSmZlWlhKWlJnNXp1b1E5QUFCaWhOR181SHBPYVNSX3c4cl9hMGFVSk82bmNXTkxVUzl6Z2taUzVnWjI5ZmtVSVkzZWZ0OENCblhxeFZhbFRzd214RExtTkdSOURUYzVocnU1T0txbnZpV2pJclh0WlkxOG1vQ1FtbXR1VFdMRExTTmFxNWhxT2JpWUg2UEJiMEdQVlFiNjdkeGw1TU8xVDFNbmlLbHZsZXFoQUNHQm5jbTRUNDhjRzF1ZlZ0SDZYWkdzQlVWd1NMS3ZUWVpaRl9KODlwLXctTnJMeW5Ib3pfTTVTM0RVQmdVd0xBZG53ZXVSZnV1dzF4NldqaDQ5eTRuV0lPdXdEUlFyZ1YzdXU?oc=5",
-   "query": "新北 展覽館",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797554400000,
-   "time": "2026-12-18 08:40",
-   "title": "台北A辦租賃需求穩健　2028年後南港商辦面臨去化考驗",
-   "source": "好房網News",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QQmZXc0hxS2VpTnpPSHA4ZDFZWnZDOU5xMzQ3bWh2VjZUck9kQ1ZhNTBrZnRIZ3dHZUFWTnpRY0xYenhuSkl3ZVpjS2pyS1hkUy1lU0NONnFXRFZCcTVISzVRNUxYNlZidTJj0gFwQVVfeXFMUDRZMnRhYzdNM0xCRVFhSHJSenl0S0t2LUFXRmwwcjhzdFVad2tnbFVPMXN3d1Z6eV9zTUFxMEtjd3JWb1V0VHRuZG9sajMwa3RUS3AzS1p2ODZ0aGVQYlFOLUdlY1pjRkJBTjl0dU9TWg?oc=5",
-   "query": "台北 新場地 租借",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797554171000,
-   "time": "2026-12-18 08:36",
-   "title": "搭電梯也能節能減碳 長岡機電發表自主研發儲能式回生系統 與喜來登飯店簽署國際碳權合作備忘錄",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZmFQdzBwSkRfRFpLbE9qaUtnbFo1NlZab3liUE43WXNMdkdZREJXOURGY0R2aklvUnE4QXg4UWV6NWhHemVLZy1iMGE3OTlZYUkwNUpyUk1RNzhMYXFTcW1rN21fY3JxTVVzZzJuV0p6RnZVYVI0SGdwQVV0MFQwdWx6eklacTQ?oc=5",
-   "query": "(\"台北萬豪酒店\" OR \"台北喜來登大飯店\" OR \"台北福華大飯店\" OR \"台北美福大飯店\" OR \"台北文華東方酒店\" OR \"台北六福萬怡酒店\")",
-   "group": "competitor",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797553997000,
-   "time": "2026-12-18 08:33",
-   "title": "淡水金色水岸河光時序光雕展12月20日開幕",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNNmZncHZRYW9SeG5IbWZ0dDM0MVhjdjdybVJ4OGN0TndKVkVxNnJ0NEk4eWhuaHcydjVFb3pvcWQ2NktpY2c4UDc4dGVzLVNXUGVUeTRjbnQ5VVJDRV9Jb3VUVkdWNjRzRUxiM2hDZzJxRWM5UXlST2FYOVU5eVQxakNWbjN3aDQwRW80R1Q3QmtNMVY1S0FvNlNJeGdsaW1xSEo0OGlYdEtIbGU1ZkM2V0V6NFg2Tm5hcFlUdGg3MXYxZ05zWnF1cnR4VHY5WUpHWmwzeFpxYmpIaF9aQ0VINS1KRzJ0cjBodkhIVy1LZGd5bDBjaTFycnctYkFTUG05c3hvcU9aQnEwTjFOdEU0TEItTk5yRzZh?oc=5",
-   "query": "新北 新 活動場地 開幕",
-   "group": "newvenue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797552235000,
-   "time": "2026-12-18 08:03",
-   "title": "新北市毛寶貝生命教育園區舉辦扶助律師志工活動",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNUVcwdXpJc2xuaHRVSUtaX2c3NkZiaDc1alpqOTZSMDdUNk1EdDlKTm9BSUZuUVBTUXd6bHN4dE51dkdrV2YyMTZMbDEwZUUyX0hwUkJJY0J3aWVMcmwxTXhwUDIyX0c3YWZ0b0dJeFh4OF9XSV9ta1ZMWU9WZTZUd1R4TnBFU3MzSTNmQU95SVFDSlZzcjhSNGVvaWdkU3BxS3hKR0lQT2lMMUxaZHdieGR3TmhSc0VRRzJKMW1MdDNLYUFxdEZodG4wSU1RUmNaZTVaYkFGZ3FUa3JHZ3k2VWYtYUlDQ0U5Rm10WG1fcHdzbkJPZkwyS2VYb0N0MHVQTEFMZUp6YWZUNVFwQ2dpTkxtdks3RkkxMWk4Vmp2eklXYmhaUVo2S2wtOVdETlNwT0xZS2wtZklYcTFKUm53Sl90Rm5ZeS1VaDE4M3ZvVQ?oc=5",
-   "query": "新北 活動場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
-  },
-  {
-   "ts": 1797552229000,
-   "time": "2026-12-18 08:03",
-   "title": "新北三重12月22日地政業務宣導 舉辦愛心義賣活動",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQTEliMDY1ckQ5MTRVWlg1cnljS1luZzVycGxyRjQ2NnhCaUtvVEpBVnJNOENoMm9fQ1UxTGU1V2txMzI3LUJXTkhyOXdGVHBienZsdlRMRjZ0WlM1dkcwQXpra2lNRmJoQXJLcHFVdnQyWi1YZWRRVGNZdVM4eUdJYTNHWktQQTlZWnRjQzVJZUhtdkpaZ1FpNDJLVDV4aWg1b0hkaGIwci0xTWFxMk4wSzZYa2tYcE1tY21nTnFPaDB1RVoxdWxWSmxsWG52Mml6czVmcFUxUHQ4WjR0Nnk2d2JDS1BJUTBSSHMtQ201WENtVGM4VEJoT0JaMGVvaFAwYzN5amVSdjRGdUlqWktLZ29aeHk4bGJHSkJOR19lbWJxaXRQM04yV3ppZS1sR3YzT0lJZUFTd3dKNmZYNmc?oc=5",
-   "query": "新北 尾牙 場地",
-   "group": "venue",
-   "reason": "沒有場地名稱"
   }
  ],
- "updated": "2026-12-22 12:34"
+ "updated": "2026-12-23 11:49"
 }
