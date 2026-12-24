@@ -1,27 +1,75 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-23T11:49:10+08:00",
- "updated": "2026-12-23 11:49",
+ "generated_at": "2026-12-24T11:53:18+08:00",
+ "updated": "2026-12-24 11:53",
  "window_days": 30,
  "counts": {
-  "news": 427,
-  "venues": 44,
-  "competitor": 267,
-  "luxury": 23,
-  "moves": 40,
+  "news": 433,
+  "venues": 46,
+  "competitor": 273,
+  "luxury": 22,
+  "moves": 41,
   "new_venues": 2,
   "new_venues_7d": 0
  },
  "competitor": [
   {
-   "date": "2026-12-23",
-   "title": "台北松菸24小時書店｜1月活動推薦",
-   "source": "迷誠品",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45Y0lKVzVJS2gzMTZKbzBPd3E4aTZHazdNYWZ2cUJXbEs4X3VYbGFzVV83ejJrdldLelhzVkNDMzFzb01Vc0Nra3RhcFIwb3BCQWZoZWFLYkRIQUhJS0dZ?oc=5",
+   "date": "2026-12-24",
+   "title": "松菸入園已達1149萬人次 排球少年、布丁狗等人氣IP接力登場",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16ZnNuWWh2VGtqY0c1aUpaYjYyMEhyNEJfUFBrMW51NGpzcGpuT0pSRHdud1lVamJpSVNMdjltcUVKaGtKdV9ETjV3VFJnYS1tb3c?oc=5",
    "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "台北松菸24小時書店",
+   "event": "松菸入園已達1149萬人次 排球少年、布丁狗等人氣IP接",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "北流週末免費看大戲 逾20名京崑新秀戶外拚藝 | 中央廣播電臺",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85Nko1M1NUb1hEQ0hydU1SdDBNalVuUWx3aWU5NHM3Tjloa1k2eURXN2NvUFNJS3hxOTB1azRERVV1cGRuQlpHcFZXLUN0dHFodUE0aklR?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "北流週末免費看大戲 逾20名京崑新秀戶外拚藝 ",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "年末送禮指南 松山文創園區室內外市集週末開逛品牌也推聖誕優惠",
+   "source": "匯流新聞網",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CVHdtRjg0Tjh3Z2Y0UVJnR1R1TEhFQXhNa2ExNGRTWGRudUE1ampQYjRUZXdjbWdWYkFzSjVQU2c4cUo2WnowbVRR?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "年末送禮指南 松山文創園區室內外市集週末開逛品牌也推聖誕",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "2027 台北跨年懶人包：大巨蛋旁哪裡看 101 煙火？臺北洲際 8 種跨年玩法一次看",
+   "source": "Tatler Asia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZjRPQlhvWGl2WVRLdGZ1TGs4OHg0WWFDOHE1aTZ3R0tSeEpLZXB2Q2tyNFIwZU9KYUVPMV8xSXdzTGFNUkVNS1FhVU9LckwwMWJrM3RKXzR4RUdhQkt0SGdnVHdpZDc5eVZQSFVURGZtdnlMaFItaEJ5Xzk1R2F3eGFKazVTREpZbFZ2Rk43eF9WM1c1dnVLQW9NaGtOZk5Xd3J2VVRmZDc1YUtxdjhseA?oc=5",
+   "venue": "臺北洲際酒店",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "2027 台北跨年懶人包",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "北美館、北流、北藝獲設計BEST100 台北白晝之夜獲活動佳作",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zQkFfWGFiaWZUb1M3YmF1Vm9yTFJFckx1bnk2STJLZXZOSFc5MjV3Ym93MEZzRFJUWUpMMGpOQzVoZy03SWljUnQyRFFyVm9aVGc?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "北美館、北流、北藝獲設計BEST100 台北白晝之夜獲活",
    "organizer": "",
    "event_type": "活動"
   },
@@ -48,18 +96,6 @@
    "event": "陳怡婷TICC連唱2天兩場完售",
    "organizer": "",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "走進松菸結合直播陪逛！聖誕公益市集吸近4萬人參與 募款額增近三成",
-   "source": "PChome Online 新聞",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc08xZGRvSXl4QWstWlpYcHVjcWxCUENvY2NCeERZYzlNNVdoMmFWV0VydXRHUW1UTEU0NUxBUHhVSTZqZVpSc1pwYXl6YkFlYThOUEJmNWRfa0xZZHdFbnhveVIzQmx3cFhuMFJpUWpRZWtPVTdNWUJ0SHRHSUZSX3VHSjRabWN0?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "走進松菸結合直播陪逛",
-   "organizer": "",
-   "event_type": "展覽・市集"
   },
   {
    "date": "2026-12-22",
@@ -96,42 +132,6 @@
    "event": "懷德居",
    "organizer": "",
    "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "不用飛日本也能吃到LV餐廳！須賀洋介客座台北晶華，3層樓高聖誕樹還有小火車整點出發",
-   "source": "alive Taiwan",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56ODhpdkNsLWtYV01qQXY2a3hZZGVJbkJjeFotdTFib2d1ZnVncjI0T2tSSkt2SUVQOUxfMFZ1QURNUV9NdnR4WXhuQ2JjNmFWMXRGVGd3UmI3N181RTRWWmxhbm1oVW5meW5scWtONA?oc=5",
-   "venue": "台北晶華酒店",
-   "tier": "其他",
-   "district": "中山區",
-   "event": "不用飛日本也能吃到LV餐廳",
-   "organizer": "Louis Vuitton",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "臺北洲際酒店開幕，哪家餐廳最受矚目？",
-   "source": "Bella.tw儂儂",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOFRTb2dhN0lNcThjc0tiM0VPMmkxWXNzeld4bFpNS0JzZkdxTXJOaDZ2RjNNUXEzZl9yVElGQ25QOVI3aFBNNUFTTHIxNV9pS2g5T2p3eTJVME5yUktDTmZJNWNwV1p3dXpSZVo5YmVvMjR6eEt5MlJLd2FwTGtKVDA0Y2dJVkRnSUNXdDZEN0xlcmpjdjJFNWI1dlJLd19adHdEQ2pvUUU?oc=5",
-   "venue": "臺北洲際酒店",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "臺北洲際酒店開幕",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-21",
-   "title": "日本樂團Chilli Beans.巡演最終站唱進台北！4/10 Zepp New Taipei開唱",
-   "source": "Blow 吹音樂",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ESURxU2JfQU9JRkdXUzUwLUVRWWM2OWduR1RxQlFuOVNtRVhpZ0tUSmdORTdzdDVrREhpUXZfM0VPVXRwZDFVV3dsbw?oc=5",
-   "venue": "Zepp New Taipei",
-   "tier": "其他",
-   "district": "新莊區",
-   "event": "日本樂團Chilli Beans.巡演最終站唱進台北",
-   "organizer": "",
-   "event_type": "演出・演唱會"
   }
  ],
  "luxury": [
@@ -249,6 +249,14 @@
  "moves": [
   {
    "date": "2026-12-23",
+   "title": "台北信義 教父牛排台北101店 12/24新開幕 限定日送香蕉巧克力心型蛋糕 (附訂位連結)",
+   "source": "udn 女子漾",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDcUJ3NmU3SVY5NmV1WlA2QUoyU3paNU02UFJMekxlakZDeDAyVjBHdktESXhxTGRlTFJIVk9FVEFabnRWWUgxYmdwcXVwZDVqeXJWcjZDVEIwNnNia052X0N0RkVHZHRpU0dxMjV2OFl1U2ZqQ0xYSk5sVHhBVHfSAWJBVV95cUxQb1NSTEFhNEtjR2FVdXNCREVFcWlFV3pJbERJQlY0S1hNcG1GZTlVTWd5S3prVjlxLUU5ZG1kendKdlIyWmtKQW1mUUl0RTR4RW94eVUxZE9OSEdYQlU1eXJkdw?oc=5",
+   "venue": "台北101",
+   "kind": "新開幕・啟用"
+  },
+  {
+   "date": "2026-12-23",
    "title": "台北101新景點「SKY91天空露台」1/18開幕！360度超白玻璃視野、門票調漲800元與限時套票攻略",
    "source": "Yahoo新聞",
    "link": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPS053LXJsSmx2dlNyQUV0OWdzT3N0aS1PQjMwT1d6MGd1c2VMamRTRWxIMHhDcFd0SWFieFpyQVNEdTN6THptUHd4ZEJ3eVgyWTl3ZjFzMVFkSHZXTHRwZ0lfYnJmSk9ldVlZSWs4QlJYRmQ3Qm5mal9wRzB5ZGFhT1BYejdoTzhFdzlqQUlDbUFtN05tZU1EV3plLTNULUdSSGo5ZlRTUWRZTzFtVmN6RVZnQ2wxMnJFQ3dabnpyMDJCVk93NGpfcXN1aVE4MTJfNDB6RjdPOXZXTHkzMURBS3IyUlQ1cXJ6TUU2Qk5sdGdUZ0EzT1g4RUt0THdfVm43Mk45VWt4cFIyQWx2Zmt4ZEpKYXA5Ynh5aHlpcDVOLWRVMHJ4VGNsdGNvNDgtZUY2YlJ1REpuUERzU0doZVM0YV9QanNTNUxDazFoeWNoQWZtWHk4bVNQUWlTOGxQN2hfenZZVlZlQmkzS3R0MnlwRTBIbmpNUlh5V1JDczIwdmNOSDZ5OGtXUEJ3NktETVduMkJpV1RNVlZrNmR2REt4ekd4VF9LTmVwRGkzbTFlVE5JVkpzN1dKOFU5a3oxWDJSWUpfRU9XbEx2S2VZTkpjM3pIakNhN0dUX3JoMjBmNmF1c25rMUswX1ZjTDV3bVJ0cmJ4YVY2TFJ5ZHVDVGM5QkZR?oc=5",
@@ -286,14 +294,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nNkpRM3pTYjdUVHNHZlZnZTY0WWpzVUN1YkZISTN3VkE0V0wtZVlLTGpocWphUWY2RXJRNWJRUU9HMC1Pano0ckRrU3ZzM2Y30gFWQVVfeXFMTUg4ZzJPS01wbUJCOE43WTVrNW5CN0RXS1p6ZTQ4bWdZOFEwbWtJSkQ0UnhLaHptYzhDaFd1dk9oVFcxU1RSRDQ3cDkyZXAtTVhfQmdGZ1E?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "台北大巨蛋全園區開幕串聯周邊商圈累積445億效益| 地方亮點",
-   "source": "中央社好生活",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5N2NZQVFTTHlBLTJSZ3JBVy0xLVdCdG10LVRyT0JWZS1lWjlpRVhfMXdSWlRZYldMOUxxR1JJX09pVlBxVGQzSXNROUFfQ05HSUQxR3FIbWFiSFpBb1ZF?oc=5",
-   "venue": "台北大巨蛋",
-   "kind": "新開幕・啟用"
   }
  ],
  "new_venues": [
@@ -323,19 +323,19 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 104
+   "count": 107
   },
   {
    "venue": "台北大巨蛋",
-   "count": 74
+   "count": 69
   },
   {
    "venue": "台北101",
-   "count": 31
+   "count": 35
   },
   {
    "venue": "台北流行音樂中心",
-   "count": 25
+   "count": 27
   },
   {
    "venue": "台北國際會議中心",
