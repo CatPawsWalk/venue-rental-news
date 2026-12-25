@@ -1,27 +1,39 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-24T11:53:18+08:00",
- "updated": "2026-12-24 11:53",
+ "generated_at": "2026-12-25T11:37:56+08:00",
+ "updated": "2026-12-25 11:37",
  "window_days": 30,
  "counts": {
-  "news": 433,
-  "venues": 46,
-  "competitor": 273,
-  "luxury": 22,
+  "news": 426,
+  "venues": 47,
+  "competitor": 265,
+  "luxury": 19,
   "moves": 41,
   "new_venues": 2,
   "new_venues_7d": 0
  },
  "competitor": [
   {
-   "date": "2026-12-24",
-   "title": "松菸入園已達1149萬人次 排球少年、布丁狗等人氣IP接力登場",
+   "date": "2026-12-25",
+   "title": "免費入場！《進撃的巨人》快閃店 12/30於松菸盛大登場",
    "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16ZnNuWWh2VGtqY0c1aUpaYjYyMEhyNEJfUFBrMW51NGpzcGpuT0pSRHdud1lVamJpSVNMdjltcUVKaGtKdV9ETjV3VFJnYS1tb3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fTUU0V2xzMTJVR2Y1SnFTZzBfekN0SHlqNm8waUNsMlBBWlBIeGMwQUVSS3laU1ZHWXdWSmh3ZG8xZ1l1anJXYi16THotOWdEdUE?oc=5",
    "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "松菸入園已達1149萬人次 排球少年、布丁狗等人氣IP接",
+   "event": "進撃的巨人",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "影音／《排球少年》10週年展登松菸！ 《膽大黨》海外首站在華山",
+   "source": "TVBS新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44NGtZSmZRb1YzQnUxdmw2Yk1qUFdjY1VsOEdzQ2JQLTlBTWlxdEhNWUdPc2w5NUx1RTBHa0g4b0xwX1VhYXJlVExFQzN0UQ?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "排球少年",
    "organizer": "",
    "event_type": "活動"
   },
@@ -36,18 +48,6 @@
    "event": "北流週末免費看大戲 逾20名京崑新秀戶外拚藝 ",
    "organizer": "",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "年末送禮指南 松山文創園區室內外市集週末開逛品牌也推聖誕優惠",
-   "source": "匯流新聞網",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CVHdtRjg0Tjh3Z2Y0UVJnR1R1TEhFQXhNa2ExNGRTWGRudUE1ampQYjRUZXdjbWdWYkFzSjVQU2c4cUo2WnowbVRR?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "年末送禮指南 松山文創園區室內外市集週末開逛品牌也推聖誕",
-   "organizer": "",
-   "event_type": "展覽・市集"
   },
   {
    "date": "2026-12-23",
@@ -323,7 +323,7 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 107
+   "count": 109
   },
   {
    "venue": "台北大巨蛋",
@@ -331,7 +331,7 @@
   },
   {
    "venue": "台北101",
-   "count": 35
+   "count": 34
   },
   {
    "venue": "台北流行音樂中心",
@@ -342,8 +342,8 @@
    "count": 22
   },
   {
-   "venue": "臺北表演藝術中心",
-   "count": 21
+   "venue": "南港展覽館",
+   "count": 18
   }
  ],
  "similar": {
