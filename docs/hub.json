@@ -1,39 +1,39 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-25T11:37:56+08:00",
- "updated": "2026-12-25 11:37",
+ "generated_at": "2026-12-26T11:34:39+08:00",
+ "updated": "2026-12-26 11:34",
  "window_days": 30,
  "counts": {
-  "news": 426,
-  "venues": 47,
-  "competitor": 265,
-  "luxury": 19,
-  "moves": 41,
+  "news": 430,
+  "venues": 48,
+  "competitor": 260,
+  "luxury": 18,
+  "moves": 42,
   "new_venues": 2,
   "new_venues_7d": 0
  },
  "competitor": [
   {
-   "date": "2026-12-25",
-   "title": "免費入場！《進撃的巨人》快閃店 12/30於松菸盛大登場",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1fTUU0V2xzMTJVR2Y1SnFTZzBfekN0SHlqNm8waUNsMlBBWlBIeGMwQUVSS3laU1ZHWXdWSmh3ZG8xZ1l1anJXYi16THotOWdEdUE?oc=5",
+   "date": "2026-12-26",
+   "title": "年末逛松菸 節慶選物優惠、體驗主題活動",
+   "source": "青年日報",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiZ1R0ZEk2NkczeHBzMEZJSkxEemJjQUx3d1NxR2xFNDNtVjluMy10SjBYU3dSTmdSYWZjNlc5cWFNSXB5MVIyNEpRTThHMTA2Z2hiZHA3ZmtmNnNybmRjZTNIVHU0cW03SnZFX2RR?oc=5",
    "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "進撃的巨人",
+   "event": "年末逛松菸 節慶選物優惠、體驗主題活動",
    "organizer": "",
    "event_type": "活動"
   },
   {
-   "date": "2026-12-24",
-   "title": "影音／《排球少年》10週年展登松菸！ 《膽大黨》海外首站在華山",
-   "source": "TVBS新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44NGtZSmZRb1YzQnUxdmw2Yk1qUFdjY1VsOEdzQ2JQLTlBTWlxdEhNWUdPc2w5NUx1RTBHa0g4b0xwX1VhYXJlVExFQzN0UQ?oc=5",
+   "date": "2026-12-26",
+   "title": "【採訪】2026 TPAF 台灣耳機文化節台北場直擊｜年末發燒盛會，松菸連展三天！",
+   "source": "Mobile01",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wRE41ZGVqbk0wUmtSN3U3WXNNM3YxMVNMblU0MkluYmNmbFE4eGMxb1l3QjZTWmFrQ0VmeWtHWnB3V2k3cFhCQlF3eDB6aDI4UF9CQTgzdktQOUUxX2dsLWphdldHc2M?oc=5",
    "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "排球少年",
+   "event": "採訪",
    "organizer": "",
    "event_type": "活動"
   },
@@ -323,15 +323,15 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 109
+   "count": 107
   },
   {
    "venue": "台北大巨蛋",
-   "count": 69
+   "count": 74
   },
   {
    "venue": "台北101",
-   "count": 34
+   "count": 35
   },
   {
    "venue": "台北流行音樂中心",
