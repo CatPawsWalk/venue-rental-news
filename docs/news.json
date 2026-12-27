@@ -1,6 +1,269 @@
 {
- "updated": "2026-12-26 11:34",
+ "updated": "2026-12-27 11:03",
  "news": [
+  {
+   "ts": 1798322400000,
+   "time": "2026-12-27 06:00",
+   "title": "天馬戲《腳不落地的孩子》北藝中心登場 小宇不必二選一 母子在梨園解開心結",
+   "source": "報新聞 Mega News",
+   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQVloxUmR5Q2xPdmpCMUJWRWFkdWx1dG5rWmFuVGxZc2h3d21SOVo4OTJMcVFYNzB5TkZYcm9ON3pmZ1dwOVBaZUFYalRhUEpNandHMUxxdUZFbFdmQTl4STNaQWlBeFZmUFJaTEVJWEZVQzZZYjNwdVlfLVJQRkhvU3B3Y2t6NjBEMTBkWkNvWDlLZDlkMU9RWGZaQ1JHRlBORGZmclVRLUd0TGZCcWdkWG5NMlF3eXBRcGlaWWhJR19jdjRVODE2R1YyR21vZTJTSk5TN2VnaEJvMFNfNHVwdjlNY25OTmtBbktDNXhYTWpJUE9lVVEtckpVSWFIVThyVWlUQWRkSmZacFd0eElKS3ROZTV5YTRlZjFvZUpkYlJIRHJFWkF5SHZ4TGpSYmlvQXJCSmZzVXNmdlRIZlp4VDlKaTJUZkJGQnh5WnpvMEdESFB0RDdpWHdXQlpWUkR2bThFU0FCMA?oc=5",
+   "query": "(\"臺北表演藝術中心\" OR \"北藝中心\" OR \"台北國際會議中心\" OR \"TICC\" OR \"富邦國際會議中心\" OR \"富邦會議中心\")",
+   "group": "competitor",
+   "id": 1658,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "臺北表演藝術中心",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "腳不落地的孩子",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "臺北表演藝術中心"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "士林區",
+   "venue_type": "劇場／表演廳",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798301220000,
+   "time": "2026-12-27 00:07",
+   "title": "12/21～12/27 演唱會：大巨蛋、高雄流行音樂中心、TICC 台北國際會議中心誰開唱，門票開賣時間一次看",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb1d4Y3Rvc3JCRW9oS3FCTEVzWjh3bjl2UjNVallpNnNEaXBHVXJyRE56RXFWTWVuWXlCZ09WY0pyZ0huQTNxRVJfTGJ3d0Zka2VTZjd2U2g1NklNRVE4d2dHZk0yNzdUNGhQcE9fZ2pvVEJlM0FWSXluWmdSY2tOLVZpeTN2Z1NHVFFvMEhVbTlxajc3LWp0WmoyMXRYTldRZi1ob1oyTzdib3owdWNFYkdSbUhyd1d2elVoczJBenBUWFRZUzkzMjRMNFdWQW1xcHUzdTBreHJ3VE1SNGZTUHlFN0Z0V2RVanRqSW1UY0g2QnJuekxTZl9HSU9oOFJDVzNGMA?oc=5",
+   "query": "台北 會議中心",
+   "group": "venue",
+   "id": 1657,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北國際會議中心",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "12/21～12/27 演唱會",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北國際會議中心",
+    "台北大巨蛋"
+   ],
+   "venue_how": [
+    "名單",
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "會議中心",
+   "uses": [
+    "會議",
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "12/21",
+    "12/27"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798295086000,
+   "time": "2026-12-26 22:24",
+   "title": "鼓鼓出道10週年北流開唱！羅志祥驚喜站台共舞 睽違11年重唱〈吼〉",
+   "source": "VOCO News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96dFVMTHFUZGFHQTl5dmtVVFB5am5QOVEyRVE3U0NZcDVJOFpvdkRwLXRlc1RlOGJ5ckNUd0JQZi1CekhnMkxiaGZXblFjeVpBVmZTR0NQNjdLYUU4bDhnelFVVllkSlhOSmQ4eWRidjF4SnhxMW8w?oc=5",
+   "query": "(\"台北世貿一館\" OR \"花博公園爭艷館\" OR \"圓山花博公園\" OR \"新北工商展覽中心\" OR \"台北流行音樂中心\" OR \"Legacy Taipei\")",
+   "group": "competitor",
+   "id": 1656,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北流行音樂中心",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "鼓鼓出道10週年北流開唱",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北流行音樂中心"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "南港區",
+   "venue_type": "展演空間",
+   "uses": [
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798279436000,
+   "time": "2026-12-26 18:03",
+   "title": "米津玄師台北大巨蛋演唱會｜12/27 入場時間、打卡區周邊與交通",
+   "source": "KONGGOK",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iMUsycHl6bDF6UEMyZkpPeWtoTDJFcjRHMnJGeF9ER1JxRWdYMU5OVWNiNkFCTTlTYkxLSWh2Q0RMU1I3Wk95QzYwbzZXRER6NHJGc1lvUVhzWjlVMUJCZkl2Rm9IMlR0dGhXSEw3WUdPc1pnNk9F?oc=5",
+   "query": "台北 文創園區 場地",
+   "group": "venue",
+   "id": 1655,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "米津玄師台北大巨蛋演唱會",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北大巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "uses": [
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "12/27"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798276617000,
+   "time": "2026-12-26 17:16",
+   "title": "米津玄師今晚唱進台北大巨蛋！2天門票全完售 拍照、螢光棒全面禁止",
+   "source": "VOCO News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1Tmc2N0NhSzg1WW54TjNPNlRod1l0TzRkcHNuNU1VdTluUE5QTGlvb1Z3SURsa19yRlJYOXJ5aXRLd2dOQnlMRl9XaUFUSEdST2c1X3FtN0hSVGYwcDVGSm51TldiV3gwWms2Qm9jUVJCX1NWcW5n?oc=5",
+   "query": "台北 文創園區 場地",
+   "group": "venue",
+   "id": 1654,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "米津玄師今晚唱進台北大巨蛋",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北大巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798255655000,
+   "time": "2026-12-26 11:27",
+   "title": "九份昇平戲院瑞芳樂舞四部曲結合舞蹈、影像與茶藝舞出山海故事| 大台北| 地方",
+   "source": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB2Y05zc2Z2WmY1aWp3Q1NYSlUtVnhCY1VtSzZuNjhudjFjYVp1SzhhRFpESXFkX3RnZkZHMVNOaVNYX3FSRmlFNGt4dE1FOFhQcnJOQTllbWN0OGhCZ3VRMUZDSlFndmUteTN0MjFySFhUS2xQTDVxUjVWTjM?oc=5",
+   "query": "台北 展演空間",
+   "group": "venue",
+   "id": 1653,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "九份昇平戲院瑞芳樂舞四部曲結合舞蹈、影像與茶藝舞出山海故",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "九份昇平戲院"
+   ],
+   "venue_how": [
+    "規則"
+   ],
+   "city": "台北市",
+   "district": "",
+   "venue_type": "展演空間",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "場地名由規則判斷，請確認",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": false,
+   "rejected": false
+  },
   {
    "ts": 1798253973000,
    "time": "2026-12-26 10:59",
@@ -39,7 +302,7 @@
    "dates": [],
    "note": "",
    "new_venue": "",
-   "dup_of": null,
+   "dup_of": 1651,
    "low_media": true,
    "rejected": false
   },
@@ -173,6 +436,91 @@
    "rejected": false
   },
   {
+   "ts": 1798236000000,
+   "time": "2026-12-26 06:00",
+   "title": "米津玄師大巨蛋懶人包／捷運補貼20元 24首歌單、6入口&周邊販售 | 日韓 | 娛樂",
+   "source": "NOWnews今日新聞",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ydVhFbmJuLVhpOGowVTZNaXd5YnRTeFhrT3ZUb1B5SjQwU0ZCOG51YWZyZjBXTHowWjBPNEU3S0tNeVR6Ti1kRlVQa2o?oc=5",
+   "query": "台北 文創園區 場地",
+   "group": "venue",
+   "id": 1652,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "米津玄師大巨蛋懶人包／捷運補貼20元 24首歌單、6入口",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北大巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [
+    "20元"
+   ],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": false,
+   "rejected": false
+  },
+  {
+   "ts": 1798215402000,
+   "time": "2026-12-26 00:16",
+   "title": "年末逛松菸 節慶選物優惠、體驗主題活動 | 青年日報",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOFR2LWg1QTdGXzZwLVowa1ZkdEtqRUJSN19SeGMzZVZRNU13cGZGYURlVnhGWWVTbGJCMkZZQ2ZXNFBlaUI3QjJ5SEEwRmNFeGRUdlVlaUktVWRnQ1lnT2o0aUJaYTlhZ2NnT3M5cjdqZXpRbi1xbUxvaVlqeTQ2RlVXUVJuTHRrSUlkZA?oc=5",
+   "query": "(\"大安福華會館\" OR \"福華文教會館\" OR \"華南銀行國際會議中心\" OR \"松山文創園區\" OR \"松菸\" OR \"松山菸廠\")",
+   "group": "competitor",
+   "id": 1651,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "年末逛松菸 節慶選物優惠、體驗主題活動 ",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": false,
+   "rejected": false
+  },
+  {
    "ts": 1798204434000,
    "time": "2026-12-25 21:13",
    "title": "新北大巨蛋選址樹林 李四川宣示上任後啟動視察 力拚8年打造國際級場館",
@@ -250,6 +598,91 @@
    "price": [],
    "capacity": [],
    "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798189260000,
+   "time": "2026-12-25 17:01",
+   "title": "年末送禮指南 松菸推節慶優惠限定體驗",
+   "source": "青年日報",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9NSW8wbDNheXBDb2RFbjhUZ1JadnlYaU54NVFSZGYzeHZFWmluOVJ5cW5tZmJxZ0x2WXdGQVllaGRfcU1tbzBlWGRVSlBsNFZidU1TX0ZCMzNZd2FCamRFN3F4QVVoeW1uZDRFUmN3?oc=5",
+   "query": "(\"大安福華會館\" OR \"福華文教會館\" OR \"華南銀行國際會議中心\" OR \"松山文創園區\" OR \"松菸\" OR \"松山菸廠\")",
+   "group": "competitor",
+   "id": 1650,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "年末送禮指南 松菸推節慶優惠限定體驗",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798186184000,
+   "time": "2026-12-25 16:09",
+   "title": "米津玄師12/26登台北大巨蛋 15:00入場 ibon取票須入場前完成",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aQVpTcTRJMHRVUFVfWlJpOTVLazk2RzQwYzhoVDU5TmNOMWsyZXJmaW1iT2E2ZVRydjByY2ZjZmlwTV9BaWt1YS16OHlSczlDVGc?oc=5",
+   "query": "台北 活動場地",
+   "group": "venue",
+   "id": 1649,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "米津玄師12/26登台北大巨蛋 15",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北大巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "12/26"
+   ],
    "note": "",
    "new_venue": "",
    "dup_of": null,
@@ -3568,6 +4001,49 @@
    "rejected": false
   },
   {
+   "ts": 1797715800000,
+   "time": "2026-12-20 05:30",
+   "title": "【藝週末．藝週推薦展覽】手造的詩學，萬有的質地─台北市立美術館「王雅慧：旅行者」",
+   "source": "自由藝文網",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5BbEJZOHh3T0NOLWpPVE5vLWRnR05jWVE2VnpaREpYcnk0a0x0Z19QWHU2T1R1bld3NEtzeWQ3Wmw0SlNzWm95ODFQY3U5cjFqSXhxZllXa9IBXEFVX3lxTE5BeS1PNUM3N3VuOTdPUVh5ZkR6eENhTW16dkhxUFk1YUFzc0dBM1lpc2tGVThVcmRLNEpGNkJpV0xaeG1ublBMb21DQ1FaZ24zMkY4cjdRTlhjQlpo?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "id": 1648,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "藝週末．藝週推薦展覽",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "臺北市立美術館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "中山區",
+   "venue_type": "美術館／博物館",
+   "uses": [
+    "展覽・市集"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": false,
+   "rejected": false
+  },
+  {
    "ts": 1797701279000,
    "time": "2026-12-20 01:27",
    "title": "從孤獨到療癒 黃本蕊34件新作松菸登場",
@@ -4590,6 +5066,51 @@
    "dates": [],
    "note": "",
    "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797555670000,
+   "time": "2026-12-18 09:01",
+   "title": "民權18空間台北捷運中山國中站教室出租會議室分組活動團隊工作坊派對團體活動運動中心健身房瑜伽親子活動場地租借共享空間-m｜mySpace我的空間 - 方格子",
+   "source": "vocus.cc",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBiMXJ0eHNqbHpyakt2ekRMTVU5TUlkMXNBdm04X1BOSnpoOFAtbFRtWDYxRFVENDlyRVdLN0prb0pSckxBLTlDUWNOVzhHOWR5eUw4SXgtNkZxeWtQQWfSAWNBVV95cUxOeTZHQUFtc2NaaTVjX1VweFhNU2EyN3BEaDZpVzBMTTBDLUZyU0FlOXNEc2JjeWNrdFNYVE5tVUVjNXpwdkNUdkpMQTZHNU9qd1lZc0Z1ZWdTaDBqeE93cFdOWEU?oc=5",
+   "query": "台北 場地租借",
+   "group": "venue",
+   "id": 1647,
+   "sections": [
+    "venue",
+    "newvenue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "民權18空間台北捷運中山國中站教室出租會議室分組活動團隊",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "團體活動運動中心"
+   ],
+   "venue_how": [
+    "規則"
+   ],
+   "city": "台北市",
+   "district": "",
+   "venue_type": "體育／大型場館",
+   "uses": [
+    "會議",
+    "講座課程"
+   ],
+   "events": [
+    "租借・申請"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "租借・申請；場地名由規則判斷，請確認",
+   "new_venue": "標題提到場地開放出租",
    "dup_of": null,
    "low_media": true,
    "rejected": false
@@ -16808,6 +17329,48 @@
    "capacity": [],
    "dates": [],
    "note": "新開幕・啟用",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1796371200000,
+   "time": "2026-12-04 16:00",
+   "title": "法國奧塞美術館VR鉅作登台 《1874 那一夜：印象派在巴黎》進駐松菸",
+   "source": "Taiwan News",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1relhXYXltaURoMkx5d1NfcU1PdEdMVXZMN1c2d0h3S2V3SmFvNmloclpwR1B3R0VmY0k5TllzS3NWTDF3MHdkSzVYcThhR3Nuak1qaVZYZ2w?oc=5",
+   "query": "(\"大安福華會館\" OR \"福華文教會館\" OR \"華南銀行國際會議中心\" OR \"松山文創園區\" OR \"松菸\" OR \"松山菸廠\")",
+   "group": "competitor",
+   "id": 1646,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "1874 那一夜：印象派在巴黎",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
    "new_venue": "",
    "dup_of": null,
    "low_media": true,
@@ -70171,13 +70734,13 @@
   }
  ],
  "last_run": {
-  "time": "2026-12-26 11:34",
+  "time": "2026-12-27 11:03",
   "mode": "daily",
   "queries": 59,
   "failed_queries": 0,
-  "fetched": 1541,
-  "added": 21,
-  "excluded": 1187,
+  "fetched": 1517,
+  "added": 13,
+  "excluded": 1171,
   "too_old": 0,
   "removed_by_rules": 0,
   "promoted_from_excluded": 0

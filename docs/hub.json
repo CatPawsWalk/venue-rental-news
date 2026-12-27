@@ -1,29 +1,53 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-26T11:34:39+08:00",
- "updated": "2026-12-26 11:34",
+ "generated_at": "2026-12-27T11:03:21+08:00",
+ "updated": "2026-12-27 11:03",
  "window_days": 30,
  "counts": {
-  "news": 430,
-  "venues": 48,
-  "competitor": 260,
+  "news": 416,
+  "venues": 50,
+  "competitor": 256,
   "luxury": 18,
-  "moves": 42,
+  "moves": 38,
   "new_venues": 2,
   "new_venues_7d": 0
  },
  "competitor": [
   {
-   "date": "2026-12-26",
-   "title": "年末逛松菸 節慶選物優惠、體驗主題活動",
-   "source": "青年日報",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiZ1R0ZEk2NkczeHBzMEZJSkxEemJjQUx3d1NxR2xFNDNtVjluMy10SjBYU3dSTmdSYWZjNlc5cWFNSXB5MVIyNEpRTThHMTA2Z2hiZHA3ZmtmNnNybmRjZTNIVHU0cW03SnZFX2RR?oc=5",
-   "venue": "松山文創園區",
+   "date": "2026-12-27",
+   "title": "天馬戲《腳不落地的孩子》北藝中心登場 小宇不必二選一 母子在梨園解開心結",
+   "source": "報新聞 Mega News",
+   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQVloxUmR5Q2xPdmpCMUJWRWFkdWx1dG5rWmFuVGxZc2h3d21SOVo4OTJMcVFYNzB5TkZYcm9ON3pmZ1dwOVBaZUFYalRhUEpNandHMUxxdUZFbFdmQTl4STNaQWlBeFZmUFJaTEVJWEZVQzZZYjNwdVlfLVJQRkhvU3B3Y2t6NjBEMTBkWkNvWDlLZDlkMU9RWGZaQ1JHRlBORGZmclVRLUd0TGZCcWdkWG5NMlF3eXBRcGlaWWhJR19jdjRVODE2R1YyR21vZTJTSk5TN2VnaEJvMFNfNHVwdjlNY25OTmtBbktDNXhYTWpJUE9lVVEtckpVSWFIVThyVWlUQWRkSmZacFd0eElKS3ROZTV5YTRlZjFvZUpkYlJIRHJFWkF5SHZ4TGpSYmlvQXJCSmZzVXNmdlRIZlp4VDlKaTJUZkJGQnh5WnpvMEdESFB0RDdpWHdXQlpWUkR2bThFU0FCMA?oc=5",
+   "venue": "臺北表演藝術中心",
    "tier": "主要",
-   "district": "信義區",
-   "event": "年末逛松菸 節慶選物優惠、體驗主題活動",
+   "district": "士林區",
+   "event": "腳不落地的孩子",
    "organizer": "",
    "event_type": "活動"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "12/21～12/27 演唱會：大巨蛋、高雄流行音樂中心、TICC 台北國際會議中心誰開唱，門票開賣時間一次看",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb1d4Y3Rvc3JCRW9oS3FCTEVzWjh3bjl2UjNVallpNnNEaXBHVXJyRE56RXFWTWVuWXlCZ09WY0pyZ0huQTNxRVJfTGJ3d0Zka2VTZjd2U2g1NklNRVE4d2dHZk0yNzdUNGhQcE9fZ2pvVEJlM0FWSXluWmdSY2tOLVZpeTN2Z1NHVFFvMEhVbTlxajc3LWp0WmoyMXRYTldRZi1ob1oyTzdib3owdWNFYkdSbUhyd1d2elVoczJBenBUWFRZUzkzMjRMNFdWQW1xcHUzdTBreHJ3VE1SNGZTUHlFN0Z0V2RVanRqSW1UY0g2QnJuekxTZl9HSU9oOFJDVzNGMA?oc=5",
+   "venue": "台北國際會議中心",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "12/21～12/27 演唱會",
+   "organizer": "",
+   "event_type": "會議、演出・演唱會"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "鼓鼓出道10週年北流開唱！羅志祥驚喜站台共舞 睽違11年重唱〈吼〉",
+   "source": "VOCO News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96dFVMTHFUZGFHQTl5dmtVVFB5am5QOVEyRVE3U0NZcDVJOFpvdkRwLXRlc1RlOGJ5ckNUd0JQZi1CekhnMkxiaGZXblFjeVpBVmZTR0NQNjdLYUU4bDhnelFVVllkSlhOSmQ4eWRidjF4SnhxMW8w?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "鼓鼓出道10週年北流開唱",
+   "organizer": "",
+   "event_type": "演出・演唱會"
   },
   {
    "date": "2026-12-26",
@@ -34,6 +58,18 @@
    "tier": "主要",
    "district": "信義區",
    "event": "採訪",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "年末逛松菸 節慶選物優惠、體驗主題活動 | 青年日報",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOFR2LWg1QTdGXzZwLVowa1ZkdEtqRUJSN19SeGMzZVZRNU13cGZGYURlVnhGWWVTbGJCMkZZQ2ZXNFBlaUI3QjJ5SEEwRmNFeGRUdlVlaUktVWRnQ1lnT2o0aUJaYTlhZ2NnT3M5cjdqZXpRbi1xbUxvaVlqeTQ2RlVXUVJuTHRrSUlkZA?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "年末逛松菸 節慶選物優惠、體驗主題活動 ",
    "organizer": "",
    "event_type": "活動"
   },
@@ -58,18 +94,6 @@
    "tier": "主要",
    "district": "信義區",
    "event": "2027 台北跨年懶人包",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "北美館、北流、北藝獲設計BEST100 台北白晝之夜獲活動佳作",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zQkFfWGFiaWZUb1M3YmF1Vm9yTFJFckx1bnk2STJLZXZOSFc5MjV3Ym93MEZzRFJUWUpMMGpOQzVoZy03SWljUnQyRFFyVm9aVGc?oc=5",
-   "venue": "台北流行音樂中心",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "北美館、北流、北藝獲設計BEST100 台北白晝之夜獲活",
    "organizer": "",
    "event_type": "活動"
   },
@@ -108,30 +132,6 @@
    "event": "新春最讚 趣遊動漫2027台北國際動漫節 1/28~2/",
    "organizer": "",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "臺北文化軟實力獲肯定 北美館、北流、北藝中心奪設計大獎",
-   "source": "墨新聞-MORE News",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9SME1RMDVkVzNVU0h3aFczckZQVGRZd2tqenBDeVhmdm9aTUVSSXdwcUVhcnVKNHdOVE50QXYzZWNpQQ?oc=5",
-   "venue": "臺北表演藝術中心",
-   "tier": "主要",
-   "district": "士林區",
-   "event": "臺北文化軟實力獲肯定 北美館、北流、北藝中心奪設計大獎",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "「懷德居」創校20週年特展 世界級名椅齊聚新北市藝文中心 | 大媒體",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jd25RUFdqRVVHNzV0MlFuZW0zamxvYWNpX2FDODRaM1R2VFNCN3hsU1JDMXljOFdLVlFrTUhudGM0Q3VZaVBUN1hoU2VzU05mS2VGVGhn?oc=5",
-   "venue": "新北市藝文中心",
-   "tier": "其他",
-   "district": "板橋區",
-   "event": "懷德居",
-   "organizer": "",
-   "event_type": "展覽・市集"
   }
  ],
  "luxury": [
@@ -323,27 +323,27 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 107
+   "count": 106
   },
   {
    "venue": "台北大巨蛋",
-   "count": 74
+   "count": 64
   },
   {
    "venue": "台北101",
-   "count": 35
+   "count": 34
   },
   {
    "venue": "台北流行音樂中心",
-   "count": 27
+   "count": 26
   },
   {
    "venue": "台北國際會議中心",
-   "count": 22
+   "count": 23
   },
   {
    "venue": "南港展覽館",
-   "count": 18
+   "count": 17
   }
  ],
  "similar": {
