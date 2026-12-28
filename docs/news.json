@@ -1,6 +1,133 @@
 {
- "updated": "2026-12-27 11:03",
+ "updated": "2026-12-28 11:37",
  "news": [
+  {
+   "ts": 1798389529000,
+   "time": "2026-12-28 00:38",
+   "title": "2027台北松菸兒童——台文活動｜講台語的囡仔 kóng tâi gí ê gín-á",
+   "source": "迷誠品",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ub0NhRkJudHBlekF0WDRPeGJvNjBQbEZGMnpoRk93SHpHeFdQMkt2aE9WeXFIQnNXRWQteTVzR0tHYzJESEU1QjRYcHg0SE5VUVRrNGxNX2N4Vl9kT1hv?oc=5",
+   "query": "(\"大安福華會館\" OR \"福華文教會館\" OR \"華南銀行國際會議中心\" OR \"松山文創園區\" OR \"松菸\" OR \"松山菸廠\")",
+   "group": "competitor",
+   "id": 1676,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "2027台北松菸兒童",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798370121000,
+   "time": "2026-12-27 19:15",
+   "title": "台北國際健康素食展 12/28最後一天 世貿一館四大展區與票價",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaRGN6blcwRWg4NGE2UW51S1pGdzh4em9jVU1Lb3FKVmFNdTI4ZU5pb2RnZkhoUzFfNkhEeWRhZG1oMXlBbE91WnJ3OVpoU1RvOXc?oc=5",
+   "query": "(\"台北世貿一館\" OR \"花博公園爭艷館\" OR \"圓山花博公園\" OR \"新北工商展覽中心\" OR \"台北流行音樂中心\" OR \"Legacy Taipei\")",
+   "group": "competitor",
+   "id": 1675,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "台北世貿一館",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "台北國際健康素食展 12/28最後一天 世貿一館四大展區",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北世貿一館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "展覽館",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "12/28"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798362000000,
+   "time": "2026-12-27 17:00",
+   "title": "5566小巨蛋開賣即傳完售！退票只限3天，怎麼等釋票？",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQTC1oRWx4Wk56MjhGZVRxZFZWSHpmdUx2ZTlLVXVKWlVSWXJhNUFzSWZZcWNHSWdmS3ZhNlpwTEZEbVN3STVEbC1qbXM0UGNVdzJYYWpzQ1U5U1BxVHlpNTRMRjltYXpDVHBTSzRGQVY3c1l6VEJjY2hKVDZUWXJRNGdVRmF2cE03SjA3SjZIbHpRUU1pd1ZfbEhLaXgyQ0NDSFBCcmpqUkVTWlVLZTlhWjdnTzBzbEVMQi1FRlQtSmx5SHA0SjVhcjlGbzZkdTdZNExvemcwejMwV1NtUHdJWHNKU29CYmVPWHhOQlE0eE1tYzlFMjJ4SmVJamlHV0FWUWZJZW5zTmdkV0VhZUpCLVA3Mk5kOTdMbHVvZnNtMVo0UGFoQWVBY1dCQXNHRUkweHdCRg?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "id": 1674,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "5566小巨蛋開賣即傳完售",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北小巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "松山區",
+   "venue_type": "體育／大型場館",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
   {
    "ts": 1798322400000,
    "time": "2026-12-27 06:00",
@@ -37,6 +164,52 @@
    "price": [],
    "capacity": [],
    "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798301971000,
+   "time": "2026-12-27 00:19",
+   "title": "米津玄師12/26、12/27大巨蛋開唱！15:00入場，實名制證件要帶正本！",
+   "source": "JUKSY 街星",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OOFZKNFNKNGpsekhha0VuZTJiYjlaN3RRWUFBVHljVTFMSEFIS2w5NHd2ZUREMEdBZkFTaVdUSk40czZ1R0g4ZmtYT00?oc=5",
+   "query": "台北 文創園區 場地",
+   "group": "venue",
+   "id": 1673,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "米津玄師12/26、12/27大巨蛋開唱",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北大巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "uses": [
+    "演出・演唱會"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "12/26",
+    "12/27"
+   ],
    "note": "",
    "new_venue": "",
    "dup_of": null,
@@ -1040,6 +1213,89 @@
    "rejected": false
   },
   {
+   "ts": 1798135502000,
+   "time": "2026-12-25 02:05",
+   "title": "台北101煙火房再添生力軍！富麗華精品酒店進駐敦南！ - 旅遊經",
+   "source": "PChome Online 新聞",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTkJKN0stRzlZTWJPWjJDU21FaVNWSXhRMW81aGRtbnEwSExXbHBNTTJlTzdFR1kyNmUxRllMWEZhWXp5TWc2amlQanNDbllPWjJRcF9OdGNHRUppLXI5eE1fUzVINHdPaU9uRkpSeWJRMkNZTkpYaktReC10SktFOGpQbzVRdlk5WFZ2N2p0TTk?oc=5",
+   "query": "精品 台北 展覽",
+   "group": "luxury",
+   "id": 1672,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "台北101煙火房再添生力軍",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北101"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "百貨／商場",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798134811000,
+   "time": "2026-12-25 01:53",
+   "title": "討論牆 | 《排球少年》10週年展登松菸！ 《膽大黨》海外首站在華山",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tLUhNSVY0T2dkZnhyQW9UcGNIVFFtdk9KT3Vra3RRVF9rWHNEc1BhTWVZb1pYckxwNEFWeFZ6S2dVU2l0SlYyVUtkaWZDbVhvR20xd2V1MVEwSVRiNmZNQmNxSEw?oc=5",
+   "query": "(\"大安福華會館\" OR \"福華文教會館\" OR \"華南銀行國際會議中心\" OR \"松山文創園區\" OR \"松菸\" OR \"松山菸廠\")",
+   "group": "competitor",
+   "id": 1671,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "排球少年",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1620,
+   "low_media": false,
+   "rejected": false
+  },
+  {
    "ts": 1798128778000,
    "time": "2026-12-25 00:12",
    "title": "《排球少年!!》動畫10週年展松菸登場！4大展區亮點、票價、周邊與特典全整理",
@@ -1548,6 +1804,48 @@
    "rejected": false
   },
   {
+   "ts": 1798084784000,
+   "time": "2026-12-24 11:59",
+   "title": "討論牆 | 松菸入園已達1149萬人次 排球少年、布丁狗等人氣IP接力登場",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKYTZqRmdsUUlFaURkdk5wVDhjVEl1UjA1WGdBVUVEdU1rT1lOTWJBSTBQMFhwUmNyRzljeEVFcDZwbTRNMjM3SWJZLWxCM1I4WXB4aTBsUDNaUEJycmFNSHpIQVM?oc=5",
+   "query": "(\"大安福華會館\" OR \"福華文教會館\" OR \"華南銀行國際會議中心\" OR \"松山文創園區\" OR \"松菸\" OR \"松山菸廠\")",
+   "group": "competitor",
+   "id": 1670,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "松山文創園區",
+   "competitor_tier": "主要",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "討論牆 ",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "松山文創園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "文創園區",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1604,
+   "low_media": false,
+   "rejected": false
+  },
+  {
    "ts": 1798078020000,
    "time": "2026-12-24 10:07",
    "title": "松菸入園已達1149萬人次 排球少年、布丁狗等人氣IP接力登場",
@@ -1671,7 +1969,7 @@
    "dates": [],
    "note": "租借・申請；場地名由規則判斷，請確認",
    "new_venue": "標題提到場地開放出租",
-   "dup_of": null,
+   "dup_of": 1668,
    "low_media": true,
    "rejected": false
   },
@@ -1891,6 +2189,49 @@
    "new_venue": "",
    "dup_of": null,
    "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1798014060000,
+   "time": "2026-12-23 16:21",
+   "title": "教父牛排插旗台北101！150坪奢華旗艦店 最親民套餐價格曝",
+   "source": "中時新聞網",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Ha0xadlJBQlVQcVJ2SnhPX2tHcUFvZXFueVFvMF80SEtiNGt0d29HY2lNRGJfYVhjRjJBdVNoVmdYTTR3MkVhY0RMSFc1a1JuUHN0MTBacXVQa1VqVXJMQTNaXzJXQy1Ea3Q0T2hB?oc=5",
+   "query": "台北 宴會廳",
+   "group": "venue",
+   "id": 1669,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "教父牛排插旗台北101",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北101"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "百貨／商場",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [
+    "150坪"
+   ],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": false,
    "rejected": false
   },
   {
@@ -3654,7 +3995,7 @@
    "dates": [],
    "note": "",
    "new_venue": "",
-   "dup_of": null,
+   "dup_of": 1666,
    "low_media": true,
    "rejected": false
   },
@@ -3744,6 +4085,50 @@
    "rejected": false
   },
   {
+   "ts": 1797814936000,
+   "time": "2026-12-21 09:02",
+   "title": "復興201大會議室台北捷運南京復興站會議室場地租借共享空間-mySpace我的空間｜mySpace我的空間 - 方格子",
+   "source": "vocus",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94NGZYT2puQkg0S2ZodGZ0Q0RwZlpYZTJhWVRjWlRtQjV6akFrV3h0RHpvQU5YZjdZcXp0b2hOSnB5RFUtWnhiTE4yT1BJZ0ZyZmEwU295Z3ZRSjBFalHSAWNBVV95cUxQRlFqMGRmMlZKSXVmVnJRMEQwd2s0ZHNXX3ltZDdMRUYxaUREUVFNUDRldnFORXZiWDFLaWtHa0hGWHNFV2tVLWpyN3paaTZBTkRrbngyVVFzbS1VMFVnNmhLWDA?oc=5",
+   "query": "台北 場地租借",
+   "group": "venue",
+   "id": 1668,
+   "sections": [
+    "venue",
+    "newvenue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "復興201大會議室台北捷運南京復興站會議室場地租借共享空",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "北捷運南京復興站會議室"
+   ],
+   "venue_how": [
+    "規則"
+   ],
+   "city": "台北市",
+   "district": "",
+   "venue_type": "共享空間／會議室",
+   "uses": [
+    "會議"
+   ],
+   "events": [
+    "租借・申請"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "租借・申請；場地名由規則判斷，請確認",
+   "new_venue": "標題提到場地開放出租",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
    "ts": 1797773580000,
    "time": "2026-12-20 21:33",
    "title": "田馥甄小巨蛋連唱6場吸近7萬人！Selina 5刷「抖內」金幣",
@@ -3782,6 +4167,47 @@
    "new_venue": "",
    "dup_of": null,
    "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797771374000,
+   "time": "2026-12-20 20:56",
+   "title": "新北美術館年度壓軸大展「無主之歌─在廢墟與體系之間」探討當代關係 | 青年日報",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ha1JLQWRHTVpDVlhiV21xalNMZzd2SjJQR0dOQzFrMndOUUV4cmhOemxvcnhPRmxyWEpRQ0c4WUxvUUk5cF84RTc5NHp3LWhKb3ZyMUZR?oc=5",
+   "query": "新北 展覽館",
+   "group": "venue",
+   "id": 1667,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "無主之歌─在廢墟與體系之間",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "新北市美術館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "新北市",
+   "district": "鶯歌區",
+   "venue_type": "藝文空間",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": 1528,
+   "low_media": false,
    "rejected": false
   },
   {
@@ -4728,6 +5154,47 @@
    "rejected": false
   },
   {
+   "ts": 1797580800000,
+   "time": "2026-12-18 16:00",
+   "title": "新北市美術館「無主之歌」集結20組國際藝術家創作 重新聽見被忽略的聲音",
+   "source": "500輯",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wZjcwOUpzczh2aDNTV1RzUjV3c25kdmM3U09ZOGs4VkV6VnpUb3Bhcjl6bGJyYnZINEtGVWt5ZWE4NHJhYXZEWXE4SHprRC1IR0IzUUgyUnlEa3NGNVlja9IBZkFVX3lxTE91UFVOTFRva3lfSGctUnphNE53ZjM1TVd2aVZ4cXIwU0NvcmpWQnZwQlpNU1ZfQVFKdjRwU1lCN1JQR2Z5dllVWlFmRVdKTklyQWNuRW1relRMZTcwM3RuV0lVZFVqdw?oc=5",
+   "query": "新北 展覽館",
+   "group": "venue",
+   "id": 1666,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "無主之歌",
+   "event_from": "引號",
+   "organizer": "",
+   "venues": [
+    "新北市美術館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "新北市",
+   "district": "鶯歌區",
+   "venue_type": "藝文空間",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
    "ts": 1797579030000,
    "time": "2026-12-18 15:30",
    "title": "從一場球賽到一日消費：臺北大巨蛋串起園區共生經濟 2027 棒球年接續帶動跨場域合作",
@@ -5111,7 +5578,7 @@
    "dates": [],
    "note": "租借・申請；場地名由規則判斷，請確認",
    "new_venue": "標題提到場地開放出租",
-   "dup_of": null,
+   "dup_of": 1664,
    "low_media": true,
    "rejected": false
   },
@@ -5369,6 +5836,47 @@
    "new_venue": "",
    "dup_of": null,
    "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797494400000,
+   "time": "2026-12-17 16:00",
+   "title": "首攻小巨蛋就連唱2天！日本歌姬miletu亞巡壓軸留給台北 今開放抽選…票價一次看",
+   "source": "鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ocFkwQUNyUHU3MExWUHYzZkxRVmh4TjBYbWRXdlhXMnJHcjZ3eVFmUFkxX0FJXzByb01vcFNsb1RYSE1yTWxqYVNwMG5QeUNwWWs4UHgtQjFLOVJNUU5JUDFXRjk?oc=5",
+   "query": "台北 尾牙 場地",
+   "group": "venue",
+   "id": 1665,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "首攻小巨蛋就連唱2天",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北小巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "松山區",
+   "venue_type": "體育／大型場館",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": false,
    "rejected": false
   },
   {
@@ -5986,6 +6494,51 @@
    "new_venue": "",
    "dup_of": 1451,
    "low_media": false,
+   "rejected": false
+  },
+  {
+   "ts": 1797408000000,
+   "time": "2026-12-16 16:00",
+   "title": "重慶152台北捷運大橋頭站教室出租會議室分組活動團隊工作坊派對團體活動運動中心健身房瑜伽親子活動美容按摩教學場地租借共享｜mySpace我的空間 - 方格子",
+   "source": "vocus.cc",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9LSjE4TzlwNGNmSF9YVHk2MWVnb0FFdG9lWTU2RlozMkZZQUU2YlFPTDhQbjBVT1hQVlc2bVp0ODRnWmFBaGlDZnZteV9Zb3l0VW5tNXpkemthYXFRUmfSAWNBVV95cUxOOW1udlAyUHh5b1dzRXpyRW4ySjdsVHZRV3ZyOTJMTjZYY3lDZzllLTltOFRUWG9IOFlMNmc5X3habkFsdWZiOGE5eHZqaGFmb1Y3RFFscUZ3ZnVxUGpNSVpWeFk?oc=5",
+   "query": "台北 新場地 租借",
+   "group": "newvenue",
+   "id": 1664,
+   "sections": [
+    "venue",
+    "newvenue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "重慶152台北捷運大橋頭站教室出租會議室分組活動團隊工作",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "團體活動運動中心"
+   ],
+   "venue_how": [
+    "規則"
+   ],
+   "city": "台北市",
+   "district": "",
+   "venue_type": "體育／大型場館",
+   "uses": [
+    "會議",
+    "講座課程"
+   ],
+   "events": [
+    "租借・申請"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "租借・申請；場地名由規則判斷，請確認",
+   "new_venue": "標題提到場地開放出租",
+   "dup_of": null,
+   "low_media": true,
    "rejected": false
   },
   {
@@ -8482,6 +9035,52 @@
    "rejected": false
   },
   {
+   "ts": 1797062400000,
+   "time": "2026-12-12 16:00",
+   "title": "野獸國15週年年度展×Hot Toys特展 三創展到1月12日",
+   "source": "報新聞 Mega News",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNSm9Oa3M5bmphSkVjenNWSG5mU1gxZWNQSnkxVHR1OGtXQVRkcUpvRG1EU25lWGU2Y2dfNDZaQkx6eFJBbS03dDg2QmJnakJqX0E3THlJcmxGSWc0NERIMEp5QzBrbVpXM1hmZGdhNllJMm4zZXJtQTlvRW1SZjMwLWRqRFFIYUNLSW03TjRvREhUZ1BqZm03SjRGWTlYNFRGRU9NN3ZyUDRkWWM4T2hHbUxOcENEUWUwX1llZHYwU0lOS0N6a1F5RGNtUmtIOUlMaUpPTjhNWUJsSjU3ZGlDMWF4eUFFUE9iT2Rkd2hZbTZVSTl4cUFTbTZNcTNSY1IzYTI0azVOMXQ0S1REUjZWQVk0QXlNOU9oR19URzE1ZkZZMXo0ZkNxWF94V2owb0JBOGJYOU9PYzlfUUtwNUE?oc=5",
+   "query": "(\"三創生活園區\" OR \"台北國際藝術村\" OR \"空總臺灣當代文化實驗場\" OR \"板橋435藝文特區\" OR \"新北市藝文中心\" OR \"南港展覽館\")",
+   "group": "competitor",
+   "id": 1663,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "三創生活園區",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "野獸國15週年年度展×Hot Toys特展 三創展到1月",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "三創生活園區"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "中正區",
+   "venue_type": "藝文空間",
+   "uses": [
+    "展覽・市集"
+   ],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [
+    "1月12日"
+   ],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": true,
+   "rejected": false
+  },
+  {
    "ts": 1797056280000,
    "time": "2026-12-12 14:18",
    "title": "台北大巨蛋迎來全區營運 人潮外溢 東區商圈空租率降至個位數",
@@ -8698,6 +9297,47 @@
    "note": "",
    "new_venue": "",
    "dup_of": 1341,
+   "low_media": true,
+   "rejected": false
+  },
+  {
+   "ts": 1797021151000,
+   "time": "2026-12-12 04:32",
+   "title": "台北大巨蛋5大主體到位 17大百貨燈飾亮點齊發",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FMjJ5LWJRWlFHVUt4cGtnZDhrS01mTnlUWHZQdFQ1THY2anBjLXl5MFZsd1FUNTktTDVqdERNcGpfN2syQUVXdzhJcHVnYU0yRUE?oc=5",
+   "query": "台北 新 活動場地 開幕",
+   "group": "newvenue",
+   "id": 1662,
+   "sections": [
+    "venue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "台北大巨蛋5大主體到位 17大百貨燈飾亮點齊發",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "台北大巨蛋"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "信義區",
+   "venue_type": "體育／大型場館",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
    "low_media": true,
    "rejected": false
   },
@@ -10298,6 +10938,50 @@
    "new_venue": "新開幕・啟用",
    "dup_of": 1324,
    "low_media": false,
+   "rejected": false
+  },
+  {
+   "ts": 1796976000000,
+   "time": "2026-12-11 16:00",
+   "title": "159中會議室台北捷運市政府站會議室場地租借共享空間-mySpace我的空間",
+   "source": "vocus.cc",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1mWXNJSk5aZWJnbkZCVkVZdlh1Qms1NHpxLXpuX0VMZkxPcjZpbVBoaDNUbXgzU0NmVE9SUVo2dHVQUHNmVkxjY0kyWTRGaTFnNmlwWXpRNnhaZ3RackHSAWNBVV95cUxOY1JFR0k4TloyVU5wb2NEQ1pRTTktMkRIQWVhdmtxcDFSRWd0Skt5VFFOb1FNYzNjbmJ2NjFGeTBLMTM3NmljRWtiSU52TzF3NERxVE52QXAzTHBVSkR1RThTTlk?oc=5",
+   "query": "新北 活動場地",
+   "group": "venue",
+   "id": 1661,
+   "sections": [
+    "venue",
+    "newvenue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "159中會議室台北捷運市政府站會議室場地租借共享空間-m",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "捷運市政府站會議室"
+   ],
+   "venue_how": [
+    "規則"
+   ],
+   "city": "台北市",
+   "district": "",
+   "venue_type": "共享空間／會議室",
+   "uses": [
+    "會議"
+   ],
+   "events": [
+    "租借・申請"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "租借・申請；場地名由規則判斷，請確認",
+   "new_venue": "標題提到場地開放出租",
+   "dup_of": null,
+   "low_media": true,
    "rejected": false
   },
   {
@@ -15227,7 +15911,7 @@
    "dates": [],
    "note": "",
    "new_venue": "",
-   "dup_of": 1188,
+   "dup_of": 1660,
    "low_media": false,
    "rejected": false
   },
@@ -15269,7 +15953,7 @@
    "dates": [],
    "note": "",
    "new_venue": "",
-   "dup_of": null,
+   "dup_of": 1660,
    "low_media": false,
    "rejected": false
   },
@@ -15311,7 +15995,7 @@
    "dates": [],
    "note": "",
    "new_venue": "",
-   "dup_of": 1188,
+   "dup_of": 1660,
    "low_media": false,
    "rejected": false
   },
@@ -15609,6 +16293,48 @@
    "city": "台北市",
    "district": "信義區",
    "venue_type": "體育／大型場館",
+   "uses": [],
+   "events": [
+    "活動舉辦"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "",
+   "new_venue": "",
+   "dup_of": null,
+   "low_media": false,
+   "rejected": false
+  },
+  {
+   "ts": 1796544000000,
+   "time": "2026-12-06 16:00",
+   "title": "誇張！南港展館4樓爽騎電動平衡車73歲老翁不甩保全勸阻驚動警方| 社會",
+   "source": "三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42aWJrQUNkSnhTbWxDLTluaHJiWUd2UDF2OVcyQVRPcG1CTERJZW9yNVhQQ0dwVFhGVHlKY2tRc2kzOFl2NlhSNA?oc=5",
+   "query": "台北 展覽館",
+   "group": "venue",
+   "id": 1660,
+   "sections": [
+    "venue",
+    "competitor"
+   ],
+   "competitor": "南港展覽館",
+   "competitor_tier": "其他",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "南港展館4樓爽騎電動平衡車73歲老翁不甩保全勸阻驚動警方",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "南港展覽館"
+   ],
+   "venue_how": [
+    "名單"
+   ],
+   "city": "台北市",
+   "district": "南港區",
+   "venue_type": "展覽館",
    "uses": [],
    "events": [
     "活動舉辦"
@@ -22324,6 +23050,50 @@
    "new_venue": "",
    "dup_of": null,
    "low_media": false,
+   "rejected": false
+  },
+  {
+   "ts": 1795852800000,
+   "time": "2026-11-28 16:00",
+   "title": "復興201小會議室台北捷運南京復興站會議室場地租借共享空間-mySpace我的空間\n｜mySpace我的空間 - 方格子",
+   "source": "vocus.cc",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwWll0VmZuNTJOWkRiN1ZKaGsxYzV4LXhSclZJM0F3SklQSFNDZl81blluVXFlb2xaUjI2c1VMYmVpLTVzVTdES1hXQzVSUDJ2M05UYzhIQ1FtSW9YdGfSAWNBVV95cUxQZ1Y5dVJXTUxwUjhoX0VHNWVYSktNUi01bTlDbjFvVXk3aHFzZEdTMnEwRFhtZmRnQUxIMGRfS1ZBcFdWV0xFMmdFbWY5LXVCMU9nZ1J5V3pfM3ltQl80eW90V1E?oc=5",
+   "query": "台北 場地租借",
+   "group": "venue",
+   "id": 1659,
+   "sections": [
+    "venue",
+    "newvenue"
+   ],
+   "competitor": "",
+   "competitor_tier": "",
+   "brands": [],
+   "lux_types": [],
+   "event_name": "復興201小會議室台北捷運南京復興站會議室場地租借共享空",
+   "event_from": "標題前段",
+   "organizer": "",
+   "venues": [
+    "北捷運南京復興站會議室"
+   ],
+   "venue_how": [
+    "規則"
+   ],
+   "city": "台北市",
+   "district": "",
+   "venue_type": "共享空間／會議室",
+   "uses": [
+    "會議"
+   ],
+   "events": [
+    "租借・申請"
+   ],
+   "price": [],
+   "capacity": [],
+   "dates": [],
+   "note": "租借・申請；場地名由規則判斷，請確認",
+   "new_venue": "標題提到場地開放出租",
+   "dup_of": null,
+   "low_media": true,
    "rejected": false
   },
   {
@@ -70734,13 +71504,13 @@
   }
  ],
  "last_run": {
-  "time": "2026-12-27 11:03",
+  "time": "2026-12-28 11:37",
   "mode": "daily",
   "queries": 59,
   "failed_queries": 0,
-  "fetched": 1517,
-  "added": 13,
-  "excluded": 1171,
+  "fetched": 1501,
+  "added": 18,
+  "excluded": 1160,
   "too_old": 0,
   "removed_by_rules": 0,
   "promoted_from_excluded": 0

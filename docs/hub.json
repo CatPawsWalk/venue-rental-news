@@ -1,18 +1,42 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-27T11:03:21+08:00",
- "updated": "2026-12-27 11:03",
+ "generated_at": "2026-12-28T11:37:16+08:00",
+ "updated": "2026-12-28 11:37",
  "window_days": 30,
  "counts": {
-  "news": 416,
+  "news": 407,
   "venues": 50,
-  "competitor": 256,
-  "luxury": 18,
-  "moves": 38,
+  "competitor": 244,
+  "luxury": 16,
+  "moves": 40,
   "new_venues": 2,
   "new_venues_7d": 0
  },
  "competitor": [
+  {
+   "date": "2026-12-28",
+   "title": "2027台北松菸兒童——台文活動｜講台語的囡仔 kóng tâi gí ê gín-á",
+   "source": "迷誠品",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ub0NhRkJudHBlekF0WDRPeGJvNjBQbEZGMnpoRk93SHpHeFdQMkt2aE9WeXFIQnNXRWQteTVzR0tHYzJESEU1QjRYcHg0SE5VUVRrNGxNX2N4Vl9kT1hv?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "2027台北松菸兒童",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "台北國際健康素食展 12/28最後一天 世貿一館四大展區與票價",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaRGN6blcwRWg4NGE2UW51S1pGdzh4em9jVU1Lb3FKVmFNdTI4ZU5pb2RnZkhoUzFfNkhEeWRhZG1oMXlBbE91WnJ3OVpoU1RvOXc?oc=5",
+   "venue": "台北世貿一館",
+   "tier": "其他",
+   "district": "信義區",
+   "event": "台北國際健康素食展 12/28最後一天 世貿一館四大展區",
+   "organizer": "",
+   "event_type": "活動"
+  },
   {
    "date": "2026-12-27",
    "title": "天馬戲《腳不落地的孩子》北藝中心登場 小宇不必二選一 母子在梨園解開心結",
@@ -62,18 +86,6 @@
    "event_type": "活動"
   },
   {
-   "date": "2026-12-26",
-   "title": "年末逛松菸 節慶選物優惠、體驗主題活動 | 青年日報",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOFR2LWg1QTdGXzZwLVowa1ZkdEtqRUJSN19SeGMzZVZRNU13cGZGYURlVnhGWWVTbGJCMkZZQ2ZXNFBlaUI3QjJ5SEEwRmNFeGRUdlVlaUktVWRnQ1lnT2o0aUJaYTlhZ2NnT3M5cjdqZXpRbi1xbUxvaVlqeTQ2RlVXUVJuTHRrSUlkZA?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "年末逛松菸 節慶選物優惠、體驗主題活動 ",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
    "date": "2026-12-24",
    "title": "北流週末免費看大戲 逾20名京崑新秀戶外拚藝 | 中央廣播電臺",
    "source": "LINE TODAY",
@@ -118,18 +130,6 @@
    "tier": "主要",
    "district": "信義區",
    "event": "陳怡婷TICC連唱2天兩場完售",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "新春最讚 趣遊動漫2027台北國際動漫節 1/28~2/1世貿一館 熱情登場",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oNDdyc0ZLM2tjYVpCRDgzc25UU1RZM0hOZVRkOUFvSXo2STZUQzg3SnF6YmdZeE5OYkxZVzdvNW5LWEJPakFIbmwxUUw3VF9kR1E?oc=5",
-   "venue": "台北世貿一館",
-   "tier": "其他",
-   "district": "信義區",
-   "event": "新春最讚 趣遊動漫2027台北國際動漫節 1/28~2/",
    "organizer": "",
    "event_type": "活動"
   }
@@ -323,7 +323,7 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 106
+   "count": 102
   },
   {
    "venue": "台北大巨蛋",
@@ -331,7 +331,7 @@
   },
   {
    "venue": "台北101",
-   "count": 34
+   "count": 36
   },
   {
    "venue": "台北流行音樂中心",
@@ -339,11 +339,11 @@
   },
   {
    "venue": "台北國際會議中心",
-   "count": 23
+   "count": 22
   },
   {
    "venue": "南港展覽館",
-   "count": 17
+   "count": 14
   }
  ],
  "similar": {
