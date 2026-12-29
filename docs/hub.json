@@ -1,29 +1,89 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-28T11:37:16+08:00",
- "updated": "2026-12-28 11:37",
+ "generated_at": "2026-12-29T13:05:51+08:00",
+ "updated": "2026-12-29 13:05",
  "window_days": 30,
  "counts": {
-  "news": 407,
-  "venues": 50,
-  "competitor": 244,
-  "luxury": 16,
-  "moves": 40,
+  "news": 422,
+  "venues": 53,
+  "competitor": 250,
+  "luxury": 15,
+  "moves": 42,
   "new_venues": 2,
   "new_venues_7d": 0
  },
  "competitor": [
   {
-   "date": "2026-12-28",
-   "title": "2027台北松菸兒童——台文活動｜講台語的囡仔 kóng tâi gí ê gín-á",
-   "source": "迷誠品",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Ub0NhRkJudHBlekF0WDRPeGJvNjBQbEZGMnpoRk93SHpHeFdQMkt2aE9WeXFIQnNXRWQteTVzR0tHYzJESEU1QjRYcHg0SE5VUVRrNGxNX2N4Vl9kT1hv?oc=5",
+   "date": "2026-12-29",
+   "title": "Mrs. GREEN APPLE 台北快閃店2027松菸登場！12/30開放預約、雙電影上映與藤澤涼架來台總整理",
+   "source": "MeMeOn 迷迷音",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MMDJGWG52UmNXQVJSMUJyMXl6eVRsUkRqRmk0cGVrUngzb1VzTEJHNUdkX2dCdkZaeHNoTGRDd3YtWWw0REpBcGJVQ2pTZ0Z1Q2FvRkZnWnJiUXNEaXR0aTZzSTZGdw?oc=5",
    "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "2027台北松菸兒童",
+   "event": "Mrs. GREEN APPLE 台北快閃店2027松菸",
    "organizer": "",
    "event_type": "活動"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "中央研究院內 四大免費博物館推薦 近捷運南港展覽館站",
+   "source": "vocus",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sSE9rc3RjZDgtWVN5RVlCVWtWSEhLRkxEX3ZJNmhwWW9sNzJvS0hFMGV2V2ZqYldKLUlFRldrVmhna21VdExlRjhZVjZRVWU4QXhyWHZwenBCUVdlS3FpU0tUM0RHazNiRHJfdmdLTENhNjFpOEFWb9IBeEFVX3lxTE9sSE9rc3RjZDgtWVN5RVlCVWtWSEhLRkxEX3ZJNmhwWW9sNzJvS0hFMGV2V2ZqYldKLUlFRldrVmhna21VdExlRjhZVjZRVWU4QXhyWHZwenBCUVdlS3FpU0tUM0RHazNiRHJfdmdLTENhNjFpOEFWbw?oc=5",
+   "venue": "南港展覽館",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "中央研究院內 四大免費博物館推薦 近捷運南港展覽館站",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "松菸VR體驗《生命的紀元》1/1登場！穿越35億年看恐龍，古夫金字塔、印象派一次玩！",
+   "source": "JUKSY 街星",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qRzdqS2RqdWROb3d0S0RDMVl3MVRjNXFBLUtRejdROVNnZEZHcmVnSWtPd1BvVjBKS2hxa1g3eUVPVGlOa3hQaGs2NUs?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "生命的紀元",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "NEWS｜甜約翰十週年專場連兩晚 Legacy Taipei 滿座！從《Dear》走過十年再寫下一頁",
+   "source": "vocus",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNW8ya2tCWEJYcmJGdU1mdkpQaE1mbEJXaDhLejZtSjdqdlB4RlBCMUZZTHdPd0JfWEFhUFhZbTdHN1FRY1U2SEcxeGN5bktjSks0TjdBVXhCbS1TMkHSAWNBVV95cUxPWFRHY2h5ZXBtVE5rTlZlS1MwSGdJS1dNZWJHZjZGOWkySzJyYUpReFM0NGdMUHJhaXBCX0RWZ0dDOTlkcmZDYnNOdU44aHMzWExNak5WdHpUY1dfSnV2eEllaUk?oc=5",
+   "venue": "Legacy Taipei",
+   "tier": "其他",
+   "district": "中正區",
+   "event": "Dear",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "朴珍榮台北 TICC 開唱！GOT7 經典組曲掀回憶殺，中文告白粉絲：「我真的很想你們！」",
+   "source": "JUKSY 街星",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Teld4dWpObjNDUUtlSWhhcFFpaGJfeXV4SUZYS2pEMHpPVDltYUVVM3BQWkhsQ21wS1NXZ01kWlZHajd5QVBiYlZPNG0?oc=5",
+   "venue": "台北國際會議中心",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "我真的很想你們！",
+   "organizer": "",
+   "event_type": "演出・演唱會"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "不只是一座演唱會場館：梁序倫如何讓北流成為台灣音樂走向世界的平台",
+   "source": "VERSE雜誌",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jZ1dlU0F4NWRsNzh3UmVNSTFlMDNTNl9UYjNFcXk2a0k3QzBFR0dOQ1AycnU3eTBGd1BfRXVfcnlyOUcxVnkyZ1NCbVJubVk0cEtfaEtBLUJGSUxTU2tGanM4VXFrWDUzWVZ4QkRhWTE3TlJzWXNPZFIzMkpiZw?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "不只是一座演唱會場館",
+   "organizer": "",
+   "event_type": "演出・演唱會"
   },
   {
    "date": "2026-12-27",
@@ -72,66 +132,6 @@
    "event": "鼓鼓出道10週年北流開唱",
    "organizer": "",
    "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "【採訪】2026 TPAF 台灣耳機文化節台北場直擊｜年末發燒盛會，松菸連展三天！",
-   "source": "Mobile01",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wRE41ZGVqbk0wUmtSN3U3WXNNM3YxMVNMblU0MkluYmNmbFE4eGMxb1l3QjZTWmFrQ0VmeWtHWnB3V2k3cFhCQlF3eDB6aDI4UF9CQTgzdktQOUUxX2dsLWphdldHc2M?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "採訪",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "北流週末免費看大戲 逾20名京崑新秀戶外拚藝 | 中央廣播電臺",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85Nko1M1NUb1hEQ0hydU1SdDBNalVuUWx3aWU5NHM3Tjloa1k2eURXN2NvUFNJS3hxOTB1azRERVV1cGRuQlpHcFZXLUN0dHFodUE0aklR?oc=5",
-   "venue": "台北流行音樂中心",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "北流週末免費看大戲 逾20名京崑新秀戶外拚藝 ",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "2027 台北跨年懶人包：大巨蛋旁哪裡看 101 煙火？臺北洲際 8 種跨年玩法一次看",
-   "source": "Tatler Asia",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZjRPQlhvWGl2WVRLdGZ1TGs4OHg0WWFDOHE1aTZ3R0tSeEpLZXB2Q2tyNFIwZU9KYUVPMV8xSXdzTGFNUkVNS1FhVU9LckwwMWJrM3RKXzR4RUdhQkt0SGdnVHdpZDc5eVZQSFVURGZtdnlMaFItaEJ5Xzk1R2F3eGFKazVTREpZbFZ2Rk43eF9WM1c1dnVLQW9NaGtOZk5Xd3J2VVRmZDc1YUtxdjhseA?oc=5",
-   "venue": "臺北洲際酒店",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "2027 台北跨年懶人包",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-23",
-   "title": "台北國際電玩展2027陣容公開！任天堂與CAPCOM齊聚南港展覽館，早鳥票搶購一空",
-   "source": "mashdigi.com",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ra1ROUnhQMjV4THJnbXFfM19FcUJMOEtYSEk0SDJVMW13VGx4MzAwTHJxYTM4R2ltUGJtVzkxY2FhcFJINGxmbDNlMWtCUmlDZFFudkVSUTRsTWxVYjBYMURob0xRME1GOF9F?oc=5",
-   "venue": "南港展覽館",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "台北國際電玩展2027陣容公開",
-   "organizer": "",
-   "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "陳怡婷TICC連唱2天兩場完售！蕭煌奇冒雨驚喜現身獻唱！",
-   "source": "JUKSY 街星",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lUWVrZ2FJeU9BSjlxcmFzVUJWVm53VnAzSkI2R1NYeHh2ZEJfRFhVNmpXV3JxVGFDX1l2dTl3YURZc3g0dkFTTTJTX3c?oc=5",
-   "venue": "台北國際會議中心",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "陳怡婷TICC連唱2天兩場完售",
-   "organizer": "",
-   "event_type": "活動"
   }
  ],
  "luxury": [
@@ -323,11 +323,11 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 102
+   "count": 107
   },
   {
    "venue": "台北大巨蛋",
-   "count": 64
+   "count": 65
   },
   {
    "venue": "台北101",
@@ -335,15 +335,15 @@
   },
   {
    "venue": "台北流行音樂中心",
-   "count": 26
+   "count": 27
   },
   {
    "venue": "台北國際會議中心",
-   "count": 22
+   "count": 23
   },
   {
    "venue": "南港展覽館",
-   "count": 14
+   "count": 15
   }
  ],
  "similar": {
