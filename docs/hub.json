@@ -1,29 +1,77 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-29T13:05:51+08:00",
- "updated": "2026-12-29 13:05",
+ "generated_at": "2026-12-30T11:55:10+08:00",
+ "updated": "2026-12-30 11:55",
  "window_days": 30,
  "counts": {
-  "news": 422,
-  "venues": 53,
-  "competitor": 250,
+  "news": 442,
+  "venues": 56,
+  "competitor": 260,
   "luxury": 15,
-  "moves": 42,
+  "moves": 43,
   "new_venues": 2,
   "new_venues_7d": 0
  },
  "competitor": [
   {
-   "date": "2026-12-29",
-   "title": "Mrs. GREEN APPLE 台北快閃店2027松菸登場！12/30開放預約、雙電影上映與藤澤涼架來台總整理",
-   "source": "MeMeOn 迷迷音",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MMDJGWG52UmNXQVJSMUJyMXl6eVRsUkRqRmk0cGVrUngzb1VzTEJHNUdkX2dCdkZaeHNoTGRDd3YtWWw0REpBcGJVQ2pTZ0Z1Q2FvRkZnWnJiUXNEaXR0aTZzSTZGdw?oc=5",
+   "date": "2026-12-30",
+   "title": "金點設計展在松菸台灣設計館開逛！客廳餐桌場景看得獎設計！",
+   "source": "JUKSY 街星",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uY09HUnRvNjhGMGhiUmJLSEZnWUNxcEwtV3pBeVlWX2xPb1hUZXFhNjdHZzdmTnk0bUFpMHlzZmxMdnY1VlI4eDN2S2E?oc=5",
    "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "Mrs. GREEN APPLE 台北快閃店2027松菸",
+   "event": "金點設計展在松菸台灣設計館開逛",
+   "organizer": "",
+   "event_type": "展覽・市集"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "松菸免費看「十二生肖展」到2027年1/31！青花瓷生肖、《開泰圖》三羊、萌獸公仔一次看！",
+   "source": "JUKSY 街星",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Lay1kaVVmZnczbkltYmNORy04WnhkNVRMa0RvaThnOVJBVnJnRFJIeUJ2NE5pZXFvZ0dmYzhRbU00RXZlY1dGUGVJV0I?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "十二生肖展",
    "organizer": "",
    "event_type": "活動"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "討論牆 | 蕭煌奇公開求婚？攜手戴愛玲TICC開唱 互動逗笑現場歌迷",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qMW51ZnBSbVhra3hPN19TM21Ha1pYazQwQ2Z6X0p6MHA4V1I4TmYyWDJocW5iRGU1S2VvVVhGeU1BTlZDTTB4YTBKMUg0UmlDLTRtMW56Sjh5M05hN2xYYTVlRXM?oc=5",
+   "venue": "台北國際會議中心",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "討論牆 ",
+   "organizer": "",
+   "event_type": "演出・演唱會"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "台北信義區大巨蛋旁！臺北洲際酒店首度推除夕團圓宴 雙財神迎賓、爵士樂助興",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNNWh4WjVQS2EtdVFDNS1fZ2RULUVoUkl1Vl9mVGdmdy1KakdoLWhkNDY0WWpibk9hSUxIRy0wLTgzTmEzN2piQWFHOFc4V3JRRVFBVmNMek1PMmxjalBNdEpfOExBVTUtdDJWdFVYS3l6RENlWFkxajR5X0pMYnlwbTN3X2NsVkpYdXB2anJTNlZyU1VRWTJMMGdxZDZETVY3N3NCZ19scEkxM282V1JhcnFveVNSejgtWG41VzlwbU54d3pHZk1oSlUwT1VDTWtPc3JuNktjdTJqeGJSZl9zY1NyMFJUWmJ4SGlKd0ZvUnpSYXFsZ2FmVzNFOHRCNEI3WnJtbGY0Q05pMlJaQjFmMUxtSlY3RkgxQV9EUjJFcFQ2dEc1a0h4QWVDWVE0Q2F0N0t4UXY5N0ZGSjBjTmxyc1VDazFrRmotWGhlbDNxaW1DYWstMGJzTjEwbll3NTYzQVlpZHdGWUNCeFVuRkVaOGkwbThUODVHUFU0WVVuN2dhaWgtTnBpUTBrZ2c3WDZaYkVCcTRnN1Q1dw?oc=5",
+   "venue": "臺北洲際酒店",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "台北信義區大巨蛋旁",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-29",
+   "title": "朴珍榮出道首場個人巡演登台嗨翻TICC！加碼GOT7經典組曲掀回憶殺- 股市爆料同學會",
+   "source": "CMoney",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uYlM4N2xXc0pxQXlBeWRpTkU4cmJjeHREZTFBaDFnRHJGWkwtOHJwNmlZS1BXRWJvX1BsQkRMSE1aNnlPSUtUMnVQX3RkenppR0ZIeG50QUk?oc=5",
+   "venue": "台北國際會議中心",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "朴珍榮出道首場個人巡演登台嗨翻TICC",
+   "organizer": "",
+   "event_type": "演出・演唱會"
   },
   {
    "date": "2026-12-29",
@@ -38,18 +86,6 @@
    "event_type": "展覽・市集"
   },
   {
-   "date": "2026-12-29",
-   "title": "松菸VR體驗《生命的紀元》1/1登場！穿越35億年看恐龍，古夫金字塔、印象派一次玩！",
-   "source": "JUKSY 街星",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1qRzdqS2RqdWROb3d0S0RDMVl3MVRjNXFBLUtRejdROVNnZEZHcmVnSWtPd1BvVjBKS2hxa1g3eUVPVGlOa3hQaGs2NUs?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "生命的紀元",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
    "date": "2026-12-28",
    "title": "NEWS｜甜約翰十週年專場連兩晚 Legacy Taipei 滿座！從《Dear》走過十年再寫下一頁",
    "source": "vocus",
@@ -60,18 +96,6 @@
    "event": "Dear",
    "organizer": "",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "朴珍榮台北 TICC 開唱！GOT7 經典組曲掀回憶殺，中文告白粉絲：「我真的很想你們！」",
-   "source": "JUKSY 街星",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Teld4dWpObjNDUUtlSWhhcFFpaGJfeXV4SUZYS2pEMHpPVDltYUVVM3BQWkhsQ21wS1NXZ01kWlZHajd5QVBiYlZPNG0?oc=5",
-   "venue": "台北國際會議中心",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "我真的很想你們！",
-   "organizer": "",
-   "event_type": "演出・演唱會"
   },
   {
    "date": "2026-12-28",
@@ -108,30 +132,6 @@
    "event": "腳不落地的孩子",
    "organizer": "",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "12/21～12/27 演唱會：大巨蛋、高雄流行音樂中心、TICC 台北國際會議中心誰開唱，門票開賣時間一次看",
-   "source": "LIFE 生活網",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOb1d4Y3Rvc3JCRW9oS3FCTEVzWjh3bjl2UjNVallpNnNEaXBHVXJyRE56RXFWTWVuWXlCZ09WY0pyZ0huQTNxRVJfTGJ3d0Zka2VTZjd2U2g1NklNRVE4d2dHZk0yNzdUNGhQcE9fZ2pvVEJlM0FWSXluWmdSY2tOLVZpeTN2Z1NHVFFvMEhVbTlxajc3LWp0WmoyMXRYTldRZi1ob1oyTzdib3owdWNFYkdSbUhyd1d2elVoczJBenBUWFRZUzkzMjRMNFdWQW1xcHUzdTBreHJ3VE1SNGZTUHlFN0Z0V2RVanRqSW1UY0g2QnJuekxTZl9HSU9oOFJDVzNGMA?oc=5",
-   "venue": "台北國際會議中心",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "12/21～12/27 演唱會",
-   "organizer": "",
-   "event_type": "會議、演出・演唱會"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "鼓鼓出道10週年北流開唱！羅志祥驚喜站台共舞 睽違11年重唱〈吼〉",
-   "source": "VOCO News",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96dFVMTHFUZGFHQTl5dmtVVFB5am5QOVEyRVE3U0NZcDVJOFpvdkRwLXRlc1RlOGJ5ckNUd0JQZi1CekhnMkxiaGZXblFjeVpBVmZTR0NQNjdLYUU4bDhnelFVVllkSlhOSmQ4eWRidjF4SnhxMW8w?oc=5",
-   "venue": "台北流行音樂中心",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "鼓鼓出道10週年北流開唱",
-   "organizer": "",
-   "event_type": "演出・演唱會"
   }
  ],
  "luxury": [
@@ -323,15 +323,15 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 107
+   "count": 115
   },
   {
    "venue": "台北大巨蛋",
-   "count": 65
+   "count": 66
   },
   {
    "venue": "台北101",
-   "count": 36
+   "count": 37
   },
   {
    "venue": "台北流行音樂中心",
@@ -339,7 +339,7 @@
   },
   {
    "venue": "台北國際會議中心",
-   "count": 23
+   "count": 24
   },
   {
    "venue": "南港展覽館",
