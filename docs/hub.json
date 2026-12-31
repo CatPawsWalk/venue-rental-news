@@ -1,53 +1,65 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-30T11:55:10+08:00",
- "updated": "2026-12-30 11:55",
+ "generated_at": "2026-12-31T12:02:42+08:00",
+ "updated": "2026-12-31 12:02",
  "window_days": 30,
  "counts": {
-  "news": 442,
-  "venues": 56,
-  "competitor": 260,
-  "luxury": 15,
+  "news": 449,
+  "venues": 55,
+  "competitor": 264,
+  "luxury": 14,
   "moves": 43,
   "new_venues": 2,
   "new_venues_7d": 0
  },
  "competitor": [
   {
-   "date": "2026-12-30",
-   "title": "金點設計展在松菸台灣設計館開逛！客廳餐桌場景看得獎設計！",
-   "source": "JUKSY 街星",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uY09HUnRvNjhGMGhiUmJLSEZnWUNxcEwtV3pBeVlWX2xPb1hUZXFhNjdHZzdmTnk0bUFpMHlzZmxMdnY1VlI4eDN2S2E?oc=5",
-   "venue": "松山文創園區",
+   "date": "2026-12-31",
+   "title": "1/4～1/10 演唱會：高雄巨蛋、TICC 台北國際會議中心、Zepp New Taipei誰開唱，門票開賣時間一次看",
+   "source": "LIFE 生活網",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVzF4SHNvMVQ2TzVIOVptUUxXbUxUZkx2VHRSLVVLbU1rV3VVSjY3NUJMX1VneUxCWUNDWkhmeHFjOWdyNkt1dFFEb2I5ZWtwQUdQdC1SX0ZOUXRENVNiQmwwOFBBOUJSeDRiMUNvRGt0Wm5HUF9MTVZZY1BILUNCeTBZOXJwdElTLTNDREtubURrc0hUbmtkcms4OXhUSW5qc3FHUXc2SkR0Y2s1LU1BczdUUXFxeVlicmFyZGxfNFoxYkJCOG9jVDI3RWNVY05YYmJNdXhnOFoyeTdsdjlJRnlYVHlRU1NZbi1hd25JWUZnbVp1RGRJYnltY19YeVNHVF82eVpBRmJJaVlCYlJv?oc=5",
+   "venue": "台北國際會議中心",
    "tier": "主要",
    "district": "信義區",
-   "event": "金點設計展在松菸台灣設計館開逛",
+   "event": "1/4～1/10 演唱會",
    "organizer": "",
-   "event_type": "展覽・市集"
+   "event_type": "會議、演出・演唱會"
   },
   {
-   "date": "2026-12-30",
-   "title": "松菸免費看「十二生肖展」到2027年1/31！青花瓷生肖、《開泰圖》三羊、萌獸公仔一次看！",
-   "source": "JUKSY 街星",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Lay1kaVVmZnczbkltYmNORy04WnhkNVRMa0RvaThnOVJBVnJnRFJIeUJ2NE5pZXFvZ0dmYzhRbU00RXZlY1dGUGVJV0I?oc=5",
+   "date": "2026-12-31",
+   "title": "布甸狗30周年 台北松菸快閃店｜免費入場、展期交通及東京聯乘攻略",
+   "source": "KONGGOK",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHNvNXZnLVpPNUpYM1AwUmEyY1NFUWxHNlR5R1ZMTEplVm9KVjkwYVZYMjE0ZnVQZXFYNll1TFB6aE1sbnNJV1VCbnlEQ1JGWEVVNXFlX2JDM2JIb1JQUXpfel8tLUxuZ083UlN4dEVTU2U3clJpYjdWcVNfY2FNbnRidUZQdw?oc=5",
    "venue": "松山文創園區",
    "tier": "主要",
    "district": "信義區",
-   "event": "十二生肖展",
+   "event": "布甸狗30周年 台北松菸快閃店",
    "organizer": "",
    "event_type": "活動"
   },
   {
-   "date": "2026-12-29",
-   "title": "討論牆 | 蕭煌奇公開求婚？攜手戴愛玲TICC開唱 互動逗笑現場歌迷",
-   "source": "LINE TODAY",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qMW51ZnBSbVhra3hPN19TM21Ha1pYazQwQ2Z6X0p6MHA4V1I4TmYyWDJocW5iRGU1S2VvVVhGeU1BTlZDTTB4YTBKMUg0UmlDLTRtMW56Sjh5M05hN2xYYTVlRXM?oc=5",
+   "date": "2026-12-31",
+   "title": "松菸巧有義思免費逛到3/26！男澡堂變身義大利選品館，摩卡壺、咖啡一次看！",
+   "source": "JUKSY 街星",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CNDE0Y2tEbHBHSlhKZ1BSaG1jOGhBNl9PakJ5RnVPWnpqVmtiZVhRX3NVMWpkOWQxamstTEktcjhpLUVXWUl3RFo5d0M?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "松菸巧有義思免費逛到3/26",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "【車勢星聞】影音／陳昇跨年唱32年喊「TICC沒拆就繼續唱」，斷捨離連金曲獎座都沒留",
+   "source": "CARTURE 車勢文化",
+   "link": "https://news.google.com/rss/articles/CBMilARBVV95cUxNbzh0VWVxVlR3eGc5aTNrWFBIazlka1BLTExINWFhVFgwTEI4ODFTM1QzMldpRGNpVm9OZHlsSGRkRWRGbG45bEtBOHJYRi1ZWE9lclNaeGxfaXFSMXNaOWRaSF95WkhCX1F6SnZoUUxwTzNBTGdJZVFzUlVtX256ZzJKdkJwOWtpUTJJclVBdm1QZk40c0xHcTliWXE2dDlmZFRpZXV1ODdkTkxFcVNjaC11YmgtR0FKVWtvVTl5QTc4cjBsMHl1Y0lzSGhZNW5RV0RzNkNuMjJSS0lRVVcya29XbUNzVWZlTC1RTFctaUVQNzdGOEV0cjhNeWZUaG42dndTVGxBY3FFY1BDSFFYb0JfRGljeGdVbHQwamlFdkpKUTVnMDNvSTVrNzZ0bmQ5VUFuRUtIMnBlY1o1UktWdFFzY2FDeGJLS2ZPZEdLVERZdEVqdGRwMzk2dFprUFEtVjk1WjUxUDRTUTBrVWNpel9FLUdOUUhUc3R6R1BZZU5GSGY2MmNhYU9id05TbE5URFdfTXBiVFF2Nkh2RlQ2bFo3S1lnZDk2TzUzOGE3akhlRjRhU0Y0RXpmS05zay1JYTVOY3BsWHlBU0NFeWdKajlzdzRVRk9rSXZsU185SUVWbjB3bGphaktNNjhPanVFNkY0QnNfbHg4ck1ETTctbVhQZ2NoV3c5MmRFWW5pS3NwemdR?oc=5",
    "venue": "台北國際會議中心",
    "tier": "主要",
    "district": "信義區",
-   "event": "討論牆 ",
+   "event": "車勢星聞",
    "organizer": "",
-   "event_type": "演出・演唱會"
+   "event_type": "活動"
   },
   {
    "date": "2026-12-29",
@@ -60,18 +72,6 @@
    "event": "台北信義區大巨蛋旁",
    "organizer": "",
    "event_type": "活動"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "朴珍榮出道首場個人巡演登台嗨翻TICC！加碼GOT7經典組曲掀回憶殺- 股市爆料同學會",
-   "source": "CMoney",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9uYlM4N2xXc0pxQXlBeWRpTkU4cmJjeHREZTFBaDFnRHJGWkwtOHJwNmlZS1BXRWJvX1BsQkRMSE1aNnlPSUtUMnVQX3RkenppR0ZIeG50QUk?oc=5",
-   "venue": "台北國際會議中心",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "朴珍榮出道首場個人巡演登台嗨翻TICC",
-   "organizer": "",
-   "event_type": "演出・演唱會"
   },
   {
    "date": "2026-12-29",
@@ -323,15 +323,15 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 115
+   "count": 124
   },
   {
    "venue": "台北大巨蛋",
-   "count": 66
+   "count": 70
   },
   {
    "venue": "台北101",
-   "count": 37
+   "count": 35
   },
   {
    "venue": "台北流行音樂中心",
@@ -339,7 +339,7 @@
   },
   {
    "venue": "台北國際會議中心",
-   "count": 24
+   "count": 25
   },
   {
    "venue": "南港展覽館",
