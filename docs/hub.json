@@ -1,18 +1,102 @@
 {
  "schema": "venue-news-hub/1",
- "generated_at": "2026-12-31T12:02:42+08:00",
- "updated": "2026-12-31 12:02",
+ "generated_at": "2027-01-02T11:52:55+08:00",
+ "updated": "2027-01-02 11:52",
  "window_days": 30,
  "counts": {
-  "news": 449,
-  "venues": 55,
-  "competitor": 264,
+  "news": 456,
+  "venues": 53,
+  "competitor": 262,
   "luxury": 14,
-  "moves": 43,
+  "moves": 42,
   "new_venues": 2,
-  "new_venues_7d": 0
+  "new_venues_7d": 1
  },
  "competitor": [
+  {
+   "date": "2027-01-02",
+   "title": "北藝中心《破孤獨》鯨魚部落免費參觀！逾2000根木料搭出木構聚落，展期只到1月！",
+   "source": "JUKSY 街星",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9pS21ISWVOaFJ5UFdoQXMxbTFGT05zN2FSdnQwWUQyWXUxTTQ2SDduZmxqSWFhS0xhekJLNWlMUW1ySnZrN3hLOUtUekQ?oc=5",
+   "venue": "臺北表演藝術中心",
+   "tier": "主要",
+   "district": "士林區",
+   "event": "破孤獨",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "進擊的巨人快閃店周邊推薦！松菸免費逛「100公分巨人抱枕、巨人拖鞋」必買，超大型巨人打卡區太震撼",
+   "source": "WalkerLand 窩客島",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6aklmb1RzWkJNYmVuY3liN0NnaDI2eTNQNzNZZ3M4aDgxQTAycUEwUFdlNUZzTmlDYkN5Rjdwd1otSVhIZDNVSDJZdDhrRXhVdXRPSmxuMnZnLUdUTHc?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "100公分巨人抱枕、巨人拖鞋",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "《小魔女DoReMi》松菸快閃店免費入場！台灣首發周邊、手作魔法小物，滿額送磁鐵拼圖",
+   "source": "Niusnews妞新聞",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3VzRtVU1GaERkYWp1SWhKX2NqekJoTHdZa2ZHZ29yQkNpejQxVnh0TXBGSFZJREN4dGFTU2JoNWVGTURUcEZlRmZ2UQ?oc=5",
+   "venue": "松山文創園區",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "小魔女DoReMi",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "北投國中攜手北藝中心 學生VR飛進劇場學馬戲",
+   "source": "蕃新聞",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wZ21mQmZ0UmxlVkpGUnlJdk1abU9TMVFvZG5CRWNld245eXFTM09KV21RYnRIaEpJWFdvYU1IWHFjYlBNZk9uVjcwYk9GZHM4Umc?oc=5",
+   "venue": "臺北表演藝術中心",
+   "tier": "主要",
+   "district": "士林區",
+   "event": "北投國中攜手北藝中心 學生VR飛進劇場學馬戲",
+   "organizer": "北投國中",
+   "event_type": "活動"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "彰化「新口味」今起圓山花博快閃3天　陳耀訓1/4開賣草莓大福",
+   "source": "ETtoday旅遊雲",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IVldYZk9zVWM1R1FZaV9QUmpYdzBfa0dDa2x3SVUwUUxOaHp6UXQzbW5jR0c5MGVNRjVPdHJnSFg0ci1tV0xfbzFKaHdxdXZJQ3dPSDFGbTl3QdIBT0FVX3lxTFBDNmgzUEVud0Y2VE12VXRDRFdWTTA3MXdiNGVlNVRlaFhPVzRUaFNRU2pWY0dCbDZMOHdQT19nejhuY3RlVlF4OHNEcEZ3SUE?oc=5",
+   "venue": "圓山花博公園",
+   "tier": "其他",
+   "district": "中山區",
+   "event": "新口味",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "「阿公」陳昇「即使坐輪椅、也還是會出來唱跨年，因為TiCC就是我的家」，讓粉絲淚崩！",
+   "source": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPRVFnY1VXN3lYM0dtYW9jdE9RNkNpWnc0ck0zempyZ29ZRkhRNTh5bHl4STEzNDNQMVBabXN5LXI4aVdQZG8za1U2WjFvRnRIS1ZpYW9UOTVHVURkSDR4TWZ0RXpIcGV0OHdqZXVFQVIzOTBITGt4eXJ3TkVnRG1RRjVoY19HS282eUhCcnNZb2VQRXZ1Rm0wQ3R5OFlVd3FmZndHdl9LcDFIZ1Z0S2s3ODJDUy1oMjJMUjRrMUxIeHEtMVc0aXJLVlFHb0d3Y1djUWZrSkV5ZmxBTDdHQXp3Tm5DVnJWUTdBMVlIdzg4NFFkZ2VreXhHWlVHWmhTTFN3MWtUUlNweFMwQU1MN0NpdlNIYVI3d1hDTjNiUWVYN1JkRlpkVXY5SUYzNEs5MzFVek1zU1d1eXZra3RzZTRJaTBhQVZVRXZPRlNzT3NUWWZaSmZEVTIxcExLLXEtTGdnRERETnFVeTNCcU9OWUZpVEU5WXFWRjBMSzl6NG9zNWVIQ3AtbFM1VEZB?oc=5",
+   "venue": "台北國際會議中心",
+   "tier": "主要",
+   "district": "信義區",
+   "event": "阿公",
+   "organizer": "",
+   "event_type": "活動"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "2027 五月天跨年去哪看？5525 電影樂園交通攻略，北流捷運出口、停車場與跨年疏運整理",
+   "source": "果仁家",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81VUtoMExndnVYcFIzcXFFTGhGTlhKRGczbUtVcnc4QU5HRm1ZTnpmVXI0d1pWWW9sdjB4c1BLeHpuWjVfV0hGeUpvSGRsMVdudUVr?oc=5",
+   "venue": "台北流行音樂中心",
+   "tier": "其他",
+   "district": "南港區",
+   "event": "2027 五月天跨年去哪看",
+   "organizer": "",
+   "event_type": "活動"
+  },
   {
    "date": "2026-12-31",
    "title": "1/4～1/10 演唱會：高雄巨蛋、TICC 台北國際會議中心、Zepp New Taipei誰開唱，門票開賣時間一次看",
@@ -24,42 +108,6 @@
    "event": "1/4～1/10 演唱會",
    "organizer": "",
    "event_type": "會議、演出・演唱會"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "布甸狗30周年 台北松菸快閃店｜免費入場、展期交通及東京聯乘攻略",
-   "source": "KONGGOK",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaHNvNXZnLVpPNUpYM1AwUmEyY1NFUWxHNlR5R1ZMTEplVm9KVjkwYVZYMjE0ZnVQZXFYNll1TFB6aE1sbnNJV1VCbnlEQ1JGWEVVNXFlX2JDM2JIb1JQUXpfel8tLUxuZ083UlN4dEVTU2U3clJpYjdWcVNfY2FNbnRidUZQdw?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "布甸狗30周年 台北松菸快閃店",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "松菸巧有義思免費逛到3/26！男澡堂變身義大利選品館，摩卡壺、咖啡一次看！",
-   "source": "JUKSY 街星",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CNDE0Y2tEbHBHSlhKZ1BSaG1jOGhBNl9PakJ5RnVPWnpqVmtiZVhRX3NVMWpkOWQxamstTEktcjhpLUVXWUl3RFo5d0M?oc=5",
-   "venue": "松山文創園區",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "松菸巧有義思免費逛到3/26",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-30",
-   "title": "【車勢星聞】影音／陳昇跨年唱32年喊「TICC沒拆就繼續唱」，斷捨離連金曲獎座都沒留",
-   "source": "CARTURE 車勢文化",
-   "link": "https://news.google.com/rss/articles/CBMilARBVV95cUxNbzh0VWVxVlR3eGc5aTNrWFBIazlka1BLTExINWFhVFgwTEI4ODFTM1QzMldpRGNpVm9OZHlsSGRkRWRGbG45bEtBOHJYRi1ZWE9lclNaeGxfaXFSMXNaOWRaSF95WkhCX1F6SnZoUUxwTzNBTGdJZVFzUlVtX256ZzJKdkJwOWtpUTJJclVBdm1QZk40c0xHcTliWXE2dDlmZFRpZXV1ODdkTkxFcVNjaC11YmgtR0FKVWtvVTl5QTc4cjBsMHl1Y0lzSGhZNW5RV0RzNkNuMjJSS0lRVVcya29XbUNzVWZlTC1RTFctaUVQNzdGOEV0cjhNeWZUaG42dndTVGxBY3FFY1BDSFFYb0JfRGljeGdVbHQwamlFdkpKUTVnMDNvSTVrNzZ0bmQ5VUFuRUtIMnBlY1o1UktWdFFzY2FDeGJLS2ZPZEdLVERZdEVqdGRwMzk2dFprUFEtVjk1WjUxUDRTUTBrVWNpel9FLUdOUUhUc3R6R1BZZU5GSGY2MmNhYU9id05TbE5URFdfTXBiVFF2Nkh2RlQ2bFo3S1lnZDk2TzUzOGE3akhlRjRhU0Y0RXpmS05zay1JYTVOY3BsWHlBU0NFeWdKajlzdzRVRk9rSXZsU185SUVWbjB3bGphaktNNjhPanVFNkY0QnNfbHg4ck1ETTctbVhQZ2NoV3c5MmRFWW5pS3NwemdR?oc=5",
-   "venue": "台北國際會議中心",
-   "tier": "主要",
-   "district": "信義區",
-   "event": "車勢星聞",
-   "organizer": "",
-   "event_type": "活動"
   },
   {
    "date": "2026-12-29",
@@ -84,54 +132,6 @@
    "event": "中央研究院內 四大免費博物館推薦 近捷運南港展覽館站",
    "organizer": "",
    "event_type": "展覽・市集"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "NEWS｜甜約翰十週年專場連兩晚 Legacy Taipei 滿座！從《Dear》走過十年再寫下一頁",
-   "source": "vocus",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNW8ya2tCWEJYcmJGdU1mdkpQaE1mbEJXaDhLejZtSjdqdlB4RlBCMUZZTHdPd0JfWEFhUFhZbTdHN1FRY1U2SEcxeGN5bktjSks0TjdBVXhCbS1TMkHSAWNBVV95cUxPWFRHY2h5ZXBtVE5rTlZlS1MwSGdJS1dNZWJHZjZGOWkySzJyYUpReFM0NGdMUHJhaXBCX0RWZ0dDOTlkcmZDYnNOdU44aHMzWExNak5WdHpUY1dfSnV2eEllaUk?oc=5",
-   "venue": "Legacy Taipei",
-   "tier": "其他",
-   "district": "中正區",
-   "event": "Dear",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-28",
-   "title": "不只是一座演唱會場館：梁序倫如何讓北流成為台灣音樂走向世界的平台",
-   "source": "VERSE雜誌",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jZ1dlU0F4NWRsNzh3UmVNSTFlMDNTNl9UYjNFcXk2a0k3QzBFR0dOQ1AycnU3eTBGd1BfRXVfcnlyOUcxVnkyZ1NCbVJubVk0cEtfaEtBLUJGSUxTU2tGanM4VXFrWDUzWVZ4QkRhWTE3TlJzWXNPZFIzMkpiZw?oc=5",
-   "venue": "台北流行音樂中心",
-   "tier": "其他",
-   "district": "南港區",
-   "event": "不只是一座演唱會場館",
-   "organizer": "",
-   "event_type": "演出・演唱會"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "台北國際健康素食展 12/28最後一天 世貿一館四大展區與票價",
-   "source": "蕃新聞",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaRGN6blcwRWg4NGE2UW51S1pGdzh4em9jVU1Lb3FKVmFNdTI4ZU5pb2RnZkhoUzFfNkhEeWRhZG1oMXlBbE91WnJ3OVpoU1RvOXc?oc=5",
-   "venue": "台北世貿一館",
-   "tier": "其他",
-   "district": "信義區",
-   "event": "台北國際健康素食展 12/28最後一天 世貿一館四大展區",
-   "organizer": "",
-   "event_type": "活動"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "天馬戲《腳不落地的孩子》北藝中心登場 小宇不必二選一 母子在梨園解開心結",
-   "source": "報新聞 Mega News",
-   "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQVloxUmR5Q2xPdmpCMUJWRWFkdWx1dG5rWmFuVGxZc2h3d21SOVo4OTJMcVFYNzB5TkZYcm9ON3pmZ1dwOVBaZUFYalRhUEpNandHMUxxdUZFbFdmQTl4STNaQWlBeFZmUFJaTEVJWEZVQzZZYjNwdVlfLVJQRkhvU3B3Y2t6NjBEMTBkWkNvWDlLZDlkMU9RWGZaQ1JHRlBORGZmclVRLUd0TGZCcWdkWG5NMlF3eXBRcGlaWWhJR19jdjRVODE2R1YyR21vZTJTSk5TN2VnaEJvMFNfNHVwdjlNY25OTmtBbktDNXhYTWpJUE9lVVEtckpVSWFIVThyVWlUQWRkSmZacFd0eElKS3ROZTV5YTRlZjFvZUpkYlJIRHJFWkF5SHZ4TGpSYmlvQXJCSmZzVXNmdlRIZlp4VDlKaTJUZkJGQnh5WnpvMEdESFB0RDdpWHdXQlpWUkR2bThFU0FCMA?oc=5",
-   "venue": "臺北表演藝術中心",
-   "tier": "主要",
-   "district": "士林區",
-   "event": "腳不落地的孩子",
-   "organizer": "",
-   "event_type": "活動"
   }
  ],
  "luxury": [
@@ -248,6 +248,22 @@
  ],
  "moves": [
   {
+   "date": "2027-01-01",
+   "title": "蔣萬安、蔣少宏參與台北大巨蛋開幕",
+   "source": "三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0aEQ3OEZ5allwYU1YTnF0ejB5dW9pMkFYeEdKOVhkbWpMSFFwNWI2UWFnSTNKU3ZYa1YzLVlhQ3VsZDNadmhWS0dqTlhrVmtxSFh4Sw?oc=5",
+   "venue": "台北大巨蛋",
+   "kind": "新開幕・啟用"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "台北當代藝術館明年閉館整修 文化服務不中斷 | 青年日報",
+   "source": "LINE TODAY",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KNDN4ZFlTYUp5ZFg4R2FxMXpJWUVxdlFGUm9OWmswVjBYM0swcFpzWmNab1IzYlBjOG9zQUJTMnNPX1Y2ZHF1NnNlcFhUallpXzJYY3Vn?oc=5",
+   "venue": "台北當代藝術館",
+   "kind": "熄燈・停業、整修・改建"
+  },
+  {
    "date": "2026-12-23",
    "title": "台北信義 教父牛排台北101店 12/24新開幕 限定日送香蕉巧克力心型蛋糕 (附訂位連結)",
    "source": "udn 女子漾",
@@ -278,35 +294,19 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdEJpOUluSWdSMFBwbE5kQ25FUVhwaEZiOHZtYmtzTXpmd1FsNW9ZTXdqQUg3U2lyazc5ZUwzak8yYTZRallqSUxtVHdiNk5n0gFWQVVfeXFMTW42R2VUVmdGOUd1NkFUZFBmb2YwN3VjTVFXZ1Yyei1ucmU4MEp4LVQ4T3YxMEMyQ296a1d2TEFkV29NR184NVlpWEt0LWYyT2ZsWFNqMUE?oc=5",
    "venue": "台北大巨蛋",
    "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "大巨蛋全區開幕！棒球賽平均2萬人入場",
-   "source": "鏡週刊Mirror Media",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rNDhnb3ktWUE4NGRHQXN6RnNONVVCSWtWRTZEQmdGWlFKZ0VDalNrZ042S3YtaWFHZGgzSGtKemk5ZC1oc1pQVlNEbk1WZE4xOFBKSzZHWUwzLUNN?oc=5",
-   "venue": "台北大巨蛋",
-   "kind": "新開幕・啟用"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "等35年！大巨蛋全園區開幕 蔣萬安：當時球迷高三「現在變三高」",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5nNkpRM3pTYjdUVHNHZlZnZTY0WWpzVUN1YkZISTN3VkE0V0wtZVlLTGpocWphUWY2RXJRNWJRUU9HMC1Pano0ckRrU3ZzM2Y30gFWQVVfeXFMTUg4ZzJPS01wbUJCOE43WTVrNW5CN0RXS1p6ZTQ4bWdZOFEwbWtJSkQ0UnhLaHptYzhDaFd1dk9oVFcxU1RSRDQ3cDkyZXAtTVhfQmdGZ1E?oc=5",
-   "venue": "台北大巨蛋",
-   "kind": "新開幕・啟用"
   }
  ],
  "new_venues": [
   {
-   "date": "2026-12-12",
-   "title": "商機滾燙！臺北大巨蛋五大拼圖到位 啟用至今創造445億元經濟效益",
-   "source": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zdEJpOUluSWdSMFBwbE5kQ25FUVhwaEZiOHZtYmtzTXpmd1FsNW9ZTXdqQUg3U2lyazc5ZUwzak8yYTZRallqSUxtVHdiNk5n0gFWQVVfeXFMTW42R2VUVmdGOUd1NkFUZFBmb2YwN3VjTVFXZ1Yyei1ucmU4MEp4LVQ4T3YxMEMyQ296a1d2TEFkV29NR184NVlpWEt0LWYyT2ZsWFNqMUE?oc=5",
+   "date": "2027-01-01",
+   "title": "蔣萬安、蔣少宏參與台北大巨蛋開幕",
+   "source": "三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0aEQ3OEZ5allwYU1YTnF0ejB5dW9pMkFYeEdKOVhkbWpMSFFwNWI2UWFnSTNKU3ZYa1YzLVlhQ3VsZDNadmhWS0dqTlhrVmtxSFh4Sw?oc=5",
    "venue": "台北大巨蛋",
    "district": "信義區",
    "venue_type": "體育／大型場館",
    "reason": "新開幕・啟用",
-   "fresh": false
+   "fresh": true
   },
   {
    "date": "2026-12-07",
@@ -323,15 +323,15 @@
  "top_venues": [
   {
    "venue": "松山文創園區",
-   "count": 124
+   "count": 127
   },
   {
    "venue": "台北大巨蛋",
-   "count": 70
+   "count": 75
   },
   {
    "venue": "台北101",
-   "count": 35
+   "count": 39
   },
   {
    "venue": "台北流行音樂中心",
@@ -339,7 +339,7 @@
   },
   {
    "venue": "台北國際會議中心",
-   "count": 25
+   "count": 26
   },
   {
    "venue": "南港展覽館",
@@ -348,9 +348,24 @@
  ],
  "similar": {
   "window_days": 180,
-  "summary": "近 180 天台北市類似場地：新開幕 1 個、即將開幕 1 個；新北市另有 1 個",
+  "summary": "近 180 天台北市類似場地：新開幕 2 個；新北市另有 1 個",
   "min_capacity": 100,
   "items": [
+   {
+    "date": "2026-11-19",
+    "venue": "溫德姆花園酒店",
+    "kind": "新開幕",
+    "city": "台北市",
+    "district": "",
+    "venue_type": "飯店宴會廳",
+    "capacity": null,
+    "led": null,
+    "checked": false,
+    "note": "",
+    "title": "2027全台新開幕酒店盤點！台灣首間「溫德姆花園酒店」、安達仕酒店插旗台北&台中",
+    "source": "Harper's BAZAAR",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXNhRDFBNHBqU2RrVkEwZHRNRzBmWG9ZT1pCbEFBdm5HMHhTNGZOQVl3dkQtQmdVZWJDNHBfdlM1LVIwS1FsZ0RjaEZMSzBEUklDVTN4b3g0ckpjVENwZ2dXbUczcDQzNE5nOTA2ZDdTbVRyM3hWRkMzQnBMY25CR1d1MDR5b1JwX2k4b1FFMXljUQ?oc=5"
+   },
    {
     "date": "2026-10-08",
     "venue": "臺北洲際酒店",
@@ -365,21 +380,6 @@
     "title": "臺北洲際酒店今正式開幕 住房率目標80％",
     "source": "自由財經",
     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5SaUhidHdFd3VLUGl0eWtZMzhKY1ZFMm05SGZ0MXhKMXRrSjhLVVNmODY3UnhKaWpCWWRGcVFMbjJDLWlhYWhTRlE4M2VTMnljRkVKR2hoRGs3Z012eHJv0gFkQVVfeXFMTlNXVEUxaDI3TzFoNGZTeDJBbmI4UHBSMW1DQ0VXVkliRXV5akVyckJaaTB5UEk3M1ZVZGV0UjZXZVNrRFM3WTZ4VlJ1b0VpTTg3aUpfVWpFNEdFQnZ1cUEzTUpiMA?oc=5"
-   },
-   {
-    "date": "2026-11-19",
-    "venue": "溫德姆花園酒店",
-    "kind": "即將開幕",
-    "city": "台北市",
-    "district": "",
-    "venue_type": "飯店宴會廳",
-    "capacity": null,
-    "led": null,
-    "checked": false,
-    "note": "",
-    "title": "2027全台新開幕酒店盤點！台灣首間「溫德姆花園酒店」、安達仕酒店插旗台北&台中",
-    "source": "Harper's BAZAAR",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXNhRDFBNHBqU2RrVkEwZHRNRzBmWG9ZT1pCbEFBdm5HMHhTNGZOQVl3dkQtQmdVZWJDNHBfdlM1LVIwS1FsZ0RjaEZMSzBEUklDVTN4b3g0ckpjVENwZ2dXbUczcDQzNE5nOTA2ZDdTbVRyM3hWRkMzQnBMY25CR1d1MDR5b1JwX2k4b1FFMXljUQ?oc=5"
    },
    {
     "date": "2026-07-16",
